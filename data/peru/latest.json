@@ -1,0 +1,772 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Peru: Humboldt Current upwelling",
+ "region_id": "peru",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-15",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.966,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "6632 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-15 is 4 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "97% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside 15.0-35.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T10:17:15+00:00",
+ "harbours": [
+  {
+   "name": "Paita",
+   "state": "Piura, Peru",
+   "lat": -5.08,
+   "lon": -81.11,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 20.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 12.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:08",
+   "sunset": "2026-12-19T18:34"
+  },
+  {
+   "name": "Chimbote",
+   "state": "Ancash, Peru",
+   "lat": -9.07,
+   "lon": -78.59,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 18.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 21.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:51",
+   "sunset": "2026-12-19T18:31"
+  },
+  {
+   "name": "Callao",
+   "state": "Lima, Peru",
+   "lat": -12.05,
+   "lon": -77.15,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 20.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:40",
+   "sunset": "2026-12-19T18:30"
+  }
+ ],
+ "fishing_ban": null,
+ "currency": "S/",
+ "emergency": [],
+ "authority": {
+  "name": "IMARPE",
+  "url": "https://www.gob.pe/imarpe"
+ },
+ "build": "202612191017",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": -11.050231171715396,
+   "lon": -77.95052988308571,
+   "area_km2": 1094.614507452476,
+   "score": 0.9924469349532442,
+   "sst_c": 26.692123703703704,
+   "chl_mg_m3": 1.1403352,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": -15.710547457711892,
+   "lon": -74.86954044107554,
+   "area_km2": 596.461170097023,
+   "score": 0.9909582048102525,
+   "sst_c": 24.46982735,
+   "chl_mg_m3": 0.565443605,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 30.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": -15.282797035633248,
+   "lon": -75.3847167460193,
+   "area_km2": 717.23240710483,
+   "score": 0.9874527101702979,
+   "sst_c": 24.197632833333333,
+   "chl_mg_m3": 1.6078763999999999,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 31.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": -15.45,
+   "lon": -76.15,
+   "area_km2": 1074.988717802282,
+   "score": 0.9790397403181506,
+   "sst_c": 25.555271750000003,
+   "chl_mg_m3": 0.74783602,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 27.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": -13.649790829641699,
+   "lon": -76.54995410631798,
+   "area_km2": 1083.7907498556365,
+   "score": 0.9764240766063589,
+   "sst_c": 26.075827305555553,
+   "chl_mg_m3": 1.119042635,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 40.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": -14.35231416367691,
+   "lon": -76.4523141636769,
+   "area_km2": 1080.4943768638202,
+   "score": 0.9703100768363773,
+   "sst_c": 25.430456953703704,
+   "chl_mg_m3": 0.83390985,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 37.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 31.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": -14.752223251533499,
+   "lon": -76.25367235511558,
+   "area_km2": 1078.5382932733548,
+   "score": 0.9606931397728302,
+   "sst_c": 25.521105055555555,
+   "chl_mg_m3": 2.0563166,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": -14.908535980954476,
+   "lon": -75.76737073699151,
+   "area_km2": 598.7454645384959,
+   "score": 0.9601472956543022,
+   "sst_c": 24.557660549999998,
+   "chl_mg_m3": 0.9293506,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": -10.563676034609218,
+   "lon": -78.16172908110057,
+   "area_km2": 974.5722290914373,
+   "score": 0.9538217316950226,
+   "sst_c": 26.826764666666666,
+   "chl_mg_m3": 0.987153675,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.5,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": -10.070332901861812,
+   "lon": -78.31218143511578,
+   "area_km2": 610.0614694438485,
+   "score": 0.9516320638265394,
+   "sst_c": 26.818660533333333,
+   "chl_mg_m3": 1.50878915,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": -9.65432667465172,
+   "lon": -78.50224686907448,
+   "area_km2": 733.0069663291864,
+   "score": 0.9451604681045248,
+   "sst_c": 27.268882819444446,
+   "chl_mg_m3": 1.2871228000000001,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": -16.607660538788842,
+   "lon": -73.16532107757767,
+   "area_km2": 593.7523694366575,
+   "score": 0.9447451350528787,
+   "sst_c": 24.980160516666665,
+   "chl_mg_m3": 0.26835883,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 16.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": -12.950093066079118,
+   "lon": -76.75144114422648,
+   "area_km2": 1086.9253555041314,
+   "score": 0.9267851670718757,
+   "sst_c": 26.303142037037038,
+   "chl_mg_m3": 1.9772177,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": -16.40883355560361,
+   "lon": -73.56536416916394,
+   "area_km2": 594.3670096889801,
+   "score": 0.9263975232697085,
+   "sst_c": 25.22632715,
+   "chl_mg_m3": 0.2686688225,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": -17.549131727783703,
+   "lon": -71.74635670717848,
+   "area_km2": 1063.3795090253782,
+   "score": 0.9221843827812672,
+   "sst_c": 25.025827194444446,
+   "chl_mg_m3": 0.29486976249999997,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 14.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Chimbote",
+   "state": "Ancash, Peru",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 65.7,
+   "distance_nm": 35.5,
+   "bearing_deg": 172.0,
+   "compass": "S",
+   "position": "9°39.3'S 78°30.1'W",
+   "lat": -9.6543,
+   "lon": -78.5022,
+   "area_km2": 733.0,
+   "score": 0.945,
+   "sst_c": 27.27,
+   "chl_mg_m3": 1.287,
+   "confidence": "high",
+   "text": "Z11: 66 km (36 nautical miles) S of Chimbote, bearing 172°, near 9°39.3'S 78°30.1'W. Sea temperature 27.3°C, chlorophyll 1.29 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Chimbote",
+   "state": "Ancash, Peru",
+   "rank": 2,
+   "zone_id": "Z10",
+   "distance_km": 115.3,
+   "distance_nm": 62.3,
+   "bearing_deg": 165.0,
+   "compass": "SSE",
+   "position": "10°04.2'S 78°18.7'W",
+   "lat": -10.0703,
+   "lon": -78.3122,
+   "area_km2": 610.0,
+   "score": 0.952,
+   "sst_c": 26.82,
+   "chl_mg_m3": 1.509,
+   "confidence": "high",
+   "text": "Z10: 115 km (62 nautical miles) SSE of Chimbote, bearing 165°, near 10°04.2'S 78°18.7'W. Sea temperature 26.8°C, chlorophyll 1.51 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Callao",
+   "state": "Lima, Peru",
+   "rank": 1,
+   "zone_id": "Z13",
+   "distance_km": 109.0,
+   "distance_nm": 58.9,
+   "bearing_deg": 157.0,
+   "compass": "SSE",
+   "position": "12°57.0'S 76°45.1'W",
+   "lat": -12.9501,
+   "lon": -76.7514,
+   "area_km2": 1087.0,
+   "score": 0.927,
+   "sst_c": 26.3,
+   "chl_mg_m3": 1.977,
+   "confidence": "high",
+   "text": "Z13: 109 km (59 nautical miles) SSE of Callao, bearing 157°, near 12°57.0'S 76°45.1'W. Sea temperature 26.3°C, chlorophyll 1.98 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   -18.0,
+   -82.0
+  ],
+  [
+   -4.0,
+   -70.5
+  ]
+ ]
+}

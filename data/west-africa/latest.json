@@ -1,0 +1,929 @@
+{
+ "run_date": "2026-12-19",
+ "region": "West Africa: Senegal and Mauritania upwelling",
+ "region_id": "west-africa",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.984,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "4453 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "98% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside 15.0-35.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T10:17:30+00:00",
+ "harbours": [
+  {
+   "name": "Nouadhibou",
+   "state": "Mauritania",
+   "lat": 20.92,
+   "lon": -17.05,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 29.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 23.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:39",
+   "sunset": "2026-12-19T18:31"
+  },
+  {
+   "name": "Dakar",
+   "state": "Senegal",
+   "lat": 14.68,
+   "lon": -17.43,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:28",
+   "sunset": "2026-12-19T18:44"
+  }
+ ],
+ "fishing_ban": null,
+ "currency": "",
+ "emergency": [],
+ "authority": null,
+ "build": "202612191017",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 15.562747766733322,
+   "lon": -16.86316111989869,
+   "area_km2": 955.0252125381203,
+   "score": 0.9869654833999475,
+   "sst_c": 22.813431416666667,
+   "chl_mg_m3": 2.281997435,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 32.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 14.350194301581677,
+   "lon": -17.950280291249634,
+   "area_km2": 1080.4943768638202,
+   "score": 0.9563174226549536,
+   "sst_c": 24.775734583333335,
+   "chl_mg_m3": 1.021878075,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 32.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 15.163650849679446,
+   "lon": -17.161184609846163,
+   "area_km2": 956.8587741189306,
+   "score": 0.9511687086245014,
+   "sst_c": 23.197598104166666,
+   "chl_mg_m3": 2.3387592375,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 34.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 33.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 15.949168724829299,
+   "lon": -16.74942909325569,
+   "area_km2": 1072.3550380453332,
+   "score": 0.9368470975585882,
+   "sst_c": 22.649623574074077,
+   "chl_mg_m3": 1.3814397999999999,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 32.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 28.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 20.148437186571435,
+   "lon": -17.553466306982994,
+   "area_km2": 1047.0291350633229,
+   "score": 0.9366350808306135,
+   "sst_c": 22.636660564814814,
+   "chl_mg_m3": 1.8116666000000001,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 13.94734050881717,
+   "lon": -17.250328491627503,
+   "area_km2": 1082.3977986827076,
+   "score": 0.9110977177824265,
+   "sst_c": 23.638882824074074,
+   "chl_mg_m3": 1.2439673999999998,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 26.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 17.047344113378344,
+   "lon": -16.647857734063724,
+   "area_km2": 1066.273776931181,
+   "score": 0.9093609135946819,
+   "sst_c": 22.65527174074074,
+   "chl_mg_m3": 1.80824035,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 31.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 30.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 19.152912558876356,
+   "lon": -16.848494037512296,
+   "area_km2": 1053.5747886514944,
+   "score": 0.9062946030186286,
+   "sst_c": 22.87582722222222,
+   "chl_mg_m3": 1.5855154,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 31.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 16.3497627759935,
+   "lon": -16.955015891871806,
+   "area_km2": 1070.189286332258,
+   "score": 0.898877449138064,
+   "sst_c": 23.23971613888889,
+   "chl_mg_m3": 0.859406,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 32.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 30.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 19.745978575730884,
+   "lon": -17.251649123044963,
+   "area_km2": 1049.6857825642091,
+   "score": 0.8892891854148481,
+   "sst_c": 22.78073466666667,
+   "chl_mg_m3": 2.1128686,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 32.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 17.54691408894335,
+   "lon": -17.249084597846466,
+   "area_km2": 1063.3795090253782,
+   "score": 0.876249574970349,
+   "sst_c": 23.86054940740741,
+   "chl_mg_m3": 0.70741712,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 30.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 15.149552016637855,
+   "lon": -17.946000366415333,
+   "area_km2": 1076.529643248066,
+   "score": 0.8708253125773057,
+   "sst_c": 25.485179185185185,
+   "chl_mg_m3": 0.43653286999999996,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.3 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 34.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 14.846975805637081,
+   "lon": -17.55233730982891,
+   "area_km2": 1078.0410550898748,
+   "score": 0.8680949581662136,
+   "sst_c": 23.48175323148148,
+   "chl_mg_m3": 2.587314,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 32.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 20.65042875185275,
+   "lon": -17.153916956559886,
+   "area_km2": 1043.63657914362,
+   "score": 0.8607941834281861,
+   "sst_c": 20.691012601851853,
+   "chl_mg_m3": 1.5279766499999998,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 21.14684705135954,
+   "lon": -17.245952833192707,
+   "area_km2": 1040.1645462578122,
+   "score": 0.845699702376279,
+   "sst_c": 20.36712362037037,
+   "chl_mg_m3": 1.9430329499999999,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Nouadhibou",
+   "state": "Mauritania",
+   "rank": 1,
+   "zone_id": "Z14",
+   "distance_km": 31.9,
+   "distance_nm": 17.2,
+   "bearing_deg": 200.0,
+   "compass": "SSW",
+   "position": "20°39.0'N 17°09.2'W",
+   "lat": 20.6504,
+   "lon": -17.1539,
+   "area_km2": 1044.0,
+   "score": 0.861,
+   "sst_c": 20.69,
+   "chl_mg_m3": 1.528,
+   "confidence": "high",
+   "text": "Z14: 32 km (17 nautical miles) SSW of Nouadhibou, bearing 200°, near 20°39.0'N 17°09.2'W. Sea temperature 20.7°C, chlorophyll 1.53 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Nouadhibou",
+   "state": "Mauritania",
+   "rank": 2,
+   "zone_id": "Z15",
+   "distance_km": 32.4,
+   "distance_nm": 17.5,
+   "bearing_deg": 321.0,
+   "compass": "NW",
+   "position": "21°08.8'N 17°14.8'W",
+   "lat": 21.1468,
+   "lon": -17.246,
+   "area_km2": 1040.0,
+   "score": 0.846,
+   "sst_c": 20.37,
+   "chl_mg_m3": 1.943,
+   "confidence": "high",
+   "text": "Z15: 32 km (18 nautical miles) NW of Nouadhibou, bearing 321°, near 21°08.8'N 17°14.8'W. Sea temperature 20.4°C, chlorophyll 1.94 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Nouadhibou",
+   "state": "Mauritania",
+   "rank": 3,
+   "zone_id": "Z05",
+   "distance_km": 100.5,
+   "distance_nm": 54.3,
+   "bearing_deg": 212.0,
+   "compass": "SSW",
+   "position": "20°08.9'N 17°33.2'W",
+   "lat": 20.1484,
+   "lon": -17.5535,
+   "area_km2": 1047.0,
+   "score": 0.937,
+   "sst_c": 22.64,
+   "chl_mg_m3": 1.812,
+   "confidence": "high",
+   "text": "Z05: 100 km (54 nautical miles) SSW of Nouadhibou, bearing 212°, near 20°08.9'N 17°33.2'W. Sea temperature 22.6°C, chlorophyll 1.81 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Dakar",
+   "state": "Senegal",
+   "rank": 1,
+   "zone_id": "Z13",
+   "distance_km": 22.8,
+   "distance_nm": 12.3,
+   "bearing_deg": 325.0,
+   "compass": "NW",
+   "position": "14°50.8'N 17°33.1'W",
+   "lat": 14.847,
+   "lon": -17.5523,
+   "area_km2": 1078.0,
+   "score": 0.868,
+   "sst_c": 23.48,
+   "chl_mg_m3": 2.587,
+   "confidence": "high",
+   "text": "Z13: 23 km (12 nautical miles) NW of Dakar, bearing 325°, near 14°50.8'N 17°33.1'W. Sea temperature 23.5°C, chlorophyll 2.59 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 32.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Dakar",
+   "state": "Senegal",
+   "rank": 2,
+   "zone_id": "Z03",
+   "distance_km": 61.0,
+   "distance_nm": 33.0,
+   "bearing_deg": 28.0,
+   "compass": "NNE",
+   "position": "15°09.8'N 17°09.7'W",
+   "lat": 15.1637,
+   "lon": -17.1612,
+   "area_km2": 957.0,
+   "score": 0.951,
+   "sst_c": 23.2,
+   "chl_mg_m3": 2.339,
+   "confidence": "high",
+   "text": "Z03: 61 km (33 nautical miles) NNE of Dakar, bearing 28°, near 15°09.8'N 17°09.7'W. Sea temperature 23.2°C, chlorophyll 2.34 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 34.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 33.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Dakar",
+   "state": "Senegal",
+   "rank": 3,
+   "zone_id": "Z02",
+   "distance_km": 66.9,
+   "distance_nm": 36.1,
+   "bearing_deg": 237.0,
+   "compass": "WSW",
+   "position": "14°21.0'N 17°57.0'W",
+   "lat": 14.3502,
+   "lon": -17.9503,
+   "area_km2": 1080.0,
+   "score": 0.956,
+   "sst_c": 24.78,
+   "chl_mg_m3": 1.022,
+   "confidence": "high",
+   "text": "Z02: 67 km (36 nautical miles) WSW of Dakar, bearing 237°, near 14°21.0'N 17°57.0'W. Sea temperature 24.8°C, chlorophyll 1.02 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 32.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   10.0,
+   -20.0
+  ],
+  [
+   22.0,
+   -15.5
+  ]
+ ]
+}

@@ -1,0 +1,1050 @@
+{
+ "run_date": "2026-12-19",
+ "region": "India: Tamil Nadu and Andhra Pradesh coast",
+ "region_id": "india-east",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.86,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "4701 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "86% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside 15.0-35.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T10:16:24+00:00",
+ "harbours": [
+  {
+   "name": "Thoothukudi",
+   "state": "Tamil Nadu, India",
+   "lat": 8.8,
+   "lon": 78.16,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 22.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 23.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:26",
+   "sunset": "2026-12-19T18:02"
+  },
+  {
+   "name": "Nagapattinam",
+   "state": "Tamil Nadu, India",
+   "lat": 10.77,
+   "lon": 79.85,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 24.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 20.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:22",
+   "sunset": "2026-12-19T17:52"
+  },
+  {
+   "name": "Chennai (Kasimedu)",
+   "state": "Tamil Nadu, India",
+   "lat": 13.12,
+   "lon": 80.3,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 15.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 15.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:25",
+   "sunset": "2026-12-19T17:46"
+  },
+  {
+   "name": "Kakinada",
+   "state": "Andhra Pradesh, India",
+   "lat": 16.94,
+   "lon": 82.25,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 14.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 13.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:24",
+   "sunset": "2026-12-19T17:31"
+  },
+  {
+   "name": "Visakhapatnam",
+   "state": "Andhra Pradesh, India",
+   "lat": 17.69,
+   "lon": 83.29,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 17.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 11.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:21",
+   "sunset": "2026-12-19T17:25"
+  }
+ ],
+ "fishing_ban": {
+  "start": "04-15",
+  "end": "06-14",
+  "note": "Uniform fishing ban for mechanised boats on India's east coast (15 April to 14 June)."
+ },
+ "currency": "₹",
+ "emergency": [
+  {
+   "label": "Coast Guard",
+   "number": "1554"
+  },
+  {
+   "label": "Emergency",
+   "number": "112"
+  }
+ ],
+ "authority": {
+  "name": "INCOIS",
+  "url": "https://incois.gov.in"
+ },
+ "build": "202612191016",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 8.1,
+   "lon": 82.64999999999999,
+   "area_km2": 736.1105684573299,
+   "score": 1.0,
+   "sst_c": 28.4455495,
+   "chl_mg_m3": 0.27307440000000005,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 39.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 8.990129168822962,
+   "lon": 78.57039422054422,
+   "area_km2": 611.9954122587517,
+   "score": 0.9966144285743862,
+   "sst_c": 28.011493916666673,
+   "chl_mg_m3": 0.6172628725,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 38.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 17.150801626745984,
+   "lon": 84.90040081337298,
+   "area_km2": 710.4676083039732,
+   "score": 0.9686187928648399,
+   "sst_c": 27.163466180555556,
+   "chl_mg_m3": 0.3650672254166667,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 24.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 22.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 9.612364524432168,
+   "lon": 80.2329880430616,
+   "area_km2": 610.9118975583634,
+   "score": 0.9620854251082948,
+   "sst_c": 28.074216200000002,
+   "chl_mg_m3": 3.5336524000000002,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 24.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 22.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 9.152197889967699,
+   "lon": 81.24878476093957,
+   "area_km2": 1101.1000561885828,
+   "score": 0.9566060449988945,
+   "sst_c": 28.16517907407407,
+   "chl_mg_m3": 0.30679234,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 8.947282155836897,
+   "lon": 79.45006617933015,
+   "area_km2": 1101.7124265820419,
+   "score": 0.9416476994476839,
+   "sst_c": 28.08508651851852,
+   "chl_mg_m3": 1.1655886,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 39.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 32.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 8.856671795589996,
+   "lon": 78.95415659585755,
+   "area_km2": 1102.0135782318898,
+   "score": 0.9374549237397274,
+   "sst_c": 28.11916066666667,
+   "chl_mg_m3": 0.9681643874999999,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 40.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 10.103535007940383,
+   "lon": 79.3952886489586,
+   "area_km2": 488.0039581616497,
+   "score": 0.9138871376466228,
+   "sst_c": 27.633535499999997,
+   "chl_mg_m3": 1.397204725,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 8.352030224226537,
+   "lon": 79.70441516551669,
+   "area_km2": 735.6459764165024,
+   "score": 0.9082371922954132,
+   "sst_c": 28.54513273611111,
+   "chl_mg_m3": 1.2064480362499999,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 24.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 22.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 16.045699311452392,
+   "lon": 82.15230157410909,
+   "area_km2": 1071.8184958877605,
+   "score": 0.8805181173855918,
+   "sst_c": 27.249993953703704,
+   "chl_mg_m3": 1.0994703,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 8.370688091474035,
+   "lon": 81.51125051363083,
+   "area_km2": 613.0069672982339,
+   "score": 0.8801265012596502,
+   "sst_c": 28.100827350000003,
+   "chl_mg_m3": 0.55742265,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 16.750868621382992,
+   "lon": 83.25416563547368,
+   "area_km2": 1067.9713751031786,
+   "score": 0.8647361493501994,
+   "sst_c": 27.168512351851852,
+   "chl_mg_m3": 0.31015811000000004,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 25.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 8.780486408669324,
+   "lon": 81.28840385779515,
+   "area_km2": 734.8084450581214,
+   "score": 0.8551412487235868,
+   "sst_c": 28.014438291666664,
+   "chl_mg_m3": 0.314727595,
+   "confidence": "medium",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 17.717225643098697,
+   "lon": 83.58013169449147,
+   "area_km2": 708.2646174698891,
+   "score": 0.847781375406182,
+   "sst_c": 26.804993777777778,
+   "chl_mg_m3": 0.72575475125,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 16.25283353203685,
+   "lon": 82.55044634340197,
+   "area_km2": 1070.7356183819065,
+   "score": 0.8298945786137993,
+   "sst_c": 27.345271574074076,
+   "chl_mg_m3": 0.46216813749999996,
+   "confidence": "high",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Thoothukudi",
+   "state": "Tamil Nadu, India",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 49.8,
+   "distance_nm": 26.9,
+   "bearing_deg": 65.0,
+   "compass": "ENE",
+   "position": "8°59.4'N 78°34.2'E",
+   "lat": 8.9901,
+   "lon": 78.5704,
+   "area_km2": 612.0,
+   "score": 0.997,
+   "sst_c": 28.01,
+   "chl_mg_m3": 0.617,
+   "confidence": "medium",
+   "text": "Z02: 50 km (27 nautical miles) ENE of Thoothukudi, bearing 65°, near 8°59.4'N 78°34.2'E. Sea temperature 28.0°C, chlorophyll 0.62 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 38.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Thoothukudi",
+   "state": "Tamil Nadu, India",
+   "rank": 2,
+   "zone_id": "Z07",
+   "distance_km": 87.5,
+   "distance_nm": 47.2,
+   "bearing_deg": 86.0,
+   "compass": "E",
+   "position": "8°51.4'N 78°57.2'E",
+   "lat": 8.8567,
+   "lon": 78.9542,
+   "area_km2": 1102.0,
+   "score": 0.937,
+   "sst_c": 28.12,
+   "chl_mg_m3": 0.968,
+   "confidence": "medium",
+   "text": "Z07: 88 km (47 nautical miles) E of Thoothukudi, bearing 86°, near 8°51.4'N 78°57.2'E. Sea temperature 28.1°C, chlorophyll 0.97 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 40.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Nagapattinam",
+   "state": "Tamil Nadu, India",
+   "rank": 1,
+   "zone_id": "Z08",
+   "distance_km": 89.2,
+   "distance_nm": 48.2,
+   "bearing_deg": 214.0,
+   "compass": "SW",
+   "position": "10°06.2'N 79°23.7'E",
+   "lat": 10.1035,
+   "lon": 79.3953,
+   "area_km2": 488.0,
+   "score": 0.914,
+   "sst_c": 27.63,
+   "chl_mg_m3": 1.397,
+   "confidence": "high",
+   "text": "Z08: 89 km (48 nautical miles) SW of Nagapattinam, bearing 214°, near 10°06.2'N 79°23.7'E. Sea temperature 27.6°C, chlorophyll 1.40 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Kakinada",
+   "state": "Andhra Pradesh, India",
+   "rank": 1,
+   "zone_id": "Z15",
+   "distance_km": 82.8,
+   "distance_nm": 44.7,
+   "bearing_deg": 157.0,
+   "compass": "SSE",
+   "position": "16°15.2'N 82°33.0'E",
+   "lat": 16.2528,
+   "lon": 82.5504,
+   "area_km2": 1071.0,
+   "score": 0.83,
+   "sst_c": 27.35,
+   "chl_mg_m3": 0.462,
+   "confidence": "high",
+   "text": "Z15: 83 km (45 nautical miles) SSE of Kakinada, bearing 157°, near 16°15.2'N 82°33.0'E. Sea temperature 27.4°C, chlorophyll 0.46 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Kakinada",
+   "state": "Andhra Pradesh, India",
+   "rank": 2,
+   "zone_id": "Z10",
+   "distance_km": 100.0,
+   "distance_nm": 54.0,
+   "bearing_deg": 186.0,
+   "compass": "S",
+   "position": "16°02.7'N 82°09.1'E",
+   "lat": 16.0457,
+   "lon": 82.1523,
+   "area_km2": 1072.0,
+   "score": 0.881,
+   "sst_c": 27.25,
+   "chl_mg_m3": 1.099,
+   "confidence": "high",
+   "text": "Z10: 100 km (54 nautical miles) S of Kakinada, bearing 186°, near 16°02.7'N 82°09.1'E. Sea temperature 27.2°C, chlorophyll 1.10 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Kakinada",
+   "state": "Andhra Pradesh, India",
+   "rank": 3,
+   "zone_id": "Z12",
+   "distance_km": 108.9,
+   "distance_nm": 58.8,
+   "bearing_deg": 101.0,
+   "compass": "E",
+   "position": "16°45.1'N 83°15.2'E",
+   "lat": 16.7509,
+   "lon": 83.2542,
+   "area_km2": 1068.0,
+   "score": 0.865,
+   "sst_c": 27.17,
+   "chl_mg_m3": 0.31,
+   "confidence": "medium",
+   "text": "Z12: 109 km (59 nautical miles) E of Kakinada, bearing 101°, near 16°45.1'N 83°15.2'E. Sea temperature 27.2°C, chlorophyll 0.31 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 25.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Visakhapatnam",
+   "state": "Andhra Pradesh, India",
+   "rank": 1,
+   "zone_id": "Z12",
+   "distance_km": 104.5,
+   "distance_nm": 56.4,
+   "bearing_deg": 182.0,
+   "compass": "S",
+   "position": "16°45.1'N 83°15.2'E",
+   "lat": 16.7509,
+   "lon": 83.2542,
+   "area_km2": 1068.0,
+   "score": 0.865,
+   "sst_c": 27.17,
+   "chl_mg_m3": 0.31,
+   "confidence": "medium",
+   "text": "Z12: 104 km (56 nautical miles) S of Visakhapatnam, bearing 182°, near 16°45.1'N 83°15.2'E. Sea temperature 27.2°C, chlorophyll 0.31 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 25.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Visakhapatnam",
+   "state": "Andhra Pradesh, India",
+   "rank": 2,
+   "zone_id": "Z14",
+   "distance_km": 30.9,
+   "distance_nm": 16.7,
+   "bearing_deg": 84.0,
+   "compass": "E",
+   "position": "17°43.0'N 83°34.8'E",
+   "lat": 17.7172,
+   "lon": 83.5801,
+   "area_km2": 708.0,
+   "score": 0.848,
+   "sst_c": 26.8,
+   "chl_mg_m3": 0.726,
+   "confidence": "high",
+   "text": "Z14: 31 km (17 nautical miles) E of Visakhapatnam, bearing 84°, near 17°43.0'N 83°34.8'E. Sea temperature 26.8°C, chlorophyll 0.73 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   8.0,
+   78.0
+  ],
+  [
+   18.0,
+   85.0
+  ]
+ ]
+}
