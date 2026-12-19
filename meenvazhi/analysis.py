@@ -48,6 +48,10 @@ class ScoreResult:
     confidence: np.ndarray  # 2 = SST + chlorophyll, 1 = SST only (cloudy), 0 = land
     sst_front: np.ndarray  # degC per km
     chl_front: np.ndarray  # log10(mg/m3) per km
+    # 0..1 components, kept so each zone can explain its score
+    n_sst: np.ndarray | None = None
+    n_chl: np.ndarray | None = None
+    chl_level: np.ndarray | None = None
 
 
 def score(sst: np.ndarray, chl: np.ndarray, grid: Grid, cfg: ScoringConfig) -> ScoreResult:
@@ -73,7 +77,7 @@ def score(sst: np.ndarray, chl: np.ndarray, grid: Grid, cfg: ScoringConfig) -> S
     near = coastal_ring(sea, cfg.coast_buffer_cells)
     out = np.where(near, np.nan, out)
     conf = np.where(near, 0, conf)
-    return ScoreResult(out, conf, sst_front, chl_front)
+    return ScoreResult(out, conf, sst_front, chl_front, n_sst, n_chl, level)
 
 
 def coastal_ring(sea: np.ndarray, cells: int) -> np.ndarray:
@@ -101,6 +105,8 @@ class Zone:
     sst_c: float
     chl_mg_m3: float | None
     confidence: str  # "high" | "medium"
+    # Mean 0..1 score components over the zone's cells, plus the raw temperature change, for the "why" card.
+    why: dict | None = None
 
     def cell_bounds(self, grid: Grid) -> list[tuple[float, float, float, float]]:
         h = grid.res / 2
@@ -117,6 +123,23 @@ def smooth3(x: np.ndarray) -> np.ndarray:
     cnt = sum(c[1 + di: 1 + di + rows, 1 + dj: 1 + dj + cols] for di in (-1, 0, 1) for dj in (-1, 0, 1))
     with np.errstate(invalid="ignore", divide="ignore"):
         return np.where(valid, tot / cnt, np.nan)
+
+
+def _cell_mean(a: np.ndarray | None, ci: np.ndarray, cj: np.ndarray, scale: float = 1.0, nd: int = 3) -> float | None:
+    if a is None:
+        return None
+    v = a[ci, cj]
+    v = v[np.isfinite(v)]
+    return round(float(v.mean()) * scale, nd) if v.size else None
+
+
+def _explain(res: ScoreResult, ci: np.ndarray, cj: np.ndarray) -> dict:
+    return {
+        "temp_front": _cell_mean(res.n_sst, ci, cj),
+        "plankton_front": _cell_mean(res.n_chl, ci, cj),
+        "plankton_level": _cell_mean(res.chl_level, ci, cj),
+        "temp_change_c_per_10km": _cell_mean(res.sst_front, ci, cj, scale=10.0, nd=2),
+    }
 
 
 def extract_zones(res: ScoreResult, sst: np.ndarray, chl: np.ndarray, grid: Grid, cfg: ScoringConfig) -> list[Zone]:
@@ -164,6 +187,7 @@ def extract_zones(res: ScoreResult, sst: np.ndarray, chl: np.ndarray, grid: Grid
             sst_c=float(np.nanmean(sst[ci, cj])),
             chl_mg_m3=float(np.median(chl_vals)) if chl_vals.size else None,
             confidence="high" if (res.confidence[ci, cj] == 2).mean() >= 0.5 else "medium",
+            why=_explain(res, ci, cj),
         ))
         if len(zones) >= cfg.max_zones:
             break

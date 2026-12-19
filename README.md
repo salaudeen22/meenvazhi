@@ -18,7 +18,7 @@ before leaving the harbour: **where are fish likely to be today, and is it safe 
 
 | | |
 |---|---|
-| **Title** | Satellite-based Potential Fishing Zone (PFZ) advisory with sea-safety information, delivered to small-scale fishers in their own language |
+| **Title** | Satellite-based Potential Fishing Zone (PFZ) advisory with sea-safety information, delivered to small-scale fishers worldwide |
 | **Domain** | Fisheries · Blue Economy · Earth Observation · Disaster safety |
 | **Relevant programmes** | INCOIS PFZ advisory service; fisheries development and fisher-safety schemes (e.g. PM Matsya Sampada Yojana) |
 | **Users** | Small-scale and mechanised-boat fishers; fisheries department officers; cooperative societies |
@@ -40,7 +40,7 @@ Countries such as India already publish PFZ advisories built on this principle.
 - detects likely fishing zones and explains the reasoning;
 - tells each harbour (or the fisher's own GPS position) **distance, compass direction, GPS position**
   and **today's and tomorrow's sea state** for the best nearby zones;
-- works on low-end phones, offline, in local languages, with voice;
+- works on low-end phones, offline, with voice read-out;
 - runs at near-zero cost and is easy for any coastal state or country to adopt.
 
 **Success measures.** Advisory published every day without manual work. Under 3 seconds for a fisher to see
@@ -57,11 +57,11 @@ Over time, validated against catch records (see roadmap).
 | Am I safe? | 🟢/🟠/🔴 **sea state today and tomorrow** per zone and harbour (waves, wind, gusts, rain); red card border on dangerous days |
 | I'm already at sea | **📍 Use my location**: distances and directions from the phone's GPS (computed on the phone, never uploaded) |
 | Somewhere else | **Tap the map** to measure from any point |
-| Is it worth the fuel? | **Fuel and cost estimate** for the round trip, using the fisher's own boat speed, fuel use and diesel price (saved on the phone) |
+| Is it worth the fuel? | **Fuel estimate (litres)** for the round trip, using the fisher's own boat speed and fuel use (saved on the phone) |
 | No network at sea | **Works offline**: the last advisory and app are cached (PWA, installable to the home screen) |
 | Reading is hard | **🔊 Listen**: reads the advisory aloud (device text-to-speech); large numbers-first cards |
 | Tell my crew | **Share on WhatsApp**: one tap shares a plain-text advisory |
-| Language | English, Malayalam, Kannada (draft translations; native review welcome) |
+| Language | English, with voice read-out |
 | Rules and emergencies | **Seasonal fishing-ban banner** (e.g. India west coast 1 June–31 July), Coast Guard **1554**, **112**, **VHF channel 16** |
 | Daylight | Sunrise and sunset at the harbour |
 
@@ -164,7 +164,6 @@ tests/          unit and end-to-end tests (no network)
 
 - Validate zones against catch logs from cooperatives (hit rate and fuel saved).
 - Bathymetry (GEBCO) and depth in each advisory; mask protected areas and EEZ boundaries.
-- More languages (Tamil, Telugu, Marathi, Bengali, Spanish, French, Wolof) and voice in local languages.
 - SMS / IVR delivery for feature phones; per-species temperature preferences.
 - Ocean-current and upwelling indices; machine-learned weights once catch data is available.
 

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeenVazhi: the research behind it</title>
+<meta name="description" content="How satellite fishing-zone advisories work, how fish move, what fishers need, and how MeenVazhi computes its zones.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  :root { --navy:#0a2540; --teal:#0e7c86; --teal-50:#e6f4f5; --ink:#0f172a; --ink-2:#334155; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --card:#fff;
+    --safe:#15803d; --safe-bg:#dcfce7; --warn:#b45309; --warn-bg:#fef3c7; --bad:#b91c1c; --bad-bg:#fee2e2; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:linear-gradient(120deg,#0a2540,#0e5f86 55%,#0e7c86); color:#fff; padding:40px 20px 32px; }
+  header .in, main { max-width:980px; margin:0 auto; }
+  header h1 { margin:0 0 6px; font-size:30px; letter-spacing:-.01em; }
+  header p { margin:0; color:#cde8f0; max-width:720px; }
+  header a { color:#fff; font-weight:700; }
+  main { padding:8px 20px 60px; }
+  h2 { margin:40px 0 6px; font-size:22px; color:var(--navy); }
+  h2 small { display:block; font-size:14px; font-weight:500; color:var(--muted); margin-top:2px; }
+  .grid { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); margin-top:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; box-shadow:0 1px 2px rgba(15,23,42,.05); }
+  .stat { font-size:30px; font-weight:800; color:var(--teal); line-height:1.1; }
+  .card p { margin:6px 0 0; color:var(--ink-2); font-size:14.5px; }
+  .src { font-size:12.5px; color:var(--muted); margin-top:8px; }
+  .src a { color:var(--muted); }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:14px; font-size:14.5px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--teal-50); color:var(--navy); font-size:13px; text-transform:uppercase; letter-spacing:.03em; }
+  tr:last-child td { border-bottom:0; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; padding:2px 8px; border-radius:999px; }
+  .yes { background:var(--safe-bg); color:var(--safe); } .part { background:var(--warn-bg); color:var(--warn); } .no { background:var(--bad-bg); color:var(--bad); }
+  .strong { background:var(--safe-bg); color:var(--safe); } .medium { background:var(--warn-bg); color:var(--warn); } .weak { background:#f1f5f9; color:#475569; }
+  .flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:14px; }
+  .flow span { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:14px; font-weight:600; color:var(--navy); }
+  .flow b { color:var(--muted); }
+  .formula { font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace; background:var(--navy); color:#e2f3f5; padding:14px 16px; border-radius:10px; margin-top:12px; overflow-x:auto; }
+  .note { border-left:4px solid var(--warn); background:var(--warn-bg); padding:12px 14px; border-radius:8px; margin-top:14px; font-size:14.5px; }
+  ol.road { padding-left:20px; } ol.road li { margin:8px 0; }
+  .back { display:inline-block; margin-top:14px; background:#fff; color:var(--navy); padding:8px 14px; border-radius:999px; text-decoration:none; font-weight:700; }
+  footer { max-width:980px; margin:0 auto; padding:0 20px 40px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>The research behind MeenVazhi</h1>
+  <p>Why satellite fishing-zone advice works, how fish move, what fishers actually need, and exactly how MeenVazhi turns free satellite data into "where to go today". Every claim below links to its source.</p>
+  <a class="back" href="./">← Open the app</a>
+</div></header>
+
+<main>
+  <h2>1. Why it matters <small>Small-scale fishers are most of the world's fishers, and most have no free, interpreted advice.</small></h2>
+  <div class="grid">
+    <div class="card"><div class="stat">~60 million</div><p>people work in small-scale fisheries, about 90% of all capture-fishery jobs.</p>
+      <div class="src">FAO, Duke &amp; WorldFish, <a href="https://www.fao.org/3/cc6062en/cc6062en.pdf">Illuminating Hidden Harvests (2023)</a></div></div>
+    <div class="card"><div class="stat">~40%</div><p>of the world's fish catch comes from small-scale fisheries.</p>
+      <div class="src"><a href="https://www.fao.org/3/cc6062en/cc6062en.pdf">FAO IHH 2023</a></div></div>
+    <div class="card"><div class="stat">$99–159</div><p>per year for commercial satellite fishing charts (e.g. SeaView, Terrafin), mostly covering the Americas and showing raw charts, not advice.</p>
+      <div class="src"><a href="https://apps.apple.com/ca/app/seaview-mobile/id1633546151">SeaView</a> · <a href="https://apps.apple.com/ae/app/id585725567">Terrafin</a></div></div>
+    <div class="card"><div class="stat">2 countries</div><p>with long-running free government fishing-zone services found: India (INCOIS, since 1999) and Japan (JAFIC). Elsewhere it is mostly research.</p>
+      <div class="src"><a href="https://incois.gov.in/MarineFisheries/PfzAdvisory">INCOIS</a> · <a href="https://earth.jaxa.jp/conseo/en/casestudy/pdf/UC_JAFIC_1_e.pdf">JAFIC</a></div></div>
+  </div>
+
+  <h2>2. Does satellite fishing-zone advice work? <small>Mostly yes, but not everywhere. Testing matters.</small></h2>
+  <table>
+    <tr><th>Study</th><th>Result</th><th>Verdict</th></tr>
+    <tr><td>Goa, India: 290 paired purse-seine trips (2006–2012)</td><td>Catch 4,189 kg/h inside zones vs 1,784 kg/h outside; about 50% less time spent searching.</td><td><span class="tag yes">Works</span></td></tr>
+    <tr><td>Kerala, India (2006–2010)</td><td>Roughly 2–6 times more catch in notified zones.</td><td><span class="tag yes">Works</span></td></tr>
+    <tr><td>Mumbai, India (2017)</td><td>29 vs 25 kg/h; the difference was not statistically significant.</td><td><span class="tag part">Unclear</span></td></tr>
+  </table>
+  <div class="src">Sources: <a href="https://epubs.icar.org.in/index.php/IJF/article/view/44455">ICAR, Goa validation</a> · <a href="https://core.ac.uk/download/33020353.pdf">Kerala validation</a> · <a href="https://agris.fao.org/search/en/records/66743e7eeb5a381a3380e8fa">Mumbai study (FAO AGRIS)</a></div>
+
+  <h2>3. How fish move <small>What the science says, and what MeenVazhi does with it.</small></h2>
+  <table>
+    <tr><th>Finding</th><th>Evidence</th><th>What it means for the model</th></tr>
+    <tr><td><b>Fronts gather fish.</b> Where warm and cool water meet, plankton and the fish that eat it concentrate.</td><td><span class="tag strong">Strong</span></td>
+      <td>Fronts are the core of the score. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4330775">Woodson &amp; Litvin 2015, PNAS</a></td></tr>
+    <tr><td><b>Food fronts plus the right water.</b> 83% of free-school skipjack tuna sets were within 25 km of chlorophyll fronts in water of 0.12–5 mg/m³ chlorophyll and 21.6–30 °C.</td><td><span class="tag strong">Strong</span></td>
+      <td>A front only counts inside a suitable temperature and chlorophyll window. <a href="https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2017.00315/full">Druon et al. 2017</a></td></tr>
+    <tr><td><b>Fronts that last matter more</b> than ones seen for a single day.</td><td><span class="tag medium">Medium</span></td>
+      <td>Add a "how often was there a front in the last 7–14 days" term. <a href="https://plymsea.ac.uk/id/eprint/6139/">Miller &amp; Christodoulou 2014</a></td></tr>
+    <tr><td><b>Each species has a temperature window.</b> E.g. Pacific sardine: 90% of sightings at 11.8–15 °C; Indian oil sardine prefers about 27–29 °C.</td><td><span class="tag strong">Strong</span> per species</td>
+      <td>Add a temperature window per region. <a href="https://fisherybulletin.nmfs.noaa.gov/sites/default/files/demer.pdf">Zwolinski &amp; Demer</a> · <a href="https://incois.gov.in/documents/ITCOocean/FOFP/C8.pdf">INCOIS</a></td></tr>
+    <tr><td><b>Eddies</b> (spinning water) gather tuna, but whether clockwise or anticlockwise helps depends on species and place.</td><td><span class="tag strong">Strong</span> for tuna</td>
+      <td>An eddy layer from sea-level satellites, set per region. <a href="https://www.nature.com/articles/s41586-022-05162-6">Arostegui et al. 2022, Nature</a></td></tr>
+    <tr><td><b>Upwelling has a sweet spot:</b> moderate winds (about 5–6 m/s) help small pelagic fish; strong wind hurts them and stops purse-seining above about 8 m/s.</td><td><span class="tag medium">Medium</span></td>
+      <td>Already used for safety; could add an upwelling index. <a href="https://swfsc-publications.fisheries.noaa.gov/publications/CR/1991/9108.PDF">NOAA / Bakun</a></td></tr>
+    <tr><td><b>Fish move up and down</b> by day and night; skipjack spend much of the day below the thermocline.</td><td><span class="tag medium">Medium</span></td>
+      <td>Surface satellites can't see everything; mixed-layer depth could help for tuna. <a href="https://fisherybulletin.nmfs.noaa.gov/sites/default/files/pdf-content/2007/1053/schaefer.pdf">Schaefer 2007</a></td></tr>
+    <tr><td><b>Moon phase:</b> some studies find lower sardine catch at full moon; others disagree.</td><td><span class="tag weak">Weak</span></td>
+      <td>Show as information only, not in the score. <a href="https://trjfas.org/pdf.php?id=14831">Izmir Bay study</a></td></tr>
+    <tr><td><b>Climate is moving fish:</b> hundreds of species are shifting with warming water, and heatwaves disrupted Kerala's oil sardine in 2023–24.</td><td><span class="tag medium">Medium</span></td>
+      <td>Compare against recent conditions, not old fixed numbers. <a href="https://www.nature.com/articles/s41586-023-06449-y">Fredston et al. 2023, Nature</a></td></tr>
+  </table>
+
+  <h2>4. What fishers need <small>From fisher studies and existing apps worldwide, and what MeenVazhi already covers.</small></h2>
+  <table>
+    <tr><th>Need</th><th>Evidence</th><th>MeenVazhi</th></tr>
+    <tr><td>Storm and cyclone warnings that reach them before they leave</td><td><span class="tag strong">Strong</span></td><td><span class="tag part">Partly</span> sea forecast, no cyclone alert yet</td></tr>
+    <tr><td>Forecasts they can trust (many ignore warnings that seem too cautious)</td><td><span class="tag strong">Strong</span></td><td><span class="tag part">Partly</span> clear Calm / Moderate / Rough verdict</td></tr>
+    <tr><td>Works with poor signal and costly data</td><td><span class="tag strong">Strong</span></td><td><span class="tag yes">Yes</span> offline, light, WhatsApp share</td></tr>
+    <tr><td>Where to fish: distance, direction, coordinates</td><td><span class="tag medium">Medium</span></td><td><span class="tag yes">Yes</span> plus travel time and fuel</td></tr>
+    <tr><td>SOS that sends their GPS position</td><td><span class="tag medium">Medium</span></td><td><span class="tag part">Partly</span> emergency numbers only</td></tr>
+    <tr><td>Sea-border warning (arrests in the Palk Bay)</td><td><span class="tag strong">Strong</span> locally</td><td><span class="tag no">No</span></td></tr>
+    <tr><td>Market prices</td><td><span class="tag strong">Strong</span> that it is valued</td><td><span class="tag no">No</span> no free global data</td></tr>
+    <tr><td>Catch and expense logbook</td><td><span class="tag medium">Medium</span></td><td><span class="tag no">No</span></td></tr>
+    <tr><td>Tides, currents, moon phase</td><td><span class="tag medium">Medium</span></td><td><span class="tag no">No</span></td></tr>
+    <tr><td>Voice and simple icons for low literacy</td><td><span class="tag medium">Medium</span></td><td><span class="tag part">Partly</span> voice read-out</td></tr>
+  </table>
+  <div class="src">Sources: <a href="https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/casestudy_indiafisherfriend_feb2019.pdf">Fisher Friend (MSSRF)</a> ·
+    <a href="https://www.ischool.berkeley.edu/research/publications/2013/revisiting-fishers-kerala-india">Burrell, Berkeley</a> ·
+    <a href="https://www.frontiersin.org/articles/10.3389/fenvs.2022.951245/full">Forecast trust study</a> ·
+    <a href="https://www.worldwildlife.org/stories/how-a-mobile-app-facilitated-a-technological-revolution-in-the-peruvian-artisanal-fishing-sector">TrazApp, Peru</a> ·
+    <a href="https://oceanriskalliance.org/project/pescadata-app/">PescaData</a> ·
+    <a href="https://www.fao.org/fishing-safety/en/">FAO fishing safety</a> ·
+    <a href="https://birch.wp.st-andrews.ac.uk/projects/apps-for-limited-literacy-all-in-small-scale-fisheries-ssf/">St Andrews, limited-literacy apps</a></div>
+
+  <h2>5. How MeenVazhi works <small>A daily data pipeline. Free data, no servers, open source.</small></h2>
+  <div class="flow">
+    <span>NOAA satellites<br><small>water temperature + plankton</small></span><b>→</b>
+    <span>Clean &amp; grid<br><small>~11 km squares, cloud-filled</small></span><b>→</b>
+    <span>Quality checks<br><small>stale or bad data is not published</small></span><b>→</b>
+    <span>Score &amp; find spots<br><small>fronts + plankton</small></span><b>→</b>
+    <span>Sea forecast<br><small>waves, wind, gusts</small></span><b>→</b>
+    <span>Per harbour<br><small>distance, direction, time, fuel</small></span><b>→</b>
+    <span>Website + SQL<br><small>27 coastal areas worldwide</small></span>
+  </div>
+  <div class="formula">score = 0.45 × temperature front + 0.25 × plankton front + 0.30 × plankton level (best 0.3–3 mg/m³)</div>
+  <p>This uses the same ingredients as India's official INCOIS advisories, which combine temperature fronts, plankton fronts above 0.3 mg/m³ and eddies
+    (<a href="https://mosdac.gov.in/pfz/assets/documents/pfz.pdf">MOSDAC</a>). Spots are ranked for each harbour with <b>calm sea first</b>, then fish score discounted by distance, so a good spot nearby beats a slightly better one far away.</p>
+  <div class="note"><b>Honest limits.</b> MeenVazhi has not yet been tested against real catches, and its weights come from published science rather than being fitted to data. It shows where fish are more likely, not where they are guaranteed. Always follow official warnings.</div>
+
+  <h2>6. Next steps from the research</h2>
+  <ol class="road">
+    <li><b>Test it against real fishing:</b> compare spots with Global Fishing Watch's free daily fishing-hours data, which uses the same 0.1° grid (<a href="https://globalfishingwatch.org/?p=6131">GFW</a>).</li>
+    <li><b>Cyclone and storm alerts</b> from GDACS (free, worldwide).</li>
+    <li><b>Temperature windows per region</b> and <b>front persistence</b> over 7–14 days, to cut false spots.</li>
+    <li><b>One-tap SOS</b> that shares GPS position by SMS or WhatsApp.</li>
+    <li><b>Currents, approximate tides and moon phase</b> from Open-Meteo, plus an offline catch logbook.</li>
+  </ol>
+</main>
+<footer>MeenVazhi is an independent open-source project, not an official service. <a href="https://github.com/salaudeen22/meenvazhi">Source code on GitHub</a>.</footer>
+</body>
+</html>

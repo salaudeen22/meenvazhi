@@ -96,7 +96,12 @@ def write_site(out: Path, payload: dict, geojson: dict, grid: Grid, sst: np.ndar
     index_path = out / "data" / "regions.json"
     index = json.loads(index_path.read_text()) if index_path.exists() else {"regions": []}
     entry = {"id": rid, "name": payload["region"], "bounds": payload["bounds"], "run_date": payload["run_date"],
-             "zones_count": payload["zones_count"]}
+             "zones_count": payload["zones_count"],
+             "group": payload.get("region_group", ""),
+             # harbour list with today's sea state, for the worldwide harbour picker
+             "harbours": [{"name": h["name"], "state": h["state"], "lat": h["lat"], "lon": h["lon"],
+                           "level": h["sea"][0]["level"] if h.get("sea") else "unknown"}
+                          for h in payload.get("harbours", [])]}
     index["regions"] = sorted([r for r in index["regions"] if r["id"] != rid] + [entry], key=lambda r: r["name"])
     index_path.write_text(json.dumps(index, indent=1, ensure_ascii=False))
     for f in WEB_DIR.iterdir():

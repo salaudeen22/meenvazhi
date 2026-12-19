@@ -34,6 +34,13 @@ self.addEventListener("fetch", (e) => {
       caches.open(DATA_CACHE).then((c) => c.put(req, copy));
       return res;
     }).catch(() => caches.match(req, { ignoreSearch: true })));
+  } else if (url.hostname.endsWith("open-meteo.com")) {
+    // Live sea state: always try the network; keep the last answer for use out of signal range.
+    e.respondWith(fetch(req).then((res) => {
+      const copy = res.clone();
+      caches.open(DATA_CACHE).then((c) => c.put(req, copy));
+      return res;
+    }).catch(() => caches.match(req)));
   } else if (url.hostname.endsWith("arcgisonline.com")) {
     e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {
       const copy = res.clone();
