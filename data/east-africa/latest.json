@@ -1,0 +1,1229 @@
+{
+ "run_date": "2026-12-19",
+ "region": "East Africa: Kenya and Tanzania",
+ "region_id": "east-africa",
+ "region_group": "Africa",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.977,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "4146 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "98% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:22:55+00:00",
+ "harbours": [
+  {
+   "name": "Malindi",
+   "state": "Kenya",
+   "lat": -3.22,
+   "lon": 40.12,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 16.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 18.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:07",
+   "sunset": "2026-12-19T18:25"
+  },
+  {
+   "name": "Mombasa",
+   "state": "Kenya",
+   "lat": -4.06,
+   "lon": 39.67,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 15.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 17.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 2.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:07",
+   "sunset": "2026-12-19T18:29"
+  },
+  {
+   "name": "Zanzibar",
+   "state": "Tanzania",
+   "lat": -6.16,
+   "lon": 39.19,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.1,
+     "wind_kmh": 12.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 16.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 2.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:05",
+   "sunset": "2026-12-19T18:34"
+  },
+  {
+   "name": "Dar es Salaam",
+   "state": "Tanzania",
+   "lat": -6.82,
+   "lon": 39.29,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 10.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 12.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:04",
+   "sunset": "2026-12-19T18:35"
+  },
+  {
+   "name": "Mtwara",
+   "state": "Tanzania",
+   "lat": -10.27,
+   "lon": 40.19,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 12.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 2.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:54",
+   "sunset": "2026-12-19T18:38"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency (Kenya)",
+   "number": "999"
+  }
+ ],
+ "authority": null,
+ "build": "202612191522",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": -6.05,
+   "lon": 38.925000000000004,
+   "area_km2": 492.92449920307325,
+   "score": 1.0,
+   "sst_c": 29.84374375,
+   "chl_mg_m3": 1.8058823,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.23
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 5.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": -2.8694932197962633,
+   "lon": 40.309746609898134,
+   "area_km2": 618.8294255864357,
+   "score": 0.9937051239354767,
+   "sst_c": 29.179827183333334,
+   "chl_mg_m3": 0.40849596,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.979,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 24.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": -7.570788897880073,
+   "lon": 39.409737034039985,
+   "area_km2": 614.2065054685376,
+   "score": 0.9934687881591888,
+   "sst_c": 29.133160349999997,
+   "chl_mg_m3": 2.5994031,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.956,
+    "plankton_level": 0.85,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": -8.284213591378004,
+   "lon": 39.482893204311,
+   "area_km2": 735.7712373552725,
+   "score": 0.9934413643533947,
+   "sst_c": 29.637355041666666,
+   "chl_mg_m3": 0.817778535,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.978,
+    "temp_change_c_per_10km": 0.18
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 18.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": -8.827037156701275,
+   "lon": 39.50905522426822,
+   "area_km2": 612.2631026821249,
+   "score": 0.9661788179426513,
+   "sst_c": 29.623382794444446,
+   "chl_mg_m3": 1.30354005,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.931,
+    "plankton_front": 1.0,
+    "plankton_level": 0.888,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 13.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": -10.900583088601499,
+   "lon": 40.59798799830058,
+   "area_km2": 486.7427026082592,
+   "score": 0.9613165878321523,
+   "sst_c": 29.45186879166667,
+   "chl_mg_m3": 2.2244406999999997,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.914,
+    "plankton_front": 1.0,
+    "plankton_level": 0.897,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 16.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 19.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": -6.480986228471998,
+   "lon": 39.338990121566304,
+   "area_km2": 861.9098971462641,
+   "score": 0.9535230155550352,
+   "sst_c": 29.17463676984127,
+   "chl_mg_m3": 0.3625184075,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.959,
+    "plankton_front": 0.84,
+    "plankton_level": 0.924,
+    "temp_change_c_per_10km": 0.22
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 22.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": -2.15058949859235,
+   "lon": 41.102652689704755,
+   "area_km2": 743.0043719325822,
+   "score": 0.9496191036083726,
+   "sst_c": 29.292679120370366,
+   "chl_mg_m3": 4.2669135375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.994,
+    "plankton_front": 1.0,
+    "plankton_level": 0.593,
+    "temp_change_c_per_10km": 0.2
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 21.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": -7.65084959698736,
+   "lon": 39.759913715136534,
+   "area_km2": 1105.3653057974072,
+   "score": 0.9015107502857114,
+   "sst_c": 29.085642179012343,
+   "chl_mg_m3": 1.0374313575,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.865,
+    "plankton_front": 0.843,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": -4.861584781491357,
+   "lon": 39.30452504821781,
+   "area_km2": 617.3697397242037,
+   "score": 0.8796051107780958,
+   "sst_c": 29.146993900000002,
+   "chl_mg_m3": 0.34010902,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.801,
+    "plankton_front": 1.0,
+    "plankton_level": 0.898,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 18.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": -5.897336144883398,
+   "lon": 39.33332332897246,
+   "area_km2": 739.5896557088756,
+   "score": 0.8570693620183603,
+   "sst_c": 29.295271708333335,
+   "chl_mg_m3": 1.25338795,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.782,
+    "plankton_front": 1.0,
+    "plankton_level": 0.707,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": -5.459792542609724,
+   "lon": 39.18384697930152,
+   "area_km2": 863.5071447568007,
+   "score": 0.7888574046399416,
+   "sst_c": 29.34546998809524,
+   "chl_mg_m3": 0.377584205,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.716,
+    "plankton_front": 0.811,
+    "plankton_level": 0.98,
+    "temp_change_c_per_10km": 0.09
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": -6.805637453554908,
+   "lon": 39.57472013857559,
+   "area_km2": 738.2719337265157,
+   "score": 0.7363153552498304,
+   "sst_c": 28.93610525,
+   "chl_mg_m3": 0.21285035,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.752,
+    "plankton_front": 0.787,
+    "plankton_level": 0.671,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": -3.2362606907639173,
+   "lon": 40.29213160344621,
+   "area_km2": 742.3319513931802,
+   "score": 0.7344250494394512,
+   "sst_c": 28.832632916666668,
+   "chl_mg_m3": 0.28469216750000004,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.563,
+    "plankton_front": 0.991,
+    "plankton_level": 0.776,
+    "temp_change_c_per_10km": 0.09
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": -2.567264359567936,
+   "lon": 40.7786499816254,
+   "area_km2": 742.772284592816,
+   "score": 0.7101986227664138,
+   "sst_c": 28.689716222222227,
+   "chl_mg_m3": 0.2006669775,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.735,
+    "plankton_front": 0.821,
+    "plankton_level": 0.58,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Malindi",
+   "state": "Kenya",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 44.3,
+   "distance_nm": 23.9,
+   "bearing_deg": 28.0,
+   "compass": "NNE",
+   "position": "2°52.2'S 40°18.6'E",
+   "lat": -2.8695,
+   "lon": 40.3097,
+   "area_km2": 619.0,
+   "score": 0.994,
+   "sst_c": 29.18,
+   "chl_mg_m3": 0.408,
+   "confidence": "high",
+   "text": "Z02: 44 km (24 nautical miles) NNE of Malindi, bearing 28°, near 2°52.2'S 40°18.6'E. Sea temperature 29.2°C, chlorophyll 0.41 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 24.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Malindi",
+   "state": "Kenya",
+   "rank": 2,
+   "zone_id": "Z14",
+   "distance_km": 19.2,
+   "distance_nm": 10.4,
+   "bearing_deg": 95.0,
+   "compass": "E",
+   "position": "3°14.2'S 40°17.5'E",
+   "lat": -3.2363,
+   "lon": 40.2921,
+   "area_km2": 742.0,
+   "score": 0.734,
+   "sst_c": 28.83,
+   "chl_mg_m3": 0.285,
+   "confidence": "high",
+   "text": "Z14: 19 km (10 nautical miles) E of Malindi, bearing 95°, near 3°14.2'S 40°17.5'E. Sea temperature 28.8°C, chlorophyll 0.28 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Malindi",
+   "state": "Kenya",
+   "rank": 3,
+   "zone_id": "Z15",
+   "distance_km": 103.0,
+   "distance_nm": 55.6,
+   "bearing_deg": 45.0,
+   "compass": "NE",
+   "position": "2°34.0'S 40°46.7'E",
+   "lat": -2.5673,
+   "lon": 40.7786,
+   "area_km2": 743.0,
+   "score": 0.71,
+   "sst_c": 28.69,
+   "chl_mg_m3": 0.201,
+   "confidence": "high",
+   "text": "Z15: 103 km (56 nautical miles) NE of Malindi, bearing 45°, near 2°34.0'S 40°46.7'E. Sea temperature 28.7°C, chlorophyll 0.20 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Mombasa",
+   "state": "Kenya",
+   "rank": 1,
+   "zone_id": "Z10",
+   "distance_km": 97.9,
+   "distance_nm": 52.9,
+   "bearing_deg": 204.0,
+   "compass": "SSW",
+   "position": "4°51.7'S 39°18.3'E",
+   "lat": -4.8616,
+   "lon": 39.3045,
+   "area_km2": 617.0,
+   "score": 0.88,
+   "sst_c": 29.15,
+   "chl_mg_m3": 0.34,
+   "confidence": "high",
+   "text": "Z10: 98 km (53 nautical miles) SSW of Mombasa, bearing 204°, near 4°51.7'S 39°18.3'E. Sea temperature 29.1°C, chlorophyll 0.34 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 18.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "harbour": "Mombasa",
+   "state": "Kenya",
+   "rank": 2,
+   "zone_id": "Z14",
+   "distance_km": 114.7,
+   "distance_nm": 61.9,
+   "bearing_deg": 37.0,
+   "compass": "NE",
+   "position": "3°14.2'S 40°17.5'E",
+   "lat": -3.2363,
+   "lon": 40.2921,
+   "area_km2": 742.0,
+   "score": 0.734,
+   "sst_c": 28.83,
+   "chl_mg_m3": 0.285,
+   "confidence": "high",
+   "text": "Z14: 115 km (62 nautical miles) NE of Mombasa, bearing 37°, near 3°14.2'S 40°17.5'E. Sea temperature 28.8°C, chlorophyll 0.28 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Zanzibar",
+   "state": "Tanzania",
+   "rank": 1,
+   "zone_id": "Z01",
+   "distance_km": 31.8,
+   "distance_nm": 17.1,
+   "bearing_deg": 293.0,
+   "compass": "WNW",
+   "position": "6°03.0'S 38°55.5'E",
+   "lat": -6.05,
+   "lon": 38.925,
+   "area_km2": 493.0,
+   "score": 1.0,
+   "sst_c": 29.84,
+   "chl_mg_m3": 1.806,
+   "confidence": "medium",
+   "text": "Z01: 32 km (17 nautical miles) WNW of Zanzibar, bearing 293°, near 6°03.0'S 38°55.5'E. Sea temperature 29.8°C, chlorophyll 1.81 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 5.0
+    }
+   ]
+  },
+  {
+   "harbour": "Zanzibar",
+   "state": "Tanzania",
+   "rank": 2,
+   "zone_id": "Z07",
+   "distance_km": 39.3,
+   "distance_nm": 21.2,
+   "bearing_deg": 155.0,
+   "compass": "SSE",
+   "position": "6°28.9'S 39°20.3'E",
+   "lat": -6.481,
+   "lon": 39.339,
+   "area_km2": 862.0,
+   "score": 0.954,
+   "sst_c": 29.17,
+   "chl_mg_m3": 0.363,
+   "confidence": "high",
+   "text": "Z07: 39 km (21 nautical miles) SSE of Zanzibar, bearing 155°, near 6°28.9'S 39°20.3'E. Sea temperature 29.2°C, chlorophyll 0.36 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 22.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Zanzibar",
+   "state": "Tanzania",
+   "rank": 3,
+   "zone_id": "Z11",
+   "distance_km": 33.2,
+   "distance_nm": 17.9,
+   "bearing_deg": 28.0,
+   "compass": "NNE",
+   "position": "5°53.8'S 39°20.0'E",
+   "lat": -5.8973,
+   "lon": 39.3333,
+   "area_km2": 740.0,
+   "score": 0.857,
+   "sst_c": 29.3,
+   "chl_mg_m3": 1.253,
+   "confidence": "medium",
+   "text": "Z11: 33 km (18 nautical miles) NNE of Zanzibar, bearing 28°, near 5°53.8'S 39°20.0'E. Sea temperature 29.3°C, chlorophyll 1.25 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "harbour": "Dar es Salaam",
+   "state": "Tanzania",
+   "rank": 1,
+   "zone_id": "Z07",
+   "distance_km": 38.1,
+   "distance_nm": 20.6,
+   "bearing_deg": 8.0,
+   "compass": "N",
+   "position": "6°28.9'S 39°20.3'E",
+   "lat": -6.481,
+   "lon": 39.339,
+   "area_km2": 862.0,
+   "score": 0.954,
+   "sst_c": 29.17,
+   "chl_mg_m3": 0.363,
+   "confidence": "high",
+   "text": "Z07: 38 km (21 nautical miles) N of Dar es Salaam, bearing 8°, near 6°28.9'S 39°20.3'E. Sea temperature 29.2°C, chlorophyll 0.36 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 22.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Dar es Salaam",
+   "state": "Tanzania",
+   "rank": 2,
+   "zone_id": "Z03",
+   "distance_km": 84.5,
+   "distance_nm": 45.6,
+   "bearing_deg": 171.0,
+   "compass": "S",
+   "position": "7°34.2'S 39°24.6'E",
+   "lat": -7.5708,
+   "lon": 39.4097,
+   "area_km2": 614.0,
+   "score": 0.993,
+   "sst_c": 29.13,
+   "chl_mg_m3": 2.599,
+   "confidence": "high",
+   "text": "Z03: 84 km (46 nautical miles) S of Dar es Salaam, bearing 171°, near 7°34.2'S 39°24.6'E. Sea temperature 29.1°C, chlorophyll 2.60 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Dar es Salaam",
+   "state": "Tanzania",
+   "rank": 3,
+   "zone_id": "Z01",
+   "distance_km": 94.6,
+   "distance_nm": 51.1,
+   "bearing_deg": 335.0,
+   "compass": "NNW",
+   "position": "6°03.0'S 38°55.5'E",
+   "lat": -6.05,
+   "lon": 38.925,
+   "area_km2": 493.0,
+   "score": 1.0,
+   "sst_c": 29.84,
+   "chl_mg_m3": 1.806,
+   "confidence": "medium",
+   "text": "Z01: 95 km (51 nautical miles) NNW of Dar es Salaam, bearing 335°, near 6°03.0'S 38°55.5'E. Sea temperature 29.8°C, chlorophyll 1.81 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 5.0
+    }
+   ]
+  },
+  {
+   "harbour": "Mtwara",
+   "state": "Tanzania",
+   "rank": 1,
+   "zone_id": "Z06",
+   "distance_km": 83.1,
+   "distance_nm": 44.9,
+   "bearing_deg": 148.0,
+   "compass": "SSE",
+   "position": "10°54.0'S 40°35.9'E",
+   "lat": -10.9006,
+   "lon": 40.598,
+   "area_km2": 487.0,
+   "score": 0.961,
+   "sst_c": 29.45,
+   "chl_mg_m3": 2.224,
+   "confidence": "high",
+   "text": "Z06: 83 km (45 nautical miles) SSE of Mtwara, bearing 148°, near 10°54.0'S 40°35.9'E. Sea temperature 29.4°C, chlorophyll 2.22 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 16.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 19.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 1.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   -11.0,
+   38.5
+  ],
+  [
+   -1.5,
+   44.0
+  ]
+ ]
+}

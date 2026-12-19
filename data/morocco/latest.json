@@ -1,0 +1,1277 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Morocco: Atlantic coast",
+ "region_id": "morocco",
+ "region_group": "Africa",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.98,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "3526 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "98% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:22:14+00:00",
+ "harbours": [
+  {
+   "name": "Safi",
+   "state": "Morocco",
+   "lat": 32.3,
+   "lon": -9.24,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.7 m"
+     ],
+     "wave_m": 2.7,
+     "wind_kmh": 15.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 5.4 m"
+     ],
+     "wave_m": 5.4,
+     "wind_kmh": 18.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:32",
+   "sunset": "2026-12-19T17:35"
+  },
+  {
+   "name": "Essaouira",
+   "state": "Morocco",
+   "lat": 31.51,
+   "lon": -9.77,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.8 m"
+     ],
+     "wave_m": 2.8,
+     "wind_kmh": 14.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 5.9 m",
+      "wind up to 34 km/h",
+      "gusts up to 60 km/h"
+     ],
+     "wave_m": 5.9,
+     "wind_kmh": 34.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:33",
+   "sunset": "2026-12-19T17:39"
+  },
+  {
+   "name": "Agadir",
+   "state": "Morocco",
+   "lat": 30.42,
+   "lon": -9.62,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 13.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.5 m"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 9.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:29",
+   "sunset": "2026-12-19T17:41"
+  },
+  {
+   "name": "Tan-Tan",
+   "state": "Morocco",
+   "lat": 28.49,
+   "lon": -11.33,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 15.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 4.7 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 4.7,
+     "wind_kmh": 34.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:32",
+   "sunset": "2026-12-19T17:52"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [],
+ "authority": null,
+ "build": "202612191522",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 27.799999999999997,
+   "lon": -13.2,
+   "area_km2": 438.4739694092832,
+   "score": 1.0,
+   "sst_c": 19.3295773125,
+   "chl_mg_m3": 1.82890719375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.7
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.7 m",
+      "wind up to 43 km/h"
+     ],
+     "wave_m": 2.7,
+     "wind_kmh": 43.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 33.410000000000004,
+   "lon": -8.47,
+   "area_km2": 517.2179532357818,
+   "score": 1.0,
+   "sst_c": 18.3919939,
+   "chl_mg_m3": 1.1375148,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.68
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.0 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 3.0,
+     "wind_kmh": 35.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.1 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 6.1,
+     "wind_kmh": 33.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 29.48363422404123,
+   "lon": -10.282842676249558,
+   "area_km2": 647.2402314137914,
+   "score": 0.9926939154752814,
+   "sst_c": 18.03860509722222,
+   "chl_mg_m3": 1.1738604000000001,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.965,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.79
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 11.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.1 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 6.1,
+     "wind_kmh": 44.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 34.0094115586284,
+   "lon": -7.0706782828952885,
+   "area_km2": 513.6169149651379,
+   "score": 0.9855022427145107,
+   "sst_c": 18.288827200000004,
+   "chl_mg_m3": 0.8567567,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.942,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.6
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.0 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 3.0,
+     "wind_kmh": 38.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 5.6 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 5.6,
+     "wind_kmh": 38.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 33.08234134123377,
+   "lon": -8.88234134123377,
+   "area_km2": 622.9853370031101,
+   "score": 0.9853382831162882,
+   "sst_c": 18.574160555555554,
+   "chl_mg_m3": 1.0565237299999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.977,
+    "plankton_front": 0.983,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.78
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.1 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 3.1,
+     "wind_kmh": 35.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.2 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 6.2,
+     "wind_kmh": 32.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 29.970448093889402,
+   "lon": -9.909909597774481,
+   "area_km2": 536.757187632227,
+   "score": 0.9779467587323643,
+   "sst_c": 18.4801605,
+   "chl_mg_m3": 0.656275005,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.912,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.62
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 13.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 5.6 m",
+      "wind up to 53 km/h",
+      "gusts up to 76 km/h"
+     ],
+     "wave_m": 5.6,
+     "wind_kmh": 53.0,
+     "gust_kmh": 76.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 28.950335337294167,
+   "lon": -11.149987347785368,
+   "area_km2": 975.9275675220877,
+   "score": 0.9696017983369463,
+   "sst_c": 18.827216222222223,
+   "chl_mg_m3": 0.72707458,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.978,
+    "plankton_front": 0.945,
+    "plankton_level": 0.977,
+    "temp_change_c_per_10km": 0.68
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.0 m",
+      "wind up to 46 km/h",
+      "gusts up to 63 km/h"
+     ],
+     "wave_m": 6.0,
+     "wind_kmh": 46.0,
+     "gust_kmh": 63.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 27.10176183715366,
+   "lon": -13.901761837153657,
+   "area_km2": 441.26558562024474,
+   "score": 0.9659626232270704,
+   "sst_c": 20.089160708333335,
+   "chl_mg_m3": 1.012373475,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.864,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.96
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 22.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.8 m",
+      "wind up to 45 km/h",
+      "gusts up to 64 km/h"
+     ],
+     "wave_m": 2.8,
+     "wind_kmh": 45.0,
+     "gust_kmh": 64.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 32.34910538744187,
+   "lon": -9.548306605660205,
+   "area_km2": 942.1930620113591,
+   "score": 0.9491853342988938,
+   "sst_c": 18.047401324074073,
+   "chl_mg_m3": 1.10089035,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.981,
+    "plankton_front": 0.837,
+    "plankton_level": 0.996,
+    "temp_change_c_per_10km": 0.68
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 28.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.1 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 6.1,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 29.254354680370692,
+   "lon": -10.653933248218475,
+   "area_km2": 973.0875406115038,
+   "score": 0.9491469832658329,
+   "sst_c": 18.781660638888887,
+   "chl_mg_m3": 1.347777835,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.975,
+    "plankton_front": 0.905,
+    "plankton_level": 0.947,
+    "temp_change_c_per_10km": 0.68
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.1 m",
+      "wind up to 47 km/h",
+      "gusts up to 65 km/h"
+     ],
+     "wave_m": 6.1,
+     "wind_kmh": 47.0,
+     "gust_kmh": 65.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 27.451555408760463,
+   "lon": -13.551300419000375,
+   "area_km2": 989.724837368162,
+   "score": 0.9340152309441881,
+   "sst_c": 19.46027162037037,
+   "chl_mg_m3": 1.5760256,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.982,
+    "plankton_front": 0.809,
+    "plankton_level": 0.966,
+    "temp_change_c_per_10km": 0.94
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 41.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 31.850527876345364,
+   "lon": -10.05346030759208,
+   "area_km2": 947.3650183128387,
+   "score": 0.9251942260805751,
+   "sst_c": 18.033142064814815,
+   "chl_mg_m3": 1.03804242,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.928,
+    "plankton_front": 0.831,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.54
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.0 m"
+     ],
+     "wave_m": 3.0,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.3 m",
+      "wind up to 44 km/h",
+      "gusts up to 60 km/h"
+     ],
+     "wave_m": 6.3,
+     "wind_kmh": 44.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 33.581620541534,
+   "lon": -8.069498636304502,
+   "area_km2": 722.6964482113649,
+   "score": 0.9222143526097091,
+   "sst_c": 18.250946226190475,
+   "chl_mg_m3": 1.10785138,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.923,
+    "plankton_front": 0.967,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.55
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.1 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 3.1,
+     "wind_kmh": 38.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.3 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 6.3,
+     "wind_kmh": 35.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 30.75155415024454,
+   "lon": -10.242088650702174,
+   "area_km2": 958.4888235298611,
+   "score": 0.9185994190909378,
+   "sst_c": 18.726104907407407,
+   "chl_mg_m3": 0.49436087500000003,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.929,
+    "plankton_front": 0.823,
+    "plankton_level": 0.983,
+    "temp_change_c_per_10km": 0.62
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 18.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.4 m",
+      "wind up to 64 km/h",
+      "gusts up to 93 km/h"
+     ],
+     "wave_m": 6.4,
+     "wind_kmh": 64.0,
+     "gust_kmh": 93.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 32.748689141289624,
+   "lon": -9.348642516009248,
+   "area_km2": 938.0038166931844,
+   "score": 0.9162570694171239,
+   "sst_c": 18.37545696296296,
+   "chl_mg_m3": 0.74365273,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.96,
+    "plankton_front": 0.801,
+    "plankton_level": 0.947,
+    "temp_change_c_per_10km": 0.63
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.1 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 3.1,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.2 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 6.2,
+     "wind_kmh": 30.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Safi",
+   "state": "Morocco",
+   "rank": 1,
+   "zone_id": "Z09",
+   "distance_km": 29.5,
+   "distance_nm": 15.9,
+   "bearing_deg": 281.0,
+   "compass": "W",
+   "position": "32°20.9'N 9°32.9'W",
+   "lat": 32.3491,
+   "lon": -9.5483,
+   "area_km2": 942.0,
+   "score": 0.949,
+   "sst_c": 18.05,
+   "chl_mg_m3": 1.101,
+   "confidence": "high",
+   "text": "Z09: 30 km (16 nautical miles) W of Safi, bearing 281°, near 32°20.9'N 9°32.9'W. Sea temperature 18.1°C, chlorophyll 1.10 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 28.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.1 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 6.1,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Safi",
+   "state": "Morocco",
+   "rank": 2,
+   "zone_id": "Z15",
+   "distance_km": 50.9,
+   "distance_nm": 27.5,
+   "bearing_deg": 348.0,
+   "compass": "NNW",
+   "position": "32°44.9'N 9°20.9'W",
+   "lat": 32.7487,
+   "lon": -9.3486,
+   "area_km2": 938.0,
+   "score": 0.916,
+   "sst_c": 18.38,
+   "chl_mg_m3": 0.744,
+   "confidence": "high",
+   "text": "Z15: 51 km (28 nautical miles) NNW of Safi, bearing 348°, near 32°44.9'N 9°20.9'W. Sea temperature 18.4°C, chlorophyll 0.74 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.1 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 3.1,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.2 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 6.2,
+     "wind_kmh": 30.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Safi",
+   "state": "Morocco",
+   "rank": 3,
+   "zone_id": "Z05",
+   "distance_km": 93.2,
+   "distance_nm": 50.3,
+   "bearing_deg": 21.0,
+   "compass": "NNE",
+   "position": "33°04.9'N 8°52.9'W",
+   "lat": 33.0823,
+   "lon": -8.8823,
+   "area_km2": 623.0,
+   "score": 0.985,
+   "sst_c": 18.57,
+   "chl_mg_m3": 1.057,
+   "confidence": "high",
+   "text": "Z05: 93 km (50 nautical miles) NNE of Safi, bearing 21°, near 33°04.9'N 8°52.9'W. Sea temperature 18.6°C, chlorophyll 1.06 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.1 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 3.1,
+     "wind_kmh": 35.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.2 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 6.2,
+     "wind_kmh": 32.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Essaouira",
+   "state": "Morocco",
+   "rank": 1,
+   "zone_id": "Z12",
+   "distance_km": 46.4,
+   "distance_nm": 25.1,
+   "bearing_deg": 325.0,
+   "compass": "NW",
+   "position": "31°51.0'N 10°03.2'W",
+   "lat": 31.8505,
+   "lon": -10.0535,
+   "area_km2": 947.0,
+   "score": 0.925,
+   "sst_c": 18.03,
+   "chl_mg_m3": 1.038,
+   "confidence": "high",
+   "text": "Z12: 46 km (25 nautical miles) NW of Essaouira, bearing 325°, near 31°51.0'N 10°03.2'W. Sea temperature 18.0°C, chlorophyll 1.04 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.0 m"
+     ],
+     "wave_m": 3.0,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.3 m",
+      "wind up to 44 km/h",
+      "gusts up to 60 km/h"
+     ],
+     "wave_m": 6.3,
+     "wind_kmh": 44.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Essaouira",
+   "state": "Morocco",
+   "rank": 2,
+   "zone_id": "Z09",
+   "distance_km": 95.6,
+   "distance_nm": 51.6,
+   "bearing_deg": 13.0,
+   "compass": "NNE",
+   "position": "32°20.9'N 9°32.9'W",
+   "lat": 32.3491,
+   "lon": -9.5483,
+   "area_km2": 942.0,
+   "score": 0.949,
+   "sst_c": 18.05,
+   "chl_mg_m3": 1.101,
+   "confidence": "high",
+   "text": "Z09: 96 km (52 nautical miles) NNE of Essaouira, bearing 13°, near 32°20.9'N 9°32.9'W. Sea temperature 18.1°C, chlorophyll 1.10 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 28.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.1 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 6.1,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Essaouira",
+   "state": "Morocco",
+   "rank": 3,
+   "zone_id": "Z14",
+   "distance_km": 95.6,
+   "distance_nm": 51.6,
+   "bearing_deg": 208.0,
+   "compass": "SSW",
+   "position": "30°45.1'N 10°14.5'W",
+   "lat": 30.7516,
+   "lon": -10.2421,
+   "area_km2": 958.0,
+   "score": 0.919,
+   "sst_c": 18.73,
+   "chl_mg_m3": 0.494,
+   "confidence": "high",
+   "text": "Z14: 96 km (52 nautical miles) SSW of Essaouira, bearing 208°, near 30°45.1'N 10°14.5'W. Sea temperature 18.7°C, chlorophyll 0.49 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 18.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.4 m",
+      "wind up to 64 km/h",
+      "gusts up to 93 km/h"
+     ],
+     "wave_m": 6.4,
+     "wind_kmh": 64.0,
+     "gust_kmh": 93.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Agadir",
+   "state": "Morocco",
+   "rank": 1,
+   "zone_id": "Z06",
+   "distance_km": 57.2,
+   "distance_nm": 30.9,
+   "bearing_deg": 209.0,
+   "compass": "SSW",
+   "position": "29°58.2'N 9°54.6'W",
+   "lat": 29.9704,
+   "lon": -9.9099,
+   "area_km2": 537.0,
+   "score": 0.978,
+   "sst_c": 18.48,
+   "chl_mg_m3": 0.656,
+   "confidence": "high",
+   "text": "Z06: 57 km (31 nautical miles) SSW of Agadir, bearing 209°, near 29°58.2'N 9°54.6'W. Sea temperature 18.5°C, chlorophyll 0.66 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 13.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 5.6 m",
+      "wind up to 53 km/h",
+      "gusts up to 76 km/h"
+     ],
+     "wave_m": 5.6,
+     "wind_kmh": 53.0,
+     "gust_kmh": 76.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Agadir",
+   "state": "Morocco",
+   "rank": 2,
+   "zone_id": "Z14",
+   "distance_km": 70.0,
+   "distance_nm": 37.8,
+   "bearing_deg": 302.0,
+   "compass": "WNW",
+   "position": "30°45.1'N 10°14.5'W",
+   "lat": 30.7516,
+   "lon": -10.2421,
+   "area_km2": 958.0,
+   "score": 0.919,
+   "sst_c": 18.73,
+   "chl_mg_m3": 0.494,
+   "confidence": "high",
+   "text": "Z14: 70 km (38 nautical miles) WNW of Agadir, bearing 302°, near 30°45.1'N 10°14.5'W. Sea temperature 18.7°C, chlorophyll 0.49 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 18.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.4 m",
+      "wind up to 64 km/h",
+      "gusts up to 93 km/h"
+     ],
+     "wave_m": 6.4,
+     "wind_kmh": 64.0,
+     "gust_kmh": 93.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tan-Tan",
+   "state": "Morocco",
+   "rank": 1,
+   "zone_id": "Z07",
+   "distance_km": 54.1,
+   "distance_nm": 29.2,
+   "bearing_deg": 19.0,
+   "compass": "NNE",
+   "position": "28°57.0'N 11°09.0'W",
+   "lat": 28.9503,
+   "lon": -11.15,
+   "area_km2": 976.0,
+   "score": 0.97,
+   "sst_c": 18.83,
+   "chl_mg_m3": 0.727,
+   "confidence": "high",
+   "text": "Z07: 54 km (29 nautical miles) NNE of Tan-Tan, bearing 19°, near 28°57.0'N 11°09.0'W. Sea temperature 18.8°C, chlorophyll 0.73 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.0 m",
+      "wind up to 46 km/h",
+      "gusts up to 63 km/h"
+     ],
+     "wave_m": 6.0,
+     "wind_kmh": 46.0,
+     "gust_kmh": 63.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tan-Tan",
+   "state": "Morocco",
+   "rank": 2,
+   "zone_id": "Z10",
+   "distance_km": 107.5,
+   "distance_nm": 58.0,
+   "bearing_deg": 38.0,
+   "compass": "NE",
+   "position": "29°15.3'N 10°39.2'W",
+   "lat": 29.2544,
+   "lon": -10.6539,
+   "area_km2": 973.0,
+   "score": 0.949,
+   "sst_c": 18.78,
+   "chl_mg_m3": 1.348,
+   "confidence": "high",
+   "text": "Z10: 108 km (58 nautical miles) NE of Tan-Tan, bearing 38°, near 29°15.3'N 10°39.2'W. Sea temperature 18.8°C, chlorophyll 1.35 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.1 m",
+      "wind up to 47 km/h",
+      "gusts up to 65 km/h"
+     ],
+     "wave_m": 6.1,
+     "wind_kmh": 47.0,
+     "gust_kmh": 65.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   27.0,
+   -14.0
+  ],
+  [
+   35.0,
+   -6.0
+  ]
+ ]
+}

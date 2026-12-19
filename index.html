@@ -10,7 +10,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-<link rel="stylesheet" href="style.css?v=202612191137">
+<link rel="stylesheet" href="style.css?v=202612191535">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -26,6 +26,8 @@
   <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 17"><path d="M1 8.5C4 3.5 9 2.5 14 4.5L22 1v15l-8-3.5C9 14.5 4 13.5 1 8.5z" fill="currentColor" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
@@ -41,28 +43,19 @@
         <p data-i18n="tagline">Satellite fishing-zone advisory</p>
       </div>
       <button type="button" id="theme" class="theme-btn" aria-pressed="false" data-i18n-aria="night" aria-label="Night mode"><svg><use href="#i-moon"/></svg></button>
-      <label class="lang">
-        <span class="sr-only">Language</span>
-        <select id="lang" aria-label="Language">
-          <option value="en">English</option>
-          <option value="ml" lang="ml">മലയാളം</option>
-          <option value="kn" lang="kn">ಕನ್ನಡ</option>
-        </select>
-      </label>
     </header>
 
     <div id="ban" class="alert alert-danger" role="alert" hidden></div>
 
     <section class="block">
-      <div class="field">
-        <label for="region" data-i18n="region">Region</label>
-        <select id="region"></select>
-      </div>
-      <div class="field">
-        <label for="harbour" data-i18n="pick">Departure harbour</label>
+      <div class="field" id="harbour-field">
+        <div class="label-row">
+          <label for="harbour" data-i18n="pick">Your harbour</label>
+          <button type="button" id="worldbtn" class="link-btn" data-i18n="world">World map</button>
+        </div>
         <div class="row">
           <select id="harbour"></select>
-          <button type="button" id="myloc" class="icon-btn" aria-label="Use my location" data-i18n-aria="myloc">
+          <button type="button" id="myloc" class="icon-btn" aria-label="Find my nearest harbour" data-i18n-aria="myloc">
             <svg><use href="#i-locate"/></svg>
           </button>
         </div>
@@ -74,10 +67,11 @@
 
     <section class="block zones-block">
       <div class="block-head">
-        <h2 data-i18n="best">Today's best zones</h2>
+        <h2 id="best-h">Where to go today</h2>
         <span class="muted small" id="updated"></span>
       </div>
       <ol id="zones" class="zones" tabindex="-1"></ol>
+      <button type="button" id="more" class="btn btn-ghost btn-more" hidden></button>
       <div id="warn" class="alert alert-info" role="status" hidden></div>
       <div class="actions" id="actions" hidden>
         <button type="button" id="share" class="btn btn-wa"><svg><use href="#i-share"/></svg><span data-i18n="share">Share on WhatsApp</span></button>
@@ -85,25 +79,25 @@
       </div>
     </section>
 
-    <details class="block fold">
-      <summary><svg><use href="#i-fuel"/></svg><span data-i18n="fuel_h">Your boat (for fuel estimate)</span></summary>
+    <details class="block fold" id="fuel-fold">
+      <summary><svg><use href="#i-fuel"/></svg><span data-i18n="fuel_h">Your boat (for travel time and fuel)</span></summary>
       <div class="fuel-grid">
         <label><span data-i18n="speed">Speed (km/h)</span><input id="speed" type="number" min="1" max="80" step="1" inputmode="decimal"></label>
         <label><span data-i18n="lph">Fuel (L/hour)</span><input id="lph" type="number" min="0.5" max="200" step="0.5" inputmode="decimal"></label>
-        <label><span data-i18n="price">Diesel (₹/L)</span><input id="price" type="number" min="0" max="1000" step="1" inputmode="decimal"></label>
       </div>
     </details>
 
     <details class="block fold">
       <summary><svg><use href="#i-info"/></svg><span data-i18n="about_h">About this advisory</span></summary>
       <div class="about">
+        <p class="small"><b>Fish score (0–100)</b> shows how much better a spot looks than the rest of the sea in this area today. It is not yet a measured probability of catch; we plan to calibrate it against real fishing data.</p>
         <p data-i18n="about">Zones are where satellites see warm and cool water meeting and plankton (chlorophyll) is rich. Fish often gather there. It is a likelihood, not a guarantee.</p>
         <p class="muted small" id="meta"></p>
         <p class="muted small" data-i18n="indep">Independent open-source project, not an official government service. Sea state comes from a weather model, not an official warning.</p>
         <p class="muted small" data-i18n="privacy">Your location stays on your phone. No sign-up, no tracking.</p>
         <p class="muted small">Data: NOAA CoastWatch, Open-Meteo · Basemap © Esri (GEBCO, NOAA)</p>
         <p class="small"><a id="mapjson" href="#">Data (JSON)</a> · <a id="mapgeo" href="#">Zones (GeoJSON)</a> · <a id="mappng" href="#">Static map</a> ·
-          <a href="https://github.com/salaudeen22/meenvazhi" rel="noopener">Source code</a></p>
+          <a href="research.html">The research behind it</a> · <a href="https://github.com/salaudeen22/meenvazhi" rel="noopener">Source code</a></p>
       </div>
     </details>
 
@@ -111,7 +105,7 @@
       <svg><use href="#i-phone"/></svg>
       <div>
         <strong data-i18n="emergency">Emergency at sea</strong>
-        <div><span id="tel">Coast Guard <a href="tel:1554">1554</a> · <a href="tel:112">112</a> · </span>VHF Ch 16</div>
+        <div><span id="tel"></span>VHF Ch 16</div>
       </div>
     </footer>
   </aside>
@@ -119,10 +113,10 @@
   <main class="map-wrap">
     <div id="map" role="region" aria-label="Map of fishing zones"></div>
     <div class="map-ctrl">
-      <button type="button" id="heat" class="chip-btn" aria-pressed="false"><svg><use href="#i-layers"/></svg><span data-i18n="layer_score">Fish likelihood</span></button>
-      <button type="button" id="sstbtn" class="chip-btn" aria-pressed="false"><svg><use href="#i-thermo"/></svg><span data-i18n="layer_sst">Sea temperature</span></button>
+      <button type="button" id="heat" class="chip-btn" aria-pressed="false"><svg><use href="#i-layers"/></svg><span data-i18n="layer_score">Fish map</span></button>
+      <button type="button" id="sstbtn" class="chip-btn" aria-pressed="false"><svg><use href="#i-thermo"/></svg><span data-i18n="layer_sst">Water temperature</span></button>
     </div>
-    <div class="legend" id="legend" hidden><span data-i18n="low">Low</span><i class="ramp"></i><span data-i18n="high_l">High</span></div>
+    <div class="legend" id="legend" hidden><span id="leg-lo">Fewer fish</span><i class="ramp"></i><span id="leg-hi">More fish likely</span></div>
     <p class="map-hint" data-i18n="tap">Tap the map to measure from any point</p>
   </main>
 </div>
@@ -138,10 +132,19 @@
       </span>
       <span class="pill"></span>
     </button>
+    <div class="zone-actions">
+      <button type="button" class="copy-btn" data-fmt="gps"><svg><use href="#i-copy"/></svg><span>Copy for GPS</span></button>
+      <button type="button" class="copy-btn" data-fmt="dec"><svg><use href="#i-copy"/></svg><span>Copy decimal</span></button>
+      <a class="copy-btn nav-link" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg><span>Navigate</span></a>
+    </div>
+    <details class="why">
+      <summary><svg><use href="#i-info"/></svg>How is this score calculated?</summary>
+      <div class="why-body"></div>
+    </details>
   </li>
 </template>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="app.js?v=202612191137"></script>
+<script src="app.js?v=202612191535"></script>
 </body>
 </html>

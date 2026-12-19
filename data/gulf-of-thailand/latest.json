@@ -1,0 +1,782 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Gulf of Thailand",
+ "region_id": "gulf-of-thailand",
+ "region_group": "Southeast Asia",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.964,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "3824 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "96% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:19:38+00:00",
+ "harbours": [
+  {
+   "name": "Songkhla",
+   "state": "Thailand",
+   "lat": 7.2,
+   "lon": 100.6,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:23",
+   "sunset": "2026-12-19T18:06"
+  },
+  {
+   "name": "Chumphon",
+   "state": "Thailand",
+   "lat": 10.5,
+   "lon": 99.18,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 14.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:34",
+   "sunset": "2026-12-19T18:05"
+  },
+  {
+   "name": "Sihanoukville",
+   "state": "Cambodia",
+   "lat": 10.63,
+   "lon": 103.5,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 15.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:17",
+   "sunset": "2026-12-19T17:47"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [],
+ "authority": null,
+ "build": "202612191519",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 9.568740732488216,
+   "lon": 98.38988475668074,
+   "area_km2": 610.9836640131499,
+   "score": 0.9845030905354619,
+   "sst_c": 29.809660600000008,
+   "chl_mg_m3": 1.7252357,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.976,
+    "plankton_front": 1.0,
+    "plankton_level": 0.929,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 11.553463193698255,
+   "lon": 98.34851483643246,
+   "area_km2": 1092.7074174930242,
+   "score": 0.9665272878744319,
+   "sst_c": 29.876722373456793,
+   "chl_mg_m3": 2.10379485,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.389,
+    "plankton_level": 0.962,
+    "temp_change_c_per_10km": 0.2
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.1,
+     "wind_kmh": 11.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.1,
+     "wind_kmh": 10.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 10.328309370524973,
+   "lon": 98.39192761762787,
+   "area_km2": 609.5635632983268,
+   "score": 0.9540251095354007,
+   "sst_c": 29.212993883333336,
+   "chl_mg_m3": 0.8313417,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.986,
+    "plankton_front": 0.801,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 22.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 13.398021044029202,
+   "lon": 100.80187401751775,
+   "area_km2": 482.19090463749114,
+   "score": 0.9165124596648057,
+   "sst_c": 30.299993812500002,
+   "chl_mg_m3": 2.426076875,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.866,
+    "plankton_front": 1.0,
+    "plankton_level": 0.923,
+    "temp_change_c_per_10km": 0.1
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.1,
+     "wind_kmh": 17.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 28.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 9.913173336605539,
+   "lon": 104.88682666339444,
+   "area_km2": 366.20971930145976,
+   "score": 0.9051412824531501,
+   "sst_c": 29.885549416666663,
+   "chl_mg_m3": 5.549175,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.984,
+    "plankton_front": 0.313,
+    "plankton_level": 0.479,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 22.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 22.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 12.651603578028816,
+   "lon": 98.50092464125294,
+   "area_km2": 725.479413671868,
+   "score": 0.8934123637099619,
+   "sst_c": 30.168327333333334,
+   "chl_mg_m3": 2.0157880500000003,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.975,
+    "plankton_front": 0.7,
+    "plankton_level": 0.933,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 12.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 12.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 12.393756688518756,
+   "lon": 101.92730822729685,
+   "area_km2": 605.1760890083849,
+   "score": 0.8933933230704255,
+   "sst_c": 30.883327216666668,
+   "chl_mg_m3": 0.38110277125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.879,
+    "plankton_front": 0.807,
+    "plankton_level": 0.986,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 14.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.6,
+     "wind_kmh": 36.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 8.848809968283966,
+   "lon": 104.70618913989826,
+   "area_km2": 734.6757188212599,
+   "score": 0.8898516704570416,
+   "sst_c": 29.734299486111112,
+   "chl_mg_m3": 5.54055008125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.963,
+    "plankton_front": 0.698,
+    "plankton_level": 0.477,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 26.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 10.950965282032907,
+   "lon": 98.09880648449078,
+   "area_km2": 729.9906179228101,
+   "score": 0.8883667190807834,
+   "sst_c": 29.14670681481482,
+   "chl_mg_m3": 0.69780771,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.908,
+    "plankton_front": 0.718,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 14.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 9.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 7.317911743169875,
+   "lon": 99.22107611590094,
+   "area_km2": 737.4736934979273,
+   "score": 0.8730556602473009,
+   "sst_c": 30.351521708333337,
+   "chl_mg_m3": 0.461677849375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.915,
+    "plankton_front": 0.645,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 26.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 8.752517324464366,
+   "lon": 103.65131761753122,
+   "area_km2": 1102.3113729572624,
+   "score": 0.8723471604685633,
+   "sst_c": 29.61684572222222,
+   "chl_mg_m3": 1.259491275,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.489,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 10.702674628790328,
+   "lon": 103.24522989481036,
+   "area_km2": 730.6003837377493,
+   "score": 0.863971568930522,
+   "sst_c": 30.413466111111116,
+   "chl_mg_m3": 0.953720275,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.888,
+    "plankton_front": 0.657,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 16.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 8.856187674335104,
+   "lon": 104.14915954847908,
+   "area_km2": 1102.0135782318898,
+   "score": 0.855202394431726,
+   "sst_c": 29.658975342592598,
+   "chl_mg_m3": 2.2761645,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.994,
+    "plankton_front": 0.431,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 25.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 11.629015156122552,
+   "lon": 102.79019165590819,
+   "area_km2": 606.8859636049878,
+   "score": 0.8410285034419586,
+   "sst_c": 30.758993983333333,
+   "chl_mg_m3": 0.5545801,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.691,
+    "plankton_front": 0.921,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.08
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 13.397174033082699,
+   "lon": 100.44941271143452,
+   "area_km2": 723.2863569562367,
+   "score": 0.8323503036233738,
+   "sst_c": 30.321660513888887,
+   "chl_mg_m3": 3.1976576000000003,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.989,
+    "plankton_front": 0.47,
+    "plankton_level": 0.9,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 21.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.5,
+     "wind_kmh": 33.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 8.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Chumphon",
+   "state": "Thailand",
+   "rank": 1,
+   "zone_id": "Z03",
+   "distance_km": 88.3,
+   "distance_nm": 47.7,
+   "bearing_deg": 258.0,
+   "compass": "WSW",
+   "position": "10°19.7'N 98°23.5'E",
+   "lat": 10.3283,
+   "lon": 98.3919,
+   "area_km2": 610.0,
+   "score": 0.954,
+   "sst_c": 29.21,
+   "chl_mg_m3": 0.831,
+   "confidence": "high",
+   "text": "Z03: 88 km (48 nautical miles) WSW of Chumphon, bearing 258°, near 10°19.7'N 98°23.5'E. Sea temperature 29.2°C, chlorophyll 0.83 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 22.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Sihanoukville",
+   "state": "Cambodia",
+   "rank": 1,
+   "zone_id": "Z12",
+   "distance_km": 29.0,
+   "distance_nm": 15.7,
+   "bearing_deg": 286.0,
+   "compass": "WNW",
+   "position": "10°42.2'N 103°14.7'E",
+   "lat": 10.7027,
+   "lon": 103.2452,
+   "area_km2": 731.0,
+   "score": 0.864,
+   "sst_c": 30.41,
+   "chl_mg_m3": 0.954,
+   "confidence": "high",
+   "text": "Z12: 29 km (16 nautical miles) WNW of Sihanoukville, bearing 286°, near 10°42.2'N 103°14.7'E. Sea temperature 30.4°C, chlorophyll 0.95 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 16.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   6.0,
+   98.0
+  ],
+  [
+   13.5,
+   105.5
+  ]
+ ]
+}

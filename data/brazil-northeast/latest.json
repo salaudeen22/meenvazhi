@@ -1,0 +1,1292 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Brazil: northeast coast",
+ "region_id": "brazil-northeast",
+ "region_group": "Americas",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.986,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "2502 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "99% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:30:09+00:00",
+ "harbours": [
+  {
+   "name": "Fortaleza",
+   "state": "Ceara, Brazil",
+   "lat": -3.72,
+   "lon": -38.53,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 21.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 3.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:20",
+   "sunset": "2026-12-19T17:41"
+  },
+  {
+   "name": "Areia Branca",
+   "state": "Rio Grande do Norte, Brazil",
+   "lat": -4.95,
+   "lon": -37.13,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 30.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:13",
+   "sunset": "2026-12-19T17:37"
+  },
+  {
+   "name": "Natal",
+   "state": "Rio Grande do Norte, Brazil",
+   "lat": -5.78,
+   "lon": -35.2,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 24.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 24.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 4.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:04",
+   "sunset": "2026-12-19T17:31"
+  },
+  {
+   "name": "Recife",
+   "state": "Pernambuco, Brazil",
+   "lat": -8.06,
+   "lon": -34.87,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 19.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 16.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T04:58",
+   "sunset": "2026-12-19T17:34"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Maritime rescue (Marinha)",
+   "number": "185"
+  }
+ ],
+ "authority": null,
+ "build": "202612191530",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": -4.8999745124374625,
+   "lon": -36.150050975125076,
+   "area_km2": 740.8108853181083,
+   "score": 0.9941968042448345,
+   "sst_c": 29.096382791666667,
+   "chl_mg_m3": 0.45623255500000004,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.987,
+    "plankton_level": 0.991,
+    "temp_change_c_per_10km": 0.19
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 42.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 40.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": -5.331687711542005,
+   "lon": -35.19096655087587,
+   "area_km2": 616.9275344201596,
+   "score": 0.9764063399234736,
+   "sst_c": 29.148994,
+   "chl_mg_m3": 0.36167112,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.97,
+    "plankton_level": 0.947,
+    "temp_change_c_per_10km": 0.18
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 37.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": -6.7329661170778,
+   "lon": -34.79228784348816,
+   "area_km2": 615.337145680994,
+   "score": 0.9458983173544594,
+   "sst_c": 29.211494000000005,
+   "chl_mg_m3": 0.29808022,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.865,
+    "plankton_level": 0.91,
+    "temp_change_c_per_10km": 0.17
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 31.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": -4.992515413326303,
+   "lon": -35.63194574788062,
+   "area_km2": 617.2585179942524,
+   "score": 0.9408352611558307,
+   "sst_c": 29.162660650000003,
+   "chl_mg_m3": 0.33735906000000004,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.655,
+    "plankton_level": 0.975,
+    "temp_change_c_per_10km": 0.18
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 40.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 39.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": -4.522428572998655,
+   "lon": -37.33536391988797,
+   "area_km2": 864.7497495362791,
+   "score": 0.9329412772103919,
+   "sst_c": 28.97368451190476,
+   "chl_mg_m3": 0.50208798,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.97,
+    "plankton_front": 0.786,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.17
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 41.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": -7.5493536303478646,
+   "lon": -34.70384836584435,
+   "area_km2": 737.0818330665776,
+   "score": 0.9285332844551681,
+   "sst_c": 29.24693836111111,
+   "chl_mg_m3": 0.33626111125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.989,
+    "plankton_front": 0.9,
+    "plankton_level": 0.861,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": -4.900001565939578,
+   "lon": -36.54480289383342,
+   "area_km2": 740.8108853181083,
+   "score": 0.9214243656172224,
+   "sst_c": 29.12957725,
+   "chl_mg_m3": 0.487823465,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.917,
+    "plankton_front": 0.836,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 42.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 42.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": -3.619175892225898,
+   "lon": -38.41833878840274,
+   "area_km2": 742.0471204216128,
+   "score": 0.9040995515765945,
+   "sst_c": 28.856244097222227,
+   "chl_mg_m3": 0.380684475,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.983,
+    "plankton_front": 0.67,
+    "plankton_level": 0.981,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": -2.9912037477801903,
+   "lon": -39.43133711115424,
+   "area_km2": 618.7633940767176,
+   "score": 0.8902106855114928,
+   "sst_c": 29.11616061666667,
+   "chl_mg_m3": 0.50100233,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.939,
+    "plankton_front": 0.67,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": -8.268709048637618,
+   "lon": -34.79546239464067,
+   "area_km2": 613.1634501243277,
+   "score": 0.8798480659927916,
+   "sst_c": 28.981993733333333,
+   "chl_mg_m3": 0.19365804,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.993,
+    "plankton_front": 0.893,
+    "plankton_level": 0.681,
+    "temp_change_c_per_10km": 0.17
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 25.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": -4.119898146168231,
+   "lon": -37.919354071661836,
+   "area_km2": 741.6095704435123,
+   "score": 0.879146557354519,
+   "sst_c": 28.927493819444447,
+   "chl_mg_m3": 0.44539193,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.93,
+    "plankton_front": 0.642,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 38.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": -5.933078139965847,
+   "lon": -34.99568758305775,
+   "area_km2": 616.2909891192679,
+   "score": 0.8755114042570333,
+   "sst_c": 29.04782723333333,
+   "chl_mg_m3": 0.23458761,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.949,
+    "plankton_front": 1.0,
+    "plankton_level": 0.662,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": -3.05009704389082,
+   "lon": -39.05380770705349,
+   "area_km2": 1113.7118536584355,
+   "score": 0.8530702736195241,
+   "sst_c": 28.78684567592593,
+   "chl_mg_m3": 0.3341347,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.944,
+    "plankton_front": 0.64,
+    "plankton_level": 0.895,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 34.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": -3.391839821417129,
+   "lon": -38.82941674798052,
+   "area_km2": 618.5226828352611,
+   "score": 0.842632694779464,
+   "sst_c": 28.97099395,
+   "chl_mg_m3": 0.45941794,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.863,
+    "plankton_front": 0.617,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 37.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": -4.651684450887715,
+   "lon": -36.952889940127584,
+   "area_km2": 1111.6207145222024,
+   "score": 0.8405693795544827,
+   "sst_c": 28.934438425925926,
+   "chl_mg_m3": 0.2984994,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.919,
+    "plankton_front": 0.835,
+    "plankton_level": 0.727,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 38.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 40.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 1.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Fortaleza",
+   "state": "Ceara, Brazil",
+   "rank": 1,
+   "zone_id": "Z08",
+   "distance_km": 16.7,
+   "distance_nm": 9.0,
+   "bearing_deg": 48.0,
+   "compass": "NE",
+   "position": "3°37.2'S 38°25.1'W",
+   "lat": -3.6192,
+   "lon": -38.4183,
+   "area_km2": 742.0,
+   "score": 0.904,
+   "sst_c": 28.86,
+   "chl_mg_m3": 0.381,
+   "confidence": "high",
+   "text": "Z08: 17 km (9 nautical miles) NE of Fortaleza, bearing 48°, near 3°37.2'S 38°25.1'W. Sea temperature 28.9°C, chlorophyll 0.38 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Fortaleza",
+   "state": "Ceara, Brazil",
+   "rank": 2,
+   "zone_id": "Z14",
+   "distance_km": 49.4,
+   "distance_nm": 26.6,
+   "bearing_deg": 318.0,
+   "compass": "NW",
+   "position": "3°23.5'S 38°49.8'W",
+   "lat": -3.3918,
+   "lon": -38.8294,
+   "area_km2": 619.0,
+   "score": 0.843,
+   "sst_c": 28.97,
+   "chl_mg_m3": 0.459,
+   "confidence": "high",
+   "text": "Z14: 49 km (27 nautical miles) NW of Fortaleza, bearing 318°, near 3°23.5'S 38°49.8'W. Sea temperature 29.0°C, chlorophyll 0.46 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 37.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "harbour": "Fortaleza",
+   "state": "Ceara, Brazil",
+   "rank": 3,
+   "zone_id": "Z11",
+   "distance_km": 81.0,
+   "distance_nm": 43.8,
+   "bearing_deg": 123.0,
+   "compass": "ESE",
+   "position": "4°07.2'S 37°55.2'W",
+   "lat": -4.1199,
+   "lon": -37.9194,
+   "area_km2": 742.0,
+   "score": 0.879,
+   "sst_c": 28.93,
+   "chl_mg_m3": 0.445,
+   "confidence": "high",
+   "text": "Z11: 81 km (44 nautical miles) ESE of Fortaleza, bearing 123°, near 4°07.2'S 37°55.2'W. Sea temperature 28.9°C, chlorophyll 0.45 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 38.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Areia Branca",
+   "state": "Rio Grande do Norte, Brazil",
+   "rank": 1,
+   "zone_id": "Z05",
+   "distance_km": 52.7,
+   "distance_nm": 28.5,
+   "bearing_deg": 334.0,
+   "compass": "NNW",
+   "position": "4°31.3'S 37°20.1'W",
+   "lat": -4.5224,
+   "lon": -37.3354,
+   "area_km2": 865.0,
+   "score": 0.933,
+   "sst_c": 28.97,
+   "chl_mg_m3": 0.502,
+   "confidence": "high",
+   "text": "Z05: 53 km (28 nautical miles) NNW of Areia Branca, bearing 334°, near 4°31.3'S 37°20.1'W. Sea temperature 29.0°C, chlorophyll 0.50 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 41.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "harbour": "Areia Branca",
+   "state": "Rio Grande do Norte, Brazil",
+   "rank": 2,
+   "zone_id": "Z15",
+   "distance_km": 38.5,
+   "distance_nm": 20.8,
+   "bearing_deg": 31.0,
+   "compass": "NNE",
+   "position": "4°39.1'S 36°57.2'W",
+   "lat": -4.6517,
+   "lon": -36.9529,
+   "area_km2": 1112.0,
+   "score": 0.841,
+   "sst_c": 28.93,
+   "chl_mg_m3": 0.298,
+   "confidence": "high",
+   "text": "Z15: 38 km (21 nautical miles) NNE of Areia Branca, bearing 31°, near 4°39.1'S 36°57.2'W. Sea temperature 28.9°C, chlorophyll 0.30 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 38.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 40.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Areia Branca",
+   "state": "Rio Grande do Norte, Brazil",
+   "rank": 3,
+   "zone_id": "Z07",
+   "distance_km": 65.1,
+   "distance_nm": 35.1,
+   "bearing_deg": 85.0,
+   "compass": "E",
+   "position": "4°54.0'S 36°32.7'W",
+   "lat": -4.9,
+   "lon": -36.5448,
+   "area_km2": 741.0,
+   "score": 0.921,
+   "sst_c": 29.13,
+   "chl_mg_m3": 0.488,
+   "confidence": "high",
+   "text": "Z07: 65 km (35 nautical miles) E of Areia Branca, bearing 85°, near 4°54.0'S 36°32.7'W. Sea temperature 29.1°C, chlorophyll 0.49 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 42.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 42.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Natal",
+   "state": "Rio Grande do Norte, Brazil",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 49.9,
+   "distance_nm": 26.9,
+   "bearing_deg": 1.0,
+   "compass": "N",
+   "position": "5°19.9'S 35°11.5'W",
+   "lat": -5.3317,
+   "lon": -35.191,
+   "area_km2": 617.0,
+   "score": 0.976,
+   "sst_c": 29.15,
+   "chl_mg_m3": 0.362,
+   "confidence": "high",
+   "text": "Z02: 50 km (27 nautical miles) N of Natal, bearing 1°, near 5°19.9'S 35°11.5'W. Sea temperature 29.1°C, chlorophyll 0.36 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 37.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Natal",
+   "state": "Rio Grande do Norte, Brazil",
+   "rank": 2,
+   "zone_id": "Z12",
+   "distance_km": 28.3,
+   "distance_nm": 15.3,
+   "bearing_deg": 127.0,
+   "compass": "SE",
+   "position": "5°56.0'S 34°59.7'W",
+   "lat": -5.9331,
+   "lon": -34.9957,
+   "area_km2": 616.0,
+   "score": 0.876,
+   "sst_c": 29.05,
+   "chl_mg_m3": 0.235,
+   "confidence": "high",
+   "text": "Z12: 28 km (15 nautical miles) SE of Natal, bearing 127°, near 5°56.0'S 34°59.7'W. Sea temperature 29.1°C, chlorophyll 0.23 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Natal",
+   "state": "Rio Grande do Norte, Brazil",
+   "rank": 3,
+   "zone_id": "Z04",
+   "distance_km": 99.8,
+   "distance_nm": 53.9,
+   "bearing_deg": 331.0,
+   "compass": "NNW",
+   "position": "4°59.6'S 35°37.9'W",
+   "lat": -4.9925,
+   "lon": -35.6319,
+   "area_km2": 617.0,
+   "score": 0.941,
+   "sst_c": 29.16,
+   "chl_mg_m3": 0.337,
+   "confidence": "high",
+   "text": "Z04: 100 km (54 nautical miles) NNW of Natal, bearing 331°, near 4°59.6'S 35°37.9'W. Sea temperature 29.2°C, chlorophyll 0.34 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 40.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 39.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Recife",
+   "state": "Pernambuco, Brazil",
+   "rank": 1,
+   "zone_id": "Z10",
+   "distance_km": 24.6,
+   "distance_nm": 13.3,
+   "bearing_deg": 161.0,
+   "compass": "SSE",
+   "position": "8°16.1'S 34°47.7'W",
+   "lat": -8.2687,
+   "lon": -34.7955,
+   "area_km2": 613.0,
+   "score": 0.88,
+   "sst_c": 28.98,
+   "chl_mg_m3": 0.194,
+   "confidence": "high",
+   "text": "Z10: 25 km (13 nautical miles) SSE of Recife, bearing 161°, near 8°16.1'S 34°47.7'W. Sea temperature 29.0°C, chlorophyll 0.19 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 25.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Recife",
+   "state": "Pernambuco, Brazil",
+   "rank": 2,
+   "zone_id": "Z06",
+   "distance_km": 59.7,
+   "distance_nm": 32.2,
+   "bearing_deg": 18.0,
+   "compass": "NNE",
+   "position": "7°33.0'S 34°42.2'W",
+   "lat": -7.5494,
+   "lon": -34.7038,
+   "area_km2": 737.0,
+   "score": 0.929,
+   "sst_c": 29.25,
+   "chl_mg_m3": 0.336,
+   "confidence": "high",
+   "text": "Z06: 60 km (32 nautical miles) NNE of Recife, bearing 18°, near 7°33.0'S 34°42.2'W. Sea temperature 29.2°C, chlorophyll 0.34 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   -10.0,
+   -40.0
+  ],
+  [
+   -1.9999999999999998,
+   -33.5
+  ]
+ ]
+}

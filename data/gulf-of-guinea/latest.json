@@ -1,0 +1,1121 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Gulf of Guinea: Ghana, Togo and Benin",
+ "region_id": "gulf-of-guinea",
+ "region_group": "Africa",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.01,
+ "zones_count": 12,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "2199 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": false,
+   "severity": "warn",
+   "detail": "1% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:22:34+00:00",
+ "harbours": [
+  {
+   "name": "Abidjan",
+   "state": "Cote d'Ivoire",
+   "lat": 5.3,
+   "lon": -4.01,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 12.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 10.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:18",
+   "sunset": "2026-12-19T18:07"
+  },
+  {
+   "name": "Elmina",
+   "state": "Ghana",
+   "lat": 5.08,
+   "lon": -1.35,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 17.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 15.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 2.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:07",
+   "sunset": "2026-12-19T17:57"
+  },
+  {
+   "name": "Tema",
+   "state": "Ghana",
+   "lat": 5.63,
+   "lon": 0.01,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 16.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:03",
+   "sunset": "2026-12-19T17:51"
+  },
+  {
+   "name": "Lome",
+   "state": "Togo",
+   "lat": 6.13,
+   "lon": 1.28,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 15.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 17.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:58",
+   "sunset": "2026-12-19T17:45"
+  },
+  {
+   "name": "Cotonou",
+   "state": "Benin",
+   "lat": 6.35,
+   "lon": 2.43,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 13.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 14.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:54",
+   "sunset": "2026-12-19T18:40"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency (Ghana)",
+   "number": "112"
+  }
+ ],
+ "authority": null,
+ "build": "202612191522",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 4.716666666666668,
+   "lon": -1.7166666666666668,
+   "area_km2": 741.0099648040025,
+   "score": 1.0,
+   "sst_c": 29.48179934722222,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.19
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 17.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 4.8500000000000005,
+   "lon": -1.25,
+   "area_km2": 1111.2983338545027,
+   "score": 1.0,
+   "sst_c": 29.500364194444444,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 4.949999999999999,
+   "lon": -0.8500000000000001,
+   "area_km2": 1111.1320654613908,
+   "score": 1.0,
+   "sst_c": 29.492493907407404,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 17.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 5.05,
+   "lon": -0.44999999999999996,
+   "area_km2": 1110.9624123673095,
+   "score": 1.0,
+   "sst_c": 29.550549574074076,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 15.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 5.250000000000001,
+   "lon": -0.05,
+   "area_km2": 1110.61295415372,
+   "score": 1.0,
+   "sst_c": 29.500734638888886,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 5.3500000000000005,
+   "lon": 0.35,
+   "area_km2": 1110.4331500987219,
+   "score": 1.0,
+   "sst_c": 29.58693843518519,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 16.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 5.55,
+   "lon": 1.15,
+   "area_km2": 1110.0633948308891,
+   "score": 1.0,
+   "sst_c": 29.469438379629633,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 14.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 5.447596583084887,
+   "lon": 0.7477941815178553,
+   "area_km2": 1110.2499634717724,
+   "score": 0.9483254336441695,
+   "sst_c": 29.594993916666667,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.948,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.1
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 14.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 5.458689512512184,
+   "lon": 1.5458275235188874,
+   "area_km2": 1110.2499634717724,
+   "score": 0.9200519690323417,
+   "sst_c": 29.50434583333334,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.92,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.1
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 13.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 5.548212427988854,
+   "lon": 1.9395728566080028,
+   "area_km2": 1110.0633948308891,
+   "score": 0.6957653541565736,
+   "sst_c": 29.458234722222226,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.696,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.07
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 13.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 4.66652084455417,
+   "lon": -4.559472540958642,
+   "area_km2": 988.0898306661747,
+   "score": 0.7414077115085935,
+   "sst_c": 29.797598104166667,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.741,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.08
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 18.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 5.8544964179288765,
+   "lon": 2.6496224225092173,
+   "area_km2": 1109.4834025593445,
+   "score": 0.6640276234758405,
+   "sst_c": 29.47054950925926,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.664,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.07
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 14.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Abidjan",
+   "state": "Cote d'Ivoire",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 93.1,
+   "distance_nm": 50.3,
+   "bearing_deg": 221.0,
+   "compass": "SW",
+   "position": "4°40.0'N 4°33.6'W",
+   "lat": 4.6665,
+   "lon": -4.5595,
+   "area_km2": 988.0,
+   "score": 0.741,
+   "sst_c": 29.8,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z11: 93 km (50 nautical miles) SW of Abidjan, bearing 221°, near 4°40.0'N 4°33.6'W. Sea temperature 29.8°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 18.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Elmina",
+   "state": "Ghana",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 27.9,
+   "distance_nm": 15.0,
+   "bearing_deg": 157.0,
+   "compass": "SSE",
+   "position": "4°51.0'N 1°15.0'W",
+   "lat": 4.85,
+   "lon": -1.25,
+   "area_km2": 1111.0,
+   "score": 1.0,
+   "sst_c": 29.5,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z02: 28 km (15 nautical miles) SSE of Elmina, bearing 157°, near 4°51.0'N 1°15.0'W. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Elmina",
+   "state": "Ghana",
+   "rank": 2,
+   "zone_id": "Z03",
+   "distance_km": 57.2,
+   "distance_nm": 30.9,
+   "bearing_deg": 105.0,
+   "compass": "ESE",
+   "position": "4°57.0'N 0°51.0'W",
+   "lat": 4.95,
+   "lon": -0.85,
+   "area_km2": 1111.0,
+   "score": 1.0,
+   "sst_c": 29.49,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z03: 57 km (31 nautical miles) ESE of Elmina, bearing 105°, near 4°57.0'N 0°51.0'W. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 17.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Elmina",
+   "state": "Ghana",
+   "rank": 3,
+   "zone_id": "Z01",
+   "distance_km": 57.3,
+   "distance_nm": 30.9,
+   "bearing_deg": 225.0,
+   "compass": "SW",
+   "position": "4°43.0'N 1°43.0'W",
+   "lat": 4.7167,
+   "lon": -1.7167,
+   "area_km2": 741.0,
+   "score": 1.0,
+   "sst_c": 29.48,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z01: 57 km (31 nautical miles) SW of Elmina, bearing 225°, near 4°43.0'N 1°43.0'W. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 17.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tema",
+   "state": "Ghana",
+   "rank": 1,
+   "zone_id": "Z05",
+   "distance_km": 42.8,
+   "distance_nm": 23.1,
+   "bearing_deg": 189.0,
+   "compass": "S",
+   "position": "5°15.0'N 0°03.0'W",
+   "lat": 5.25,
+   "lon": -0.05,
+   "area_km2": 1111.0,
+   "score": 1.0,
+   "sst_c": 29.5,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z05: 43 km (23 nautical miles) S of Tema, bearing 189°, near 5°15.0'N 0°03.0'W. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tema",
+   "state": "Ghana",
+   "rank": 2,
+   "zone_id": "Z06",
+   "distance_km": 48.8,
+   "distance_nm": 26.4,
+   "bearing_deg": 130.0,
+   "compass": "SE",
+   "position": "5°21.0'N 0°21.0'E",
+   "lat": 5.35,
+   "lon": 0.35,
+   "area_km2": 1110.0,
+   "score": 1.0,
+   "sst_c": 29.59,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z06: 49 km (26 nautical miles) SE of Tema, bearing 130°, near 5°21.0'N 0°21.0'E. Sea temperature 29.6°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 16.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tema",
+   "state": "Ghana",
+   "rank": 3,
+   "zone_id": "Z04",
+   "distance_km": 82.2,
+   "distance_nm": 44.4,
+   "bearing_deg": 218.0,
+   "compass": "SW",
+   "position": "5°03.0'N 0°27.0'W",
+   "lat": 5.05,
+   "lon": -0.45,
+   "area_km2": 1111.0,
+   "score": 1.0,
+   "sst_c": 29.55,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z04: 82 km (44 nautical miles) SW of Tema, bearing 218°, near 5°03.0'N 0°27.0'W. Sea temperature 29.6°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 15.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Lome",
+   "state": "Togo",
+   "rank": 1,
+   "zone_id": "Z07",
+   "distance_km": 66.1,
+   "distance_nm": 35.7,
+   "bearing_deg": 193.0,
+   "compass": "SSW",
+   "position": "5°33.0'N 1°09.0'E",
+   "lat": 5.55,
+   "lon": 1.15,
+   "area_km2": 1110.0,
+   "score": 1.0,
+   "sst_c": 29.47,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z07: 66 km (36 nautical miles) SSW of Lome, bearing 193°, near 5°33.0'N 1°09.0'E. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 14.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Lome",
+   "state": "Togo",
+   "rank": 2,
+   "zone_id": "Z09",
+   "distance_km": 80.2,
+   "distance_nm": 43.3,
+   "bearing_deg": 158.0,
+   "compass": "SSE",
+   "position": "5°27.5'N 1°32.7'E",
+   "lat": 5.4587,
+   "lon": 1.5458,
+   "area_km2": 1110.0,
+   "score": 0.92,
+   "sst_c": 29.5,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z09: 80 km (43 nautical miles) SSE of Lome, bearing 158°, near 5°27.5'N 1°32.7'E. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 13.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Lome",
+   "state": "Togo",
+   "rank": 3,
+   "zone_id": "Z08",
+   "distance_km": 96.0,
+   "distance_nm": 51.9,
+   "bearing_deg": 218.0,
+   "compass": "SW",
+   "position": "5°26.9'N 0°44.9'E",
+   "lat": 5.4476,
+   "lon": 0.7478,
+   "area_km2": 1110.0,
+   "score": 0.948,
+   "sst_c": 29.59,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z08: 96 km (52 nautical miles) SW of Lome, bearing 218°, near 5°26.9'N 0°44.9'E. Sea temperature 29.6°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 14.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Cotonou",
+   "state": "Benin",
+   "rank": 1,
+   "zone_id": "Z12",
+   "distance_km": 60.2,
+   "distance_nm": 32.5,
+   "bearing_deg": 156.0,
+   "compass": "SSE",
+   "position": "5°51.3'N 2°39.0'E",
+   "lat": 5.8545,
+   "lon": 2.6496,
+   "area_km2": 1109.0,
+   "score": 0.664,
+   "sst_c": 29.47,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z12: 60 km (32 nautical miles) SSE of Cotonou, bearing 156°, near 5°51.3'N 2°39.0'E. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 14.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Cotonou",
+   "state": "Benin",
+   "rank": 2,
+   "zone_id": "Z10",
+   "distance_km": 104.4,
+   "distance_nm": 56.3,
+   "bearing_deg": 211.0,
+   "compass": "SSW",
+   "position": "5°32.9'N 1°56.4'E",
+   "lat": 5.5482,
+   "lon": 1.9396,
+   "area_km2": 1110.0,
+   "score": 0.696,
+   "sst_c": 29.46,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z10: 104 km (56 nautical miles) SSW of Cotonou, bearing 211°, near 5°32.9'N 1°56.4'E. Sea temperature 29.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 13.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   3.0,
+   -5.0
+  ],
+  [
+   7.0,
+   3.5
+  ]
+ ]
+}

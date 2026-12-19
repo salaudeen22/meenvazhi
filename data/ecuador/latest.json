@@ -1,0 +1,1026 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Ecuador",
+ "region_id": "ecuador",
+ "region_group": "Americas",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-15",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.903,
+ "zones_count": 11,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "1458 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-15 is 4 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "90% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:24:13+00:00",
+ "harbours": [
+  {
+   "name": "Esmeraldas",
+   "state": "Ecuador",
+   "lat": 0.98,
+   "lon": -79.65,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 15.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 17.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 9.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 11.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:13",
+   "sunset": "2026-12-19T18:17"
+  },
+  {
+   "name": "Manta",
+   "state": "Manabi, Ecuador",
+   "lat": -0.95,
+   "lon": -80.72,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 18.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 11.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 13.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 9.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:14",
+   "sunset": "2026-12-19T18:25"
+  },
+  {
+   "name": "Puerto Lopez",
+   "state": "Manabi, Ecuador",
+   "lat": -1.56,
+   "lon": -80.81,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 12.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 9.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:13",
+   "sunset": "2026-12-19T18:26"
+  },
+  {
+   "name": "Santa Rosa (Salinas)",
+   "state": "Santa Elena, Ecuador",
+   "lat": -2.21,
+   "lon": -80.95,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 8.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 13.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 5.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:13",
+   "sunset": "2026-12-19T18:28"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "ECU 911",
+   "number": "911"
+  }
+ ],
+ "authority": null,
+ "build": "202612191524",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": -3.035714285714285,
+   "lon": -80.07857142857142,
+   "area_km2": 866.2317756858085,
+   "score": 1.0,
+   "sst_c": 29.302136761904762,
+   "chl_mg_m3": 4.6231346,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": 0.661,
+    "temp_change_c_per_10km": 0.22
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 15.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 9.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 17.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": -2.583333333333333,
+   "lon": -79.88333333333334,
+   "area_km2": 371.3863308525844,
+   "score": 1.0,
+   "sst_c": 28.453234546296297,
+   "chl_mg_m3": null,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.45
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": null,
+     "wind_kmh": 16.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 9.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": null,
+     "wind_kmh": 13.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 22.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": -2.9495965746829205,
+   "lon": -80.65296232355145,
+   "area_km2": 1113.813728263922,
+   "score": 0.9317998876424345,
+   "sst_c": 29.87138296296296,
+   "chl_mg_m3": 0.447903025,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.942,
+    "plankton_front": 0.836,
+    "plankton_level": 0.856,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": -0.6284667039168877,
+   "lon": -80.6094495234855,
+   "area_km2": 619.5691358569939,
+   "score": 0.9287602929931464,
+   "sst_c": 29.66832735,
+   "chl_mg_m3": 1.57973085,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.894,
+    "plankton_front": 1.0,
+    "plankton_level": 0.922,
+    "temp_change_c_per_10km": 0.14
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 10.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 19.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": -1.6501063910627807,
+   "lon": -80.99847692017639,
+   "area_km2": 743.2194987575335,
+   "score": 0.922390780608689,
+   "sst_c": 29.418466222222225,
+   "chl_mg_m3": 0.19217663,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.974,
+    "plankton_front": 0.859,
+    "plankton_level": 0.67,
+    "temp_change_c_per_10km": 0.22
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 15.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": -2.0283450341290736,
+   "lon": -80.90601588123634,
+   "area_km2": 619.217736767744,
+   "score": 0.9094191522841453,
+   "sst_c": 29.085660600000004,
+   "chl_mg_m3": 0.45130342,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.961,
+    "plankton_front": 0.879,
+    "plankton_level": 0.908,
+    "temp_change_c_per_10km": 0.22
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 9.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": -3.612832322867801,
+   "lon": -80.88376505155092,
+   "area_km2": 742.0471204216128,
+   "score": 0.8129650895043891,
+   "sst_c": 29.800132875000003,
+   "chl_mg_m3": 1.1969936325,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.584,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.09
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 17.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 0.45365425835525874,
+   "lon": -80.19263859928017,
+   "area_km2": 743.504856879525,
+   "score": 0.7600067749786857,
+   "sst_c": 29.692354958333336,
+   "chl_mg_m3": 0.38288512124999996,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.659,
+    "plankton_front": 0.708,
+    "plankton_level": 0.955,
+    "temp_change_c_per_10km": 0.1
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 16.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": -3.898119446169063,
+   "lon": -81.2534880524078,
+   "area_km2": 741.8064567552769,
+   "score": 0.7565018606961887,
+   "sst_c": 29.411799444444444,
+   "chl_mg_m3": 0.44079317125000006,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.785,
+    "plankton_front": 0.522,
+    "plankton_level": 0.91,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": -0.03410024641410092,
+   "lon": -80.36616507541922,
+   "area_km2": 619.6065065851074,
+   "score": 0.8287641150515407,
+   "sst_c": 29.756660466666666,
+   "chl_mg_m3": 0.39775148,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.787,
+    "plankton_front": 0.714,
+    "plankton_level": 0.988,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "heavy rain 36 mm"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 36.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 16.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 1.6538980397871366,
+   "lon": -79.09534166394496,
+   "area_km2": 743.2194987575335,
+   "score": 0.7324053513320181,
+   "sst_c": 29.92957723611111,
+   "chl_mg_m3": 1.513399025,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.53,
+    "plankton_front": 0.792,
+    "plankton_level": 0.987,
+    "temp_change_c_per_10km": 0.08
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 14.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 2.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Esmeraldas",
+   "state": "Ecuador",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 97.0,
+   "distance_nm": 52.4,
+   "bearing_deg": 39.0,
+   "compass": "NE",
+   "position": "1°39.2'N 79°05.7'W",
+   "lat": 1.6539,
+   "lon": -79.0953,
+   "area_km2": 743.0,
+   "score": 0.732,
+   "sst_c": 29.93,
+   "chl_mg_m3": 1.513,
+   "confidence": "high",
+   "text": "Z11: 97 km (52 nautical miles) NE of Esmeraldas, bearing 39°, near 1°39.2'N 79°05.7'W. Sea temperature 29.9°C, chlorophyll 1.51 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 14.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Esmeraldas",
+   "state": "Ecuador",
+   "rank": 2,
+   "zone_id": "Z08",
+   "distance_km": 84.1,
+   "distance_nm": 45.4,
+   "bearing_deg": 226.0,
+   "compass": "SW",
+   "position": "0°27.2'N 80°11.6'W",
+   "lat": 0.4537,
+   "lon": -80.1926,
+   "area_km2": 744.0,
+   "score": 0.76,
+   "sst_c": 29.69,
+   "chl_mg_m3": 0.383,
+   "confidence": "high",
+   "text": "Z08: 84 km (45 nautical miles) SW of Esmeraldas, bearing 226°, near 0°27.2'N 80°11.6'W. Sea temperature 29.7°C, chlorophyll 0.38 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 16.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 17.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "harbour": "Manta",
+   "state": "Manabi, Ecuador",
+   "rank": 1,
+   "zone_id": "Z04",
+   "distance_km": 37.8,
+   "distance_nm": 20.4,
+   "bearing_deg": 19.0,
+   "compass": "NNE",
+   "position": "0°37.7'S 80°36.6'W",
+   "lat": -0.6285,
+   "lon": -80.6094,
+   "area_km2": 620.0,
+   "score": 0.929,
+   "sst_c": 29.67,
+   "chl_mg_m3": 1.58,
+   "confidence": "high",
+   "text": "Z04: 38 km (20 nautical miles) NNE of Manta, bearing 19°, near 0°37.7'S 80°36.6'W. Sea temperature 29.7°C, chlorophyll 1.58 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 10.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 19.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "harbour": "Manta",
+   "state": "Manabi, Ecuador",
+   "rank": 2,
+   "zone_id": "Z05",
+   "distance_km": 83.8,
+   "distance_nm": 45.2,
+   "bearing_deg": 202.0,
+   "compass": "SSW",
+   "position": "1°39.0'S 80°59.9'W",
+   "lat": -1.6501,
+   "lon": -80.9985,
+   "area_km2": 743.0,
+   "score": 0.922,
+   "sst_c": 29.42,
+   "chl_mg_m3": 0.192,
+   "confidence": "medium",
+   "text": "Z05: 84 km (45 nautical miles) SSW of Manta, bearing 202°, near 1°39.0'S 80°59.9'W. Sea temperature 29.4°C, chlorophyll 0.19 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 15.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "harbour": "Manta",
+   "state": "Manabi, Ecuador",
+   "rank": 3,
+   "zone_id": "Z10",
+   "distance_km": 109.2,
+   "distance_nm": 59.0,
+   "bearing_deg": 21.0,
+   "compass": "NNE",
+   "position": "0°02.0'S 80°22.0'W",
+   "lat": -0.0341,
+   "lon": -80.3662,
+   "area_km2": 620.0,
+   "score": 0.829,
+   "sst_c": 29.76,
+   "chl_mg_m3": 0.398,
+   "confidence": "high",
+   "text": "Z10: 109 km (59 nautical miles) NNE of Manta, bearing 21°, near 0°02.0'S 80°22.0'W. Sea temperature 29.8°C, chlorophyll 0.40 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "heavy rain 36 mm"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 36.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 16.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "harbour": "Puerto Lopez",
+   "state": "Manabi, Ecuador",
+   "rank": 1,
+   "zone_id": "Z05",
+   "distance_km": 23.2,
+   "distance_nm": 12.5,
+   "bearing_deg": 244.0,
+   "compass": "WSW",
+   "position": "1°39.0'S 80°59.9'W",
+   "lat": -1.6501,
+   "lon": -80.9985,
+   "area_km2": 743.0,
+   "score": 0.922,
+   "sst_c": 29.42,
+   "chl_mg_m3": 0.192,
+   "confidence": "medium",
+   "text": "Z05: 23 km (12 nautical miles) WSW of Puerto Lopez, bearing 244°, near 1°39.0'S 80°59.9'W. Sea temperature 29.4°C, chlorophyll 0.19 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 15.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "harbour": "Puerto Lopez",
+   "state": "Manabi, Ecuador",
+   "rank": 2,
+   "zone_id": "Z06",
+   "distance_km": 53.2,
+   "distance_nm": 28.7,
+   "bearing_deg": 192.0,
+   "compass": "SSW",
+   "position": "2°01.7'S 80°54.4'W",
+   "lat": -2.0283,
+   "lon": -80.906,
+   "area_km2": 619.0,
+   "score": 0.909,
+   "sst_c": 29.09,
+   "chl_mg_m3": 0.451,
+   "confidence": "high",
+   "text": "Z06: 53 km (29 nautical miles) SSW of Puerto Lopez, bearing 192°, near 2°01.7'S 80°54.4'W. Sea temperature 29.1°C, chlorophyll 0.45 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 9.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "harbour": "Puerto Lopez",
+   "state": "Manabi, Ecuador",
+   "rank": 3,
+   "zone_id": "Z04",
+   "distance_km": 106.0,
+   "distance_nm": 57.2,
+   "bearing_deg": 12.0,
+   "compass": "NNE",
+   "position": "0°37.7'S 80°36.6'W",
+   "lat": -0.6285,
+   "lon": -80.6094,
+   "area_km2": 620.0,
+   "score": 0.929,
+   "sst_c": 29.67,
+   "chl_mg_m3": 1.58,
+   "confidence": "high",
+   "text": "Z04: 106 km (57 nautical miles) NNE of Puerto Lopez, bearing 12°, near 0°37.7'S 80°36.6'W. Sea temperature 29.7°C, chlorophyll 1.58 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 10.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 19.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "harbour": "Santa Rosa (Salinas)",
+   "state": "Santa Elena, Ecuador",
+   "rank": 1,
+   "zone_id": "Z06",
+   "distance_km": 20.8,
+   "distance_nm": 11.2,
+   "bearing_deg": 14.0,
+   "compass": "NNE",
+   "position": "2°01.7'S 80°54.4'W",
+   "lat": -2.0283,
+   "lon": -80.906,
+   "area_km2": 619.0,
+   "score": 0.909,
+   "sst_c": 29.09,
+   "chl_mg_m3": 0.451,
+   "confidence": "high",
+   "text": "Z06: 21 km (11 nautical miles) NNE of Santa Rosa (Salinas), bearing 14°, near 2°01.7'S 80°54.4'W. Sea temperature 29.1°C, chlorophyll 0.45 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 9.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "harbour": "Santa Rosa (Salinas)",
+   "state": "Santa Elena, Ecuador",
+   "rank": 2,
+   "zone_id": "Z05",
+   "distance_km": 62.5,
+   "distance_nm": 33.7,
+   "bearing_deg": 355.0,
+   "compass": "N",
+   "position": "1°39.0'S 80°59.9'W",
+   "lat": -1.6501,
+   "lon": -80.9985,
+   "area_km2": 743.0,
+   "score": 0.922,
+   "sst_c": 29.42,
+   "chl_mg_m3": 0.192,
+   "confidence": "medium",
+   "text": "Z05: 62 km (34 nautical miles) N of Santa Rosa (Salinas), bearing 355°, near 1°39.0'S 80°59.9'W. Sea temperature 29.4°C, chlorophyll 0.19 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 15.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "harbour": "Santa Rosa (Salinas)",
+   "state": "Santa Elena, Ecuador",
+   "rank": 3,
+   "zone_id": "Z03",
+   "distance_km": 88.6,
+   "distance_nm": 47.8,
+   "bearing_deg": 158.0,
+   "compass": "SSE",
+   "position": "2°57.0'S 80°39.2'W",
+   "lat": -2.9496,
+   "lon": -80.653,
+   "area_km2": 1114.0,
+   "score": 0.932,
+   "sst_c": 29.87,
+   "chl_mg_m3": 0.448,
+   "confidence": "high",
+   "text": "Z03: 89 km (48 nautical miles) SSE of Santa Rosa (Salinas), bearing 158°, near 2°57.0'S 80°39.2'W. Sea temperature 29.9°C, chlorophyll 0.45 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 2.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   -4.0,
+   -82.5
+  ],
+  [
+   2.0,
+   -79.0
+  ]
+ ]
+}

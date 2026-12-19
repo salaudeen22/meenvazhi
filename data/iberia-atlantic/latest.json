@@ -1,0 +1,1373 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Iberia: Atlantic coast",
+ "region_id": "iberia-atlantic",
+ "region_group": "Europe",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.97,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "2184 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "97% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:31:00+00:00",
+ "harbours": [
+  {
+   "name": "A Coruna",
+   "state": "Galicia, Spain",
+   "lat": 43.37,
+   "lon": -8.4,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.2 m",
+      "wind up to 38 km/h",
+      "gusts up to 71 km/h"
+     ],
+     "wave_m": 7.2,
+     "wind_kmh": 38.0,
+     "gust_kmh": 71.0,
+     "rain_mm": 7.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.4 m",
+      "wind up to 36 km/h",
+      "gusts up to 74 km/h"
+     ],
+     "wave_m": 7.4,
+     "wind_kmh": 36.0,
+     "gust_kmh": 74.0,
+     "rain_mm": 9.0
+    }
+   ],
+   "sunrise": "2026-12-19T09:01",
+   "sunset": "2026-12-19T17:59"
+  },
+  {
+   "name": "Vigo",
+   "state": "Galicia, Spain",
+   "lat": 42.24,
+   "lon": -8.72,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.7 m",
+      "gusts up to 71 km/h"
+     ],
+     "wave_m": 6.7,
+     "wind_kmh": 29.0,
+     "gust_kmh": 71.0,
+     "rain_mm": 27.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.8 m",
+      "gusts up to 62 km/h"
+     ],
+     "wave_m": 6.8,
+     "wind_kmh": 26.0,
+     "gust_kmh": 62.0,
+     "rain_mm": 3.0
+    }
+   ],
+   "sunrise": "2026-12-19T08:59",
+   "sunset": "2026-12-19T18:04"
+  },
+  {
+   "name": "Peniche",
+   "state": "Portugal",
+   "lat": 39.36,
+   "lon": -9.38,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.9 m",
+      "wind up to 40 km/h",
+      "gusts up to 73 km/h"
+     ],
+     "wave_m": 7.9,
+     "wind_kmh": 40.0,
+     "gust_kmh": 73.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.1 m",
+      "wind up to 40 km/h",
+      "gusts up to 72 km/h"
+     ],
+     "wave_m": 8.1,
+     "wind_kmh": 40.0,
+     "gust_kmh": 72.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:52",
+   "sunset": "2026-12-19T17:16"
+  },
+  {
+   "name": "Sines",
+   "state": "Portugal",
+   "lat": 37.95,
+   "lon": -8.87,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 5.9 m",
+      "wind up to 36 km/h",
+      "gusts up to 72 km/h"
+     ],
+     "wave_m": 5.9,
+     "wind_kmh": 36.0,
+     "gust_kmh": 72.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 6.6 m",
+      "wind up to 30 km/h",
+      "gusts up to 67 km/h"
+     ],
+     "wave_m": 6.6,
+     "wind_kmh": 30.0,
+     "gust_kmh": 67.0,
+     "rain_mm": 4.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:46",
+   "sunset": "2026-12-19T17:18"
+  },
+  {
+   "name": "Portimao",
+   "state": "Algarve, Portugal",
+   "lat": 37.12,
+   "lon": -8.54,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 25.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 21.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:42",
+   "sunset": "2026-12-19T17:19"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "112"
+  }
+ ],
+ "authority": null,
+ "build": "202612191531",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 38.30090550145478,
+   "lon": -8.899094498545212,
+   "area_km2": 389.0022733109121,
+   "score": 0.9822121101077645,
+   "sst_c": 15.8304104375,
+   "chl_mg_m3": 1.747369420625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.993,
+    "plankton_front": 0.881,
+    "plankton_level": 0.91,
+    "temp_change_c_per_10km": 0.58
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 4.6 m",
+      "wind up to 32 km/h",
+      "gusts up to 65 km/h"
+     ],
+     "wave_m": 4.6,
+     "wind_kmh": 32.0,
+     "gust_kmh": 65.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 4.9 m"
+     ],
+     "wave_m": 4.9,
+     "wind_kmh": 27.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 36.41839080917686,
+   "lon": -6.3815682799115825,
+   "area_km2": 598.3326348967769,
+   "score": 0.9722579347729328,
+   "sst_c": 17.383188458333336,
+   "chl_mg_m3": 0.744511425,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.888,
+    "plankton_level": 0.985,
+    "temp_change_c_per_10km": 0.77
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.5 m",
+      "wind up to 51 km/h",
+      "gusts up to 76 km/h"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 51.0,
+     "gust_kmh": 76.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.5 m",
+      "wind up to 44 km/h",
+      "gusts up to 71 km/h"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 44.0,
+     "gust_kmh": 71.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 38.499545452375905,
+   "lon": -9.298169145344406,
+   "area_km2": 387.92752121276834,
+   "score": 0.9646763560478034,
+   "sst_c": 16.07416058333333,
+   "chl_mg_m3": 2.1564319625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.717,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.61
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.2 m",
+      "wind up to 50 km/h",
+      "gusts up to 78 km/h"
+     ],
+     "wave_m": 7.2,
+     "wind_kmh": 50.0,
+     "gust_kmh": 78.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.6 m",
+      "wind up to 50 km/h",
+      "gusts up to 78 km/h"
+     ],
+     "wave_m": 7.6,
+     "wind_kmh": 50.0,
+     "gust_kmh": 78.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 36.99080161759219,
+   "lon": -6.9706582215482715,
+   "area_km2": 494.9051412665119,
+   "score": 0.959873705622012,
+   "sst_c": 17.533327216666667,
+   "chl_mg_m3": 1.1131653,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.839,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.5
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 48 km/h",
+      "gusts up to 71 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 48.0,
+     "gust_kmh": 71.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 42 km/h",
+      "gusts up to 60 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 42.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 37.00261201869075,
+   "lon": -7.353531383610322,
+   "area_km2": 593.8080718667359,
+   "score": 0.9248314112982632,
+   "sst_c": 18.11971615277778,
+   "chl_mg_m3": 0.36671657,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.723,
+    "plankton_level": 0.98,
+    "temp_change_c_per_10km": 0.45
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 44 km/h",
+      "gusts up to 65 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 44.0,
+     "gust_kmh": 65.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 41.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 41.55031239261033,
+   "lon": -9.143407518832067,
+   "area_km2": 834.65885683357,
+   "score": 0.919080277076099,
+   "sst_c": 15.618142097222224,
+   "chl_mg_m3": 0.905869305,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.893,
+    "plankton_front": 0.883,
+    "plankton_level": 0.988,
+    "temp_change_c_per_10km": 0.44
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.3 m",
+      "wind up to 56 km/h",
+      "gusts up to 90 km/h"
+     ],
+     "wave_m": 9.3,
+     "wind_kmh": 56.0,
+     "gust_kmh": 90.0,
+     "rain_mm": 11.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.2 m",
+      "wind up to 59 km/h",
+      "gusts up to 91 km/h"
+     ],
+     "wave_m": 9.2,
+     "wind_kmh": 59.0,
+     "gust_kmh": 91.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 36.79732585096448,
+   "lon": -6.601455829248781,
+   "area_km2": 396.9109357852277,
+   "score": 0.9136359980179027,
+   "sst_c": 16.564368958333333,
+   "chl_mg_m3": 2.7315921375000003,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.676,
+    "plankton_level": 0.982,
+    "temp_change_c_per_10km": 0.69
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 45 km/h",
+      "gusts up to 73 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 45.0,
+     "gust_kmh": 73.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 44 km/h",
+      "gusts up to 66 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 44.0,
+     "gust_kmh": 66.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 40.06417558981925,
+   "lon": -9.076700100788106,
+   "area_km2": 663.8784977151292,
+   "score": 0.9035629044544846,
+   "sst_c": 16.118208166666665,
+   "chl_mg_m3": 1.105970425,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.875,
+    "plankton_front": 0.866,
+    "plankton_level": 0.929,
+    "temp_change_c_per_10km": 0.36
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.8 m",
+      "wind up to 53 km/h",
+      "gusts up to 85 km/h"
+     ],
+     "wave_m": 8.8,
+     "wind_kmh": 53.0,
+     "gust_kmh": 85.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.0 m",
+      "wind up to 54 km/h",
+      "gusts up to 85 km/h"
+     ],
+     "wave_m": 9.0,
+     "wind_kmh": 54.0,
+     "gust_kmh": 85.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 38.947973756763325,
+   "lon": -9.602581246927288,
+   "area_km2": 578.2377331883041,
+   "score": 0.9035359690423173,
+   "sst_c": 16.740966208333333,
+   "chl_mg_m3": 1.0364179125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.847,
+    "plankton_front": 0.92,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.37
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.7 m",
+      "wind up to 55 km/h",
+      "gusts up to 85 km/h"
+     ],
+     "wave_m": 8.7,
+     "wind_kmh": 55.0,
+     "gust_kmh": 85.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.0 m",
+      "wind up to 57 km/h",
+      "gusts up to 86 km/h"
+     ],
+     "wave_m": 9.0,
+     "wind_kmh": 57.0,
+     "gust_kmh": 86.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 38.55067627418665,
+   "lon": -9.64365888724367,
+   "area_km2": 872.2301582283327,
+   "score": 0.8621704800531987,
+   "sst_c": 17.420919796296296,
+   "chl_mg_m3": 0.7936066,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.879,
+    "plankton_front": 0.673,
+    "plankton_level": 0.995,
+    "temp_change_c_per_10km": 0.39
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.7 m",
+      "wind up to 56 km/h",
+      "gusts up to 86 km/h"
+     ],
+     "wave_m": 8.7,
+     "wind_kmh": 56.0,
+     "gust_kmh": 86.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.2 m",
+      "wind up to 57 km/h",
+      "gusts up to 86 km/h"
+     ],
+     "wave_m": 9.2,
+     "wind_kmh": 57.0,
+     "gust_kmh": 86.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 43.50671603898721,
+   "lon": -8.368787642504348,
+   "area_km2": 449.37251388487357,
+   "score": 0.8601154429052145,
+   "sst_c": 14.943271697222224,
+   "chl_mg_m3": 2.513858465,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.769,
+    "plankton_front": 1.0,
+    "plankton_level": 0.987,
+    "temp_change_c_per_10km": 0.34
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 10.9 m",
+      "wind up to 43 km/h",
+      "gusts up to 93 km/h"
+     ],
+     "wave_m": 10.9,
+     "wind_kmh": 43.0,
+     "gust_kmh": 93.0,
+     "rain_mm": 26.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 11.1 m",
+      "wind up to 36 km/h",
+      "gusts up to 88 km/h"
+     ],
+     "wave_m": 11.1,
+     "wind_kmh": 36.0,
+     "gust_kmh": 88.0,
+     "rain_mm": 8.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 36.100476879363384,
+   "lon": -6.251083791423602,
+   "area_km2": 600.7633131876462,
+   "score": 0.8594029537073955,
+   "sst_c": 18.104299541666666,
+   "chl_mg_m3": 0.5101060675,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.975,
+    "plankton_front": 0.482,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.41
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 49 km/h",
+      "gusts up to 77 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 49.0,
+     "gust_kmh": 77.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 46 km/h",
+      "gusts up to 74 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 46.0,
+     "gust_kmh": 74.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 41.0360446435323,
+   "lon": -8.868121382344025,
+   "area_km2": 747.7709483148008,
+   "score": 0.855999528885286,
+   "sst_c": 15.502806447916665,
+   "chl_mg_m3": 3.310026,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.897,
+    "plankton_front": 0.821,
+    "plankton_level": 0.825,
+    "temp_change_c_per_10km": 0.48
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.7 m",
+      "wind up to 54 km/h",
+      "gusts up to 85 km/h"
+     ],
+     "wave_m": 8.7,
+     "wind_kmh": 54.0,
+     "gust_kmh": 85.0,
+     "rain_mm": 12.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.8 m",
+      "wind up to 58 km/h",
+      "gusts up to 92 km/h"
+     ],
+     "wave_m": 8.8,
+     "wind_kmh": 58.0,
+     "gust_kmh": 92.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 41.948136076579175,
+   "lon": -9.158579222456884,
+   "area_km2": 829.4741763390537,
+   "score": 0.8471164679635128,
+   "sst_c": 15.350179101851852,
+   "chl_mg_m3": 2.2304057000000004,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.816,
+    "plankton_front": 0.828,
+    "plankton_level": 0.91,
+    "temp_change_c_per_10km": 0.34
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.6 m",
+      "wind up to 57 km/h",
+      "gusts up to 89 km/h"
+     ],
+     "wave_m": 8.6,
+     "wind_kmh": 57.0,
+     "gust_kmh": 89.0,
+     "rain_mm": 13.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.6 m",
+      "wind up to 59 km/h",
+      "gusts up to 88 km/h"
+     ],
+     "wave_m": 8.6,
+     "wind_kmh": 59.0,
+     "gust_kmh": 88.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 40.65311842127018,
+   "lon": -8.900625741210035,
+   "area_km2": 564.1168463967107,
+   "score": 0.842952772761556,
+   "sst_c": 15.937632798611112,
+   "chl_mg_m3": 1.79944795375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.718,
+    "plankton_front": 0.953,
+    "plankton_level": 0.939,
+    "temp_change_c_per_10km": 0.3
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.3 m",
+      "wind up to 54 km/h",
+      "gusts up to 84 km/h"
+     ],
+     "wave_m": 7.3,
+     "wind_kmh": 54.0,
+     "gust_kmh": 84.0,
+     "rain_mm": 9.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.4 m",
+      "wind up to 55 km/h",
+      "gusts up to 86 km/h"
+     ],
+     "wave_m": 7.4,
+     "wind_kmh": 55.0,
+     "gust_kmh": 86.0,
+     "rain_mm": 5.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "A Coruna",
+   "state": "Galicia, Spain",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 15.4,
+   "distance_nm": 8.3,
+   "bearing_deg": 9.0,
+   "compass": "N",
+   "position": "43°30.4'N 8°22.1'W",
+   "lat": 43.5067,
+   "lon": -8.3688,
+   "area_km2": 449.0,
+   "score": 0.86,
+   "sst_c": 14.94,
+   "chl_mg_m3": 2.514,
+   "confidence": "high",
+   "text": "Z11: 15 km (8 nautical miles) N of A Coruna, bearing 9°, near 43°30.4'N 8°22.1'W. Sea temperature 14.9°C, chlorophyll 2.51 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 10.9 m",
+      "wind up to 43 km/h",
+      "gusts up to 93 km/h"
+     ],
+     "wave_m": 10.9,
+     "wind_kmh": 43.0,
+     "gust_kmh": 93.0,
+     "rain_mm": 26.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 11.1 m",
+      "wind up to 36 km/h",
+      "gusts up to 88 km/h"
+     ],
+     "wave_m": 11.1,
+     "wind_kmh": 36.0,
+     "gust_kmh": 88.0,
+     "rain_mm": 8.0
+    }
+   ]
+  },
+  {
+   "harbour": "Vigo",
+   "state": "Galicia, Spain",
+   "rank": 1,
+   "zone_id": "Z14",
+   "distance_km": 48.6,
+   "distance_nm": 26.2,
+   "bearing_deg": 228.0,
+   "compass": "SW",
+   "position": "41°56.9'N 9°09.5'W",
+   "lat": 41.9481,
+   "lon": -9.1586,
+   "area_km2": 829.0,
+   "score": 0.847,
+   "sst_c": 15.35,
+   "chl_mg_m3": 2.23,
+   "confidence": "high",
+   "text": "Z14: 49 km (26 nautical miles) SW of Vigo, bearing 228°, near 41°56.9'N 9°09.5'W. Sea temperature 15.3°C, chlorophyll 2.23 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.6 m",
+      "wind up to 57 km/h",
+      "gusts up to 89 km/h"
+     ],
+     "wave_m": 8.6,
+     "wind_kmh": 57.0,
+     "gust_kmh": 89.0,
+     "rain_mm": 13.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.6 m",
+      "wind up to 59 km/h",
+      "gusts up to 88 km/h"
+     ],
+     "wave_m": 8.6,
+     "wind_kmh": 59.0,
+     "gust_kmh": 88.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Vigo",
+   "state": "Galicia, Spain",
+   "rank": 2,
+   "zone_id": "Z06",
+   "distance_km": 84.3,
+   "distance_nm": 45.5,
+   "bearing_deg": 205.0,
+   "compass": "SSW",
+   "position": "41°33.0'N 9°08.6'W",
+   "lat": 41.5503,
+   "lon": -9.1434,
+   "area_km2": 835.0,
+   "score": 0.919,
+   "sst_c": 15.62,
+   "chl_mg_m3": 0.906,
+   "confidence": "high",
+   "text": "Z06: 84 km (46 nautical miles) SSW of Vigo, bearing 205°, near 41°33.0'N 9°08.6'W. Sea temperature 15.6°C, chlorophyll 0.91 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.3 m",
+      "wind up to 56 km/h",
+      "gusts up to 90 km/h"
+     ],
+     "wave_m": 9.3,
+     "wind_kmh": 56.0,
+     "gust_kmh": 90.0,
+     "rain_mm": 11.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.2 m",
+      "wind up to 59 km/h",
+      "gusts up to 91 km/h"
+     ],
+     "wave_m": 9.2,
+     "wind_kmh": 59.0,
+     "gust_kmh": 91.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Peniche",
+   "state": "Portugal",
+   "rank": 1,
+   "zone_id": "Z09",
+   "distance_km": 49.7,
+   "distance_nm": 26.8,
+   "bearing_deg": 203.0,
+   "compass": "SSW",
+   "position": "38°56.9'N 9°36.2'W",
+   "lat": 38.948,
+   "lon": -9.6026,
+   "area_km2": 578.0,
+   "score": 0.904,
+   "sst_c": 16.74,
+   "chl_mg_m3": 1.036,
+   "confidence": "high",
+   "text": "Z09: 50 km (27 nautical miles) SSW of Peniche, bearing 203°, near 38°56.9'N 9°36.2'W. Sea temperature 16.7°C, chlorophyll 1.04 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.7 m",
+      "wind up to 55 km/h",
+      "gusts up to 85 km/h"
+     ],
+     "wave_m": 8.7,
+     "wind_kmh": 55.0,
+     "gust_kmh": 85.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.0 m",
+      "wind up to 57 km/h",
+      "gusts up to 86 km/h"
+     ],
+     "wave_m": 9.0,
+     "wind_kmh": 57.0,
+     "gust_kmh": 86.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Peniche",
+   "state": "Portugal",
+   "rank": 2,
+   "zone_id": "Z03",
+   "distance_km": 95.9,
+   "distance_nm": 51.8,
+   "bearing_deg": 176.0,
+   "compass": "S",
+   "position": "38°30.0'N 9°17.9'W",
+   "lat": 38.4995,
+   "lon": -9.2982,
+   "area_km2": 388.0,
+   "score": 0.965,
+   "sst_c": 16.07,
+   "chl_mg_m3": 2.156,
+   "confidence": "high",
+   "text": "Z03: 96 km (52 nautical miles) S of Peniche, bearing 176°, near 38°30.0'N 9°17.9'W. Sea temperature 16.1°C, chlorophyll 2.16 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.2 m",
+      "wind up to 50 km/h",
+      "gusts up to 78 km/h"
+     ],
+     "wave_m": 7.2,
+     "wind_kmh": 50.0,
+     "gust_kmh": 78.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.6 m",
+      "wind up to 50 km/h",
+      "gusts up to 78 km/h"
+     ],
+     "wave_m": 7.6,
+     "wind_kmh": 50.0,
+     "gust_kmh": 78.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Peniche",
+   "state": "Portugal",
+   "rank": 3,
+   "zone_id": "Z08",
+   "distance_km": 82.5,
+   "distance_nm": 44.5,
+   "bearing_deg": 18.0,
+   "compass": "NNE",
+   "position": "40°03.9'N 9°04.6'W",
+   "lat": 40.0642,
+   "lon": -9.0767,
+   "area_km2": 664.0,
+   "score": 0.904,
+   "sst_c": 16.12,
+   "chl_mg_m3": 1.106,
+   "confidence": "high",
+   "text": "Z08: 82 km (44 nautical miles) NNE of Peniche, bearing 18°, near 40°03.9'N 9°04.6'W. Sea temperature 16.1°C, chlorophyll 1.11 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.8 m",
+      "wind up to 53 km/h",
+      "gusts up to 85 km/h"
+     ],
+     "wave_m": 8.8,
+     "wind_kmh": 53.0,
+     "gust_kmh": 85.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.0 m",
+      "wind up to 54 km/h",
+      "gusts up to 85 km/h"
+     ],
+     "wave_m": 9.0,
+     "wind_kmh": 54.0,
+     "gust_kmh": 85.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "harbour": "Sines",
+   "state": "Portugal",
+   "rank": 1,
+   "zone_id": "Z01",
+   "distance_km": 39.1,
+   "distance_nm": 21.1,
+   "bearing_deg": 356.0,
+   "compass": "N",
+   "position": "38°18.1'N 8°53.9'W",
+   "lat": 38.3009,
+   "lon": -8.8991,
+   "area_km2": 389.0,
+   "score": 0.982,
+   "sst_c": 15.83,
+   "chl_mg_m3": 1.747,
+   "confidence": "high",
+   "text": "Z01: 39 km (21 nautical miles) N of Sines, bearing 356°, near 38°18.1'N 8°53.9'W. Sea temperature 15.8°C, chlorophyll 1.75 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 4.6 m",
+      "wind up to 32 km/h",
+      "gusts up to 65 km/h"
+     ],
+     "wave_m": 4.6,
+     "wind_kmh": 32.0,
+     "gust_kmh": 65.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 4.9 m"
+     ],
+     "wave_m": 4.9,
+     "wind_kmh": 27.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Sines",
+   "state": "Portugal",
+   "rank": 2,
+   "zone_id": "Z03",
+   "distance_km": 71.6,
+   "distance_nm": 38.7,
+   "bearing_deg": 329.0,
+   "compass": "NNW",
+   "position": "38°30.0'N 9°17.9'W",
+   "lat": 38.4995,
+   "lon": -9.2982,
+   "area_km2": 388.0,
+   "score": 0.965,
+   "sst_c": 16.07,
+   "chl_mg_m3": 2.156,
+   "confidence": "high",
+   "text": "Z03: 72 km (39 nautical miles) NNW of Sines, bearing 329°, near 38°30.0'N 9°17.9'W. Sea temperature 16.1°C, chlorophyll 2.16 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.2 m",
+      "wind up to 50 km/h",
+      "gusts up to 78 km/h"
+     ],
+     "wave_m": 7.2,
+     "wind_kmh": 50.0,
+     "gust_kmh": 78.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 7.6 m",
+      "wind up to 50 km/h",
+      "gusts up to 78 km/h"
+     ],
+     "wave_m": 7.6,
+     "wind_kmh": 50.0,
+     "gust_kmh": 78.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Sines",
+   "state": "Portugal",
+   "rank": 3,
+   "zone_id": "Z10",
+   "distance_km": 95.0,
+   "distance_nm": 51.3,
+   "bearing_deg": 315.0,
+   "compass": "NW",
+   "position": "38°33.0'N 9°38.6'W",
+   "lat": 38.5507,
+   "lon": -9.6437,
+   "area_km2": 872.0,
+   "score": 0.862,
+   "sst_c": 17.42,
+   "chl_mg_m3": 0.794,
+   "confidence": "high",
+   "text": "Z10: 95 km (51 nautical miles) NW of Sines, bearing 315°, near 38°33.0'N 9°38.6'W. Sea temperature 17.4°C, chlorophyll 0.79 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 8.7 m",
+      "wind up to 56 km/h",
+      "gusts up to 86 km/h"
+     ],
+     "wave_m": 8.7,
+     "wind_kmh": 56.0,
+     "gust_kmh": 86.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 9.2 m",
+      "wind up to 57 km/h",
+      "gusts up to 86 km/h"
+     ],
+     "wave_m": 9.2,
+     "wind_kmh": 57.0,
+     "gust_kmh": 86.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Portimao",
+   "state": "Algarve, Portugal",
+   "rank": 1,
+   "zone_id": "Z05",
+   "distance_km": 106.1,
+   "distance_nm": 57.3,
+   "bearing_deg": 97.0,
+   "compass": "E",
+   "position": "37°00.2'N 7°21.2'W",
+   "lat": 37.0026,
+   "lon": -7.3535,
+   "area_km2": 594.0,
+   "score": 0.925,
+   "sst_c": 18.12,
+   "chl_mg_m3": 0.367,
+   "confidence": "high",
+   "text": "Z05: 106 km (57 nautical miles) E of Portimao, bearing 97°, near 37°00.2'N 7°21.2'W. Sea temperature 18.1°C, chlorophyll 0.37 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 44 km/h",
+      "gusts up to 65 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 44.0,
+     "gust_kmh": 65.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 41.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   36.0,
+   -11.0
+  ],
+  [
+   44.0,
+   -6.0
+  ]
+ ]
+}

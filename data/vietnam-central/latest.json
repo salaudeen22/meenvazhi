@@ -1,0 +1,1212 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Vietnam: central coast",
+ "region_id": "vietnam-central",
+ "region_group": "Southeast Asia",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.987,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "2418 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "99% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:19:54+00:00",
+ "harbours": [
+  {
+   "name": "Da Nang",
+   "state": "Vietnam",
+   "lat": 16.07,
+   "lon": 108.22,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 10.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "heavy rain 58 mm"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 27.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 58.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:08",
+   "sunset": "2026-12-19T17:19"
+  },
+  {
+   "name": "Quy Nhon",
+   "state": "Binh Dinh, Vietnam",
+   "lat": 13.77,
+   "lon": 109.23,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 18.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.3 m",
+      "wind up to 41 km/h",
+      "gusts up to 69 km/h"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 41.0,
+     "gust_kmh": 69.0,
+     "rain_mm": 17.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:00",
+   "sunset": "2026-12-19T17:19"
+  },
+  {
+   "name": "Nha Trang",
+   "state": "Khanh Hoa, Vietnam",
+   "lat": 12.24,
+   "lon": 109.2,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 15.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 23.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 6.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:57",
+   "sunset": "2026-12-19T17:22"
+  },
+  {
+   "name": "Phan Thiet",
+   "state": "Binh Thuan, Vietnam",
+   "lat": 10.93,
+   "lon": 108.1,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 25.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 28.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:59",
+   "sunset": "2026-12-19T17:29"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [],
+ "authority": null,
+ "build": "202612191519",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 16.397612437365687,
+   "lon": 107.90067522186408,
+   "area_km2": 475.5180340885114,
+   "score": 0.9544250101692708,
+   "sst_c": 26.967077270833332,
+   "chl_mg_m3": 6.8914810375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.37,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 13.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 35 km/h",
+      "heavy rain 66 mm"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 35.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 66.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 12.466950701910044,
+   "lon": 109.31150294025942,
+   "area_km2": 604.989576820691,
+   "score": 0.9501128114064503,
+   "sst_c": 28.455882833333327,
+   "chl_mg_m3": 1.04123075,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.966,
+    "plankton_front": 0.896,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.18
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 17.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "gusts up to 62 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 26.0,
+     "gust_kmh": 62.0,
+     "rain_mm": 8.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 10.1504892098259,
+   "lon": 107.09922292291259,
+   "area_km2": 731.8914072142132,
+   "score": 0.9399964019782651,
+   "sst_c": 28.49263276388889,
+   "chl_mg_m3": 1.4673805999999998,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.982,
+    "plankton_front": 0.792,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 34.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 10.950989542780745,
+   "lon": 109.14915671568836,
+   "area_km2": 1094.9859268842151,
+   "score": 0.8721573590925006,
+   "sst_c": 28.381382925925926,
+   "chl_mg_m3": 0.29800165,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.963,
+    "plankton_front": 0.832,
+    "plankton_level": 0.769,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 43 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 43.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.3 m",
+      "wind up to 55 km/h",
+      "gusts up to 73 km/h"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 55.0,
+     "gust_kmh": 73.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 16.749467503141453,
+   "lon": 108.04913138517729,
+   "area_km2": 1067.9713751031786,
+   "score": 0.8547758719378935,
+   "sst_c": 26.80119762962963,
+   "chl_mg_m3": 0.8348894099999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.972,
+    "plankton_front": 0.469,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.18
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 22.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.8 m",
+      "wind up to 55 km/h",
+      "gusts up to 73 km/h"
+     ],
+     "wave_m": 3.8,
+     "wind_kmh": 55.0,
+     "gust_kmh": 73.0,
+     "rain_mm": 21.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 10.293131272011513,
+   "lon": 107.46572967905982,
+   "area_km2": 609.6412786368336,
+   "score": 0.8525474571306985,
+   "sst_c": 28.21732715,
+   "chl_mg_m3": 1.11263085,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.947,
+    "plankton_front": 0.505,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.15
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 16.353405836687283,
+   "lon": 108.35150247268906,
+   "area_km2": 1070.189286332258,
+   "score": 0.8431958240719258,
+   "sst_c": 27.045549500000003,
+   "chl_mg_m3": 1.0016992624999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.728,
+    "plankton_front": 0.863,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 24.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.3 m",
+      "wind up to 47 km/h",
+      "gusts up to 62 km/h",
+      "heavy rain 42 mm"
+     ],
+     "wave_m": 3.3,
+     "wind_kmh": 47.0,
+     "gust_kmh": 62.0,
+     "rain_mm": 42.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 10.494329893996442,
+   "lon": 107.86697566719656,
+   "area_km2": 609.2512168064402,
+   "score": 0.7674852619106138,
+   "sst_c": 28.08616055,
+   "chl_mg_m3": 0.87175303,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.619,
+    "plankton_front": 0.755,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.1
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 38.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 44.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 13.951542573838196,
+   "lon": 109.40305038277502,
+   "area_km2": 721.5985324551384,
+   "score": 0.7404929893995238,
+   "sst_c": 27.83957722222223,
+   "chl_mg_m3": 0.67158706,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.423,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.07
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 30.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 68 km/h",
+      "gusts up to 90 km/h",
+      "heavy rain 36 mm"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 68.0,
+     "gust_kmh": 90.0,
+     "rain_mm": 36.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 16.914595024674437,
+   "lon": 107.3173245000936,
+   "area_km2": 355.6775330058814,
+   "score": 0.733657338447971,
+   "sst_c": 26.09777186111111,
+   "chl_mg_m3": 1.5073685000000001,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.441,
+    "plankton_front": 0.942,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.07
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.5 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 31.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 10.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.5 m",
+      "wind up to 36 km/h",
+      "gusts up to 60 km/h",
+      "heavy rain 34 mm"
+     ],
+     "wave_m": 3.5,
+     "wind_kmh": 36.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 34.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 10.098361863907833,
+   "lon": 109.05797271595402,
+   "area_km2": 732.0059372424745,
+   "score": 0.732068129737125,
+   "sst_c": 28.85568836111111,
+   "chl_mg_m3": 0.3075642516666667,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.776,
+    "plankton_front": 0.349,
+    "plankton_level": 0.985,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 43 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 43.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 48 km/h",
+      "gusts up to 63 km/h"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 48.0,
+     "gust_kmh": 63.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 16.75381223392598,
+   "lon": 107.66215881181019,
+   "area_km2": 949.2456171059991,
+   "score": 0.7286522736302681,
+   "sst_c": 26.35093141666667,
+   "chl_mg_m3": 1.9053319625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.611,
+    "plankton_front": 0.627,
+    "plankton_level": 0.99,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 46 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 46.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.5 m",
+      "wind up to 54 km/h",
+      "gusts up to 73 km/h"
+     ],
+     "wave_m": 3.5,
+     "wind_kmh": 54.0,
+     "gust_kmh": 73.0,
+     "rain_mm": 23.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 10.7428057242045,
+   "lon": 108.76380216796184,
+   "area_km2": 974.012633296152,
+   "score": 0.7670192435677269,
+   "sst_c": 28.18666054166667,
+   "chl_mg_m3": 0.5061540475,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.888,
+    "plankton_front": 0.27,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 45 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 45.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 54 km/h",
+      "gusts up to 72 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 54.0,
+     "gust_kmh": 72.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 10.799643267412975,
+   "lon": 108.2426550528946,
+   "area_km2": 486.9055541494257,
+   "score": 0.8022710604799433,
+   "sst_c": 28.062702187499998,
+   "chl_mg_m3": 0.5021957349999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.701,
+    "plankton_front": 0.748,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 45 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 45.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 13.552995006004766,
+   "lon": 109.45386099658512,
+   "area_km2": 1084.2484659599227,
+   "score": 0.6994948303849198,
+   "sst_c": 27.91101252777778,
+   "chl_mg_m3": 0.63620042125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.389,
+    "plankton_front": 0.925,
+    "plankton_level": 0.978,
+    "temp_change_c_per_10km": 0.07
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.1 m",
+      "wind up to 68 km/h",
+      "gusts up to 89 km/h"
+     ],
+     "wave_m": 3.1,
+     "wind_kmh": 68.0,
+     "gust_kmh": 89.0,
+     "rain_mm": 26.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Da Nang",
+   "state": "Vietnam",
+   "rank": 1,
+   "zone_id": "Z01",
+   "distance_km": 49.9,
+   "distance_nm": 26.9,
+   "bearing_deg": 317.0,
+   "compass": "NW",
+   "position": "16°23.9'N 107°54.0'E",
+   "lat": 16.3976,
+   "lon": 107.9007,
+   "area_km2": 476.0,
+   "score": 0.954,
+   "sst_c": 26.97,
+   "chl_mg_m3": 6.891,
+   "confidence": "high",
+   "text": "Z01: 50 km (27 nautical miles) NW of Da Nang, bearing 317°, near 16°23.9'N 107°54.0'E. Sea temperature 27.0°C, chlorophyll 6.89 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 13.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 35 km/h",
+      "heavy rain 66 mm"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 35.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 66.0
+    }
+   ]
+  },
+  {
+   "harbour": "Da Nang",
+   "state": "Vietnam",
+   "rank": 2,
+   "zone_id": "Z07",
+   "distance_km": 34.5,
+   "distance_nm": 18.6,
+   "bearing_deg": 24.0,
+   "compass": "NNE",
+   "position": "16°21.2'N 108°21.1'E",
+   "lat": 16.3534,
+   "lon": 108.3515,
+   "area_km2": 1070.0,
+   "score": 0.843,
+   "sst_c": 27.05,
+   "chl_mg_m3": 1.002,
+   "confidence": "high",
+   "text": "Z07: 34 km (19 nautical miles) NNE of Da Nang, bearing 24°, near 16°21.2'N 108°21.1'E. Sea temperature 27.1°C, chlorophyll 1.00 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 24.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.3 m",
+      "wind up to 47 km/h",
+      "gusts up to 62 km/h",
+      "heavy rain 42 mm"
+     ],
+     "wave_m": 3.3,
+     "wind_kmh": 47.0,
+     "gust_kmh": 62.0,
+     "rain_mm": 42.0
+    }
+   ]
+  },
+  {
+   "harbour": "Da Nang",
+   "state": "Vietnam",
+   "rank": 3,
+   "zone_id": "Z05",
+   "distance_km": 77.7,
+   "distance_nm": 42.0,
+   "bearing_deg": 346.0,
+   "compass": "NNW",
+   "position": "16°45.0'N 108°02.9'E",
+   "lat": 16.7495,
+   "lon": 108.0491,
+   "area_km2": 1068.0,
+   "score": 0.855,
+   "sst_c": 26.8,
+   "chl_mg_m3": 0.835,
+   "confidence": "high",
+   "text": "Z05: 78 km (42 nautical miles) NNW of Da Nang, bearing 346°, near 16°45.0'N 108°02.9'E. Sea temperature 26.8°C, chlorophyll 0.83 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 22.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.8 m",
+      "wind up to 55 km/h",
+      "gusts up to 73 km/h"
+     ],
+     "wave_m": 3.8,
+     "wind_kmh": 55.0,
+     "gust_kmh": 73.0,
+     "rain_mm": 21.0
+    }
+   ]
+  },
+  {
+   "harbour": "Quy Nhon",
+   "state": "Binh Dinh, Vietnam",
+   "rank": 1,
+   "zone_id": "Z09",
+   "distance_km": 27.5,
+   "distance_nm": 14.9,
+   "bearing_deg": 43.0,
+   "compass": "NE",
+   "position": "13°57.1'N 109°24.2'E",
+   "lat": 13.9515,
+   "lon": 109.4031,
+   "area_km2": 722.0,
+   "score": 0.74,
+   "sst_c": 27.84,
+   "chl_mg_m3": 0.672,
+   "confidence": "high",
+   "text": "Z09: 28 km (15 nautical miles) NE of Quy Nhon, bearing 43°, near 13°57.1'N 109°24.2'E. Sea temperature 27.8°C, chlorophyll 0.67 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 30.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 68 km/h",
+      "gusts up to 90 km/h",
+      "heavy rain 36 mm"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 68.0,
+     "gust_kmh": 90.0,
+     "rain_mm": 36.0
+    }
+   ]
+  },
+  {
+   "harbour": "Quy Nhon",
+   "state": "Binh Dinh, Vietnam",
+   "rank": 2,
+   "zone_id": "Z15",
+   "distance_km": 34.2,
+   "distance_nm": 18.4,
+   "bearing_deg": 135.0,
+   "compass": "SE",
+   "position": "13°33.2'N 109°27.2'E",
+   "lat": 13.553,
+   "lon": 109.4539,
+   "area_km2": 1084.0,
+   "score": 0.699,
+   "sst_c": 27.91,
+   "chl_mg_m3": 0.636,
+   "confidence": "high",
+   "text": "Z15: 34 km (18 nautical miles) SE of Quy Nhon, bearing 135°, near 13°33.2'N 109°27.2'E. Sea temperature 27.9°C, chlorophyll 0.64 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.1 m",
+      "wind up to 68 km/h",
+      "gusts up to 89 km/h"
+     ],
+     "wave_m": 3.1,
+     "wind_kmh": 68.0,
+     "gust_kmh": 89.0,
+     "rain_mm": 26.0
+    }
+   ]
+  },
+  {
+   "harbour": "Nha Trang",
+   "state": "Khanh Hoa, Vietnam",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 28.0,
+   "distance_nm": 15.1,
+   "bearing_deg": 26.0,
+   "compass": "NNE",
+   "position": "12°28.0'N 109°18.7'E",
+   "lat": 12.467,
+   "lon": 109.3115,
+   "area_km2": 605.0,
+   "score": 0.95,
+   "sst_c": 28.46,
+   "chl_mg_m3": 1.041,
+   "confidence": "medium",
+   "text": "Z02: 28 km (15 nautical miles) NNE of Nha Trang, bearing 26°, near 12°28.0'N 109°18.7'E. Sea temperature 28.5°C, chlorophyll 1.04 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 17.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "gusts up to 62 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 26.0,
+     "gust_kmh": 62.0,
+     "rain_mm": 8.0
+    }
+   ]
+  },
+  {
+   "harbour": "Phan Thiet",
+   "state": "Binh Thuan, Vietnam",
+   "rank": 1,
+   "zone_id": "Z14",
+   "distance_km": 21.3,
+   "distance_nm": 11.5,
+   "bearing_deg": 133.0,
+   "compass": "SE",
+   "position": "10°48.0'N 108°14.6'E",
+   "lat": 10.7996,
+   "lon": 108.2427,
+   "area_km2": 487.0,
+   "score": 0.802,
+   "sst_c": 28.06,
+   "chl_mg_m3": 0.502,
+   "confidence": "high",
+   "text": "Z14: 21 km (12 nautical miles) SE of Phan Thiet, bearing 133°, near 10°48.0'N 108°14.6'E. Sea temperature 28.1°C, chlorophyll 0.50 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 45 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 45.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Phan Thiet",
+   "state": "Binh Thuan, Vietnam",
+   "rank": 2,
+   "zone_id": "Z08",
+   "distance_km": 54.7,
+   "distance_nm": 29.6,
+   "bearing_deg": 208.0,
+   "compass": "SSW",
+   "position": "10°29.7'N 107°52.0'E",
+   "lat": 10.4943,
+   "lon": 107.867,
+   "area_km2": 609.0,
+   "score": 0.767,
+   "sst_c": 28.09,
+   "chl_mg_m3": 0.872,
+   "confidence": "high",
+   "text": "Z08: 55 km (30 nautical miles) SSW of Phan Thiet, bearing 208°, near 10°29.7'N 107°52.0'E. Sea temperature 28.1°C, chlorophyll 0.87 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 38.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 44.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Phan Thiet",
+   "state": "Binh Thuan, Vietnam",
+   "rank": 3,
+   "zone_id": "Z13",
+   "distance_km": 75.4,
+   "distance_nm": 40.7,
+   "bearing_deg": 106.0,
+   "compass": "ESE",
+   "position": "10°44.6'N 108°45.8'E",
+   "lat": 10.7428,
+   "lon": 108.7638,
+   "area_km2": 974.0,
+   "score": 0.767,
+   "sst_c": 28.19,
+   "chl_mg_m3": 0.506,
+   "confidence": "high",
+   "text": "Z13: 75 km (41 nautical miles) ESE of Phan Thiet, bearing 106°, near 10°44.6'N 108°45.8'E. Sea temperature 28.2°C, chlorophyll 0.51 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 45 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 45.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 54 km/h",
+      "gusts up to 72 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 54.0,
+     "gust_kmh": 72.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   10.0,
+   107.0
+  ],
+  [
+   17.0,
+   112.0
+  ]
+ ]
+}

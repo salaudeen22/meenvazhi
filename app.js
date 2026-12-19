@@ -1,93 +1,63 @@
 // MeenVazhi front end: static, no build step, no tracking. Location never leaves the phone.
+// Designed around the three questions a fisher asks before leaving harbour:
+//   1) Is the sea safe today?  2) Where should I go (how far, which way, how long, how much fuel)?  3) What else is nearby?
 (function () {
   "use strict";
 
-  // Malayalam and Kannada strings are drafts and need native-speaker review before launch (see README).
-  const I18N = {
-    en: {
-      tagline: "Satellite fishing-zone advisory", region: "Region", pick: "Departure harbour", myloc: "Use my location",
-      best: "Today's best zones", share: "Share on WhatsApp", listen: "Listen", stop: "Stop",
-      fuel_h: "Your boat (for fuel estimate)", speed: "Speed (km/h)", lph: "Fuel (L/hour)", price: "Fuel price / L",
-      about_h: "About this advisory",
-      about: "Zones are where satellites see warm and cool water meeting and plankton (chlorophyll) is rich. Fish often gather there. It is a likelihood, not a guarantee.",
-      privacy: "Your location stays on your phone. No sign-up, no tracking.", indep: "Independent open-source project, not an official government service. Sea state comes from a weather model, not an official warning.", night: "Night mode",
-      emergency: "Emergency at sea", layer_score: "Fish likelihood", layer_sst: "Sea temperature", low: "Low", high_l: "High",
-      tap: "Tap the map to measure from any point",
-      from_you: "From your location", picked: "From selected point", back: "Back to harbour", measure: "Measure from here",
-      locating: "Finding your location…", loc_err: "Could not get your location. Allow location access or choose a harbour.",
-      sea_today: "Sea today", sea_tomorrow: "Tomorrow", calm: "Calm", moderate: "Moderate", rough: "Rough", unknown: "No forecast",
-      forecast: "forecast", rough_note: "Rough sea forecast. Not advised.",
-      round_trip: "round trip",
-      none: (h, near) => near ? `No zones within 120 km of ${h} today. Nearest zone is ${near} km away.` : `No zones within 120 km of ${h} today.`,
-      updated: (d) => `Updated ${d}`, stale: (n) => `This advisory is ${n} days old. Satellite data may be out of date.`,
-      cloudy: "Clouds hid part of the sea. Zones marked 'temperature only' have lower confidence.",
-      temp_only: "temperature only", ban: "Seasonal fishing ban in force:", official: (a) => `Always check official ${a} advisories.`,
-      meta: (d) => `Sea temperature from ${fmtDate(d.sst_date)}, chlorophyll up to ${fmtDate(d.chl_last_date)}.`,
-      say: (a, from) => `Zone ${a.rank}. ${Math.round(a.distance_km)} kilometres ${dirWord(a.bearing_deg)} from ${from}. Bearing ${Math.round(a.bearing_deg)} degrees. Sea ${seaWord(a)}.`,
-      dirs: ["north", "north-east", "east", "south-east", "south", "south-west", "west", "north-west"],
-      error: "Could not load today's advisory. Please try again later.",
-    },
-    ml: {
-      tagline: "ഉപഗ്രഹ മത്സ്യബന്ധന മേഖല വിവരം", region: "പ്രദേശം", pick: "പുറപ്പെടുന്ന തുറമുഖം", myloc: "എന്റെ സ്ഥാനം ഉപയോഗിക്കുക",
-      best: "ഇന്നത്തെ മികച്ച മേഖലകൾ", share: "വാട്ട്സ്ആപ്പിൽ പങ്കിടുക", listen: "കേൾക്കുക", stop: "നിർത്തുക",
-      fuel_h: "നിങ്ങളുടെ ബോട്ട് (ഇന്ധന കണക്ക്)", speed: "വേഗം (കി.മീ/മ)", lph: "ഇന്ധനം (ലി/മ)", price: "ഇന്ധന വില / ലി",
-      about_h: "ഈ വിവരത്തെക്കുറിച്ച്",
-      about: "ചൂടുള്ളതും തണുത്തതുമായ വെള്ളം ചേരുന്നതും പ്ലവകങ്ങൾ (ക്ലോറോഫിൽ) കൂടുതലുള്ളതുമായ സ്ഥലങ്ങളാണ് മേഖലകൾ. മത്സ്യം അവിടെ കൂടാൻ സാധ്യതയുണ്ട്; ഉറപ്പല്ല.",
-      privacy: "നിങ്ങളുടെ സ്ഥാനം ഫോണിൽ തന്നെ നിൽക്കും. രജിസ്ട്രേഷനോ ട്രാക്കിങ്ങോ ഇല്ല.", indep: "ഇത് ഒരു സ്വതന്ത്ര ഓപ്പൺ സോഴ്സ് പദ്ധതിയാണ്, ഔദ്യോഗിക സർക്കാർ സേവനമല്ല. കടൽ നില കാലാവസ്ഥാ മാതൃകയിൽ നിന്നുള്ളതാണ്, ഔദ്യോഗിക മുന്നറിയിപ്പല്ല.", night: "രാത്രി മോഡ്",
-      emergency: "കടലിൽ അടിയന്തരാവസ്ഥ", layer_score: "മത്സ്യ സാധ്യത", layer_sst: "കടൽ താപനില", low: "കുറവ്", high_l: "കൂടുതൽ",
-      tap: "മാപ്പിൽ തൊട്ട് ഏത് സ്ഥലത്തുനിന്നും അളക്കാം",
-      from_you: "നിങ്ങളുടെ സ്ഥാനത്തു നിന്ന്", picked: "തിരഞ്ഞെടുത്ത സ്ഥലത്തു നിന്ന്", back: "തുറമുഖത്തേക്ക് മടങ്ങുക", measure: "ഇവിടെ നിന്ന് അളക്കുക",
-      locating: "സ്ഥാനം കണ്ടെത്തുന്നു…", loc_err: "സ്ഥാനം കണ്ടെത്താനായില്ല. അനുമതി നൽകുക അല്ലെങ്കിൽ തുറമുഖം തിരഞ്ഞെടുക്കുക.",
-      sea_today: "ഇന്ന് കടൽ", sea_tomorrow: "നാളെ", calm: "ശാന്തം", moderate: "ഇടത്തരം", rough: "പ്രക്ഷുബ്ധം", unknown: "പ്രവചനമില്ല",
-      forecast: "പ്രവചനം", rough_note: "പ്രക്ഷുബ്ധമായ കടൽ പ്രവചനം. പോകരുത്.",
-      round_trip: "പോയി വരാൻ",
-      none: (h, near) => near ? `ഇന്ന് ${h} ന് 120 കി.മീ ഉള്ളിൽ മേഖലകളില്ല. ഏറ്റവും അടുത്തത് ${near} കി.മീ.` : `ഇന്ന് ${h} ന് 120 കി.മീ ഉള്ളിൽ മേഖലകളില്ല.`,
-      updated: (d) => `പുതുക്കിയത് ${d}`, stale: (n) => `ഈ വിവരം ${n} ദിവസം പഴയതാണ്.`,
-      cloudy: "മേഘങ്ങൾ കാരണം ചില മേഖലകൾ താപനില മാത്രം അടിസ്ഥാനമാക്കിയാണ്.",
-      temp_only: "താപനില മാത്രം", ban: "മത്സ്യബന്ധന നിരോധനം നിലവിലുണ്ട്:", official: (a) => `ഔദ്യോഗിക ${a} മുന്നറിയിപ്പുകൾ എപ്പോഴും പരിശോധിക്കുക.`,
-      meta: (d) => `കടൽ താപനില ${fmtDate(d.sst_date)}, ക്ലോറോഫിൽ ${fmtDate(d.chl_last_date)} വരെ.`,
-      say: (a, from) => `മേഖല ${a.rank}. ${from} ${Math.round(a.distance_km)} കിലോമീറ്റർ ${dirWord(a.bearing_deg)}. ദിശ ${Math.round(a.bearing_deg)} ഡിഗ്രി. കടൽ ${seaWord(a)}.`,
-      dirs: ["വടക്ക്", "വടക്കുകിഴക്ക്", "കിഴക്ക്", "തെക്കുകിഴക്ക്", "തെക്ക്", "തെക്കുപടിഞ്ഞാറ്", "പടിഞ്ഞാറ്", "വടക്കുപടിഞ്ഞാറ്"],
-      error: "ഇന്നത്തെ വിവരം ലോഡ് ചെയ്യാനായില്ല. പിന്നീട് ശ്രമിക്കുക.",
-    },
-    kn: {
-      tagline: "ಉಪಗ್ರಹ ಮೀನುಗಾರಿಕೆ ವಲಯ ಸಲಹೆ", region: "ಪ್ರದೇಶ", pick: "ಹೊರಡುವ ಬಂದರು", myloc: "ನನ್ನ ಸ್ಥಳವನ್ನು ಬಳಸಿ",
-      best: "ಇಂದಿನ ಉತ್ತಮ ವಲಯಗಳು", share: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ", listen: "ಕೇಳಿ", stop: "ನಿಲ್ಲಿಸಿ",
-      fuel_h: "ನಿಮ್ಮ ದೋಣಿ (ಇಂಧನ ಅಂದಾಜು)", speed: "ವೇಗ (ಕಿ.ಮೀ/ಗಂ)", lph: "ಇಂಧನ (ಲೀ/ಗಂ)", price: "ಇಂಧನ ಬೆಲೆ / ಲೀ",
-      about_h: "ಈ ಸಲಹೆಯ ಬಗ್ಗೆ",
-      about: "ಬೆಚ್ಚಗಿನ ಮತ್ತು ತಂಪಾದ ನೀರು ಸೇರುವ ಹಾಗೂ ಪ್ಲವಕ (ಕ್ಲೋರೋಫಿಲ್) ಹೆಚ್ಚಿರುವ ಸ್ಥಳಗಳು ವಲಯಗಳು. ಮೀನು ಅಲ್ಲಿ ಸೇರುವ ಸಾಧ್ಯತೆ ಇದೆ; ಖಚಿತವಲ್ಲ.",
-      privacy: "ನಿಮ್ಮ ಸ್ಥಳ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲೇ ಇರುತ್ತದೆ. ನೋಂದಣಿ ಇಲ್ಲ, ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ.", indep: "ಇದು ಸ್ವತಂತ್ರ ಮುಕ್ತ-ಮೂಲ ಯೋಜನೆ, ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಸೇವೆಯಲ್ಲ. ಸಮುದ್ರ ಸ್ಥಿತಿ ಹವಾಮಾನ ಮಾದರಿಯಿಂದ ಬಂದದ್ದು, ಅಧಿಕೃತ ಎಚ್ಚರಿಕೆಯಲ್ಲ.", night: "ರಾತ್ರಿ ಮೋಡ್",
-      emergency: "ಸಮುದ್ರದಲ್ಲಿ ತುರ್ತು", layer_score: "ಮೀನು ಸಾಧ್ಯತೆ", layer_sst: "ಸಮುದ್ರ ತಾಪಮಾನ", low: "ಕಡಿಮೆ", high_l: "ಹೆಚ್ಚು",
-      tap: "ನಕ್ಷೆಯಲ್ಲಿ ಸ್ಪರ್ಶಿಸಿ ಯಾವುದೇ ಸ್ಥಳದಿಂದ ಅಳೆಯಿರಿ",
-      from_you: "ನಿಮ್ಮ ಸ್ಥಳದಿಂದ", picked: "ಆಯ್ಕೆ ಮಾಡಿದ ಸ್ಥಳದಿಂದ", back: "ಬಂದರಿಗೆ ಹಿಂತಿರುಗಿ", measure: "ಇಲ್ಲಿಂದ ಅಳೆಯಿರಿ",
-      locating: "ಸ್ಥಳ ಹುಡುಕಲಾಗುತ್ತಿದೆ…", loc_err: "ಸ್ಥಳ ಪತ್ತೆಯಾಗಲಿಲ್ಲ. ಅನುಮತಿ ನೀಡಿ ಅಥವಾ ಬಂದರನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
-      sea_today: "ಇಂದು ಸಮುದ್ರ", sea_tomorrow: "ನಾಳೆ", calm: "ಶಾಂತ", moderate: "ಮಧ್ಯಮ", rough: "ಪ್ರಕ್ಷುಬ್ಧ", unknown: "ಮುನ್ಸೂಚನೆ ಇಲ್ಲ",
-      forecast: "ಮುನ್ಸೂಚನೆ", rough_note: "ಪ್ರಕ್ಷುಬ್ಧ ಸಮುದ್ರದ ಮುನ್ಸೂಚನೆ. ಹೋಗಬೇಡಿ.",
-      round_trip: "ಹೋಗಿ ಬರಲು",
-      none: (h, near) => near ? `ಇಂದು ${h} ನಿಂದ 120 ಕಿ.ಮೀ ಒಳಗೆ ವಲಯಗಳಿಲ್ಲ. ಹತ್ತಿರದ ವಲಯ ${near} ಕಿ.ಮೀ.` : `ಇಂದು ${h} ನಿಂದ 120 ಕಿ.ಮೀ ಒಳಗೆ ವಲಯಗಳಿಲ್ಲ.`,
-      updated: (d) => `ನವೀಕರಿಸಲಾಗಿದೆ ${d}`, stale: (n) => `ಈ ಸಲಹೆ ${n} ದಿನ ಹಳೆಯದು.`,
-      cloudy: "ಮೋಡಗಳಿಂದಾಗಿ ಕೆಲವು ವಲಯಗಳು ತಾಪಮಾನವನ್ನು ಮಾತ್ರ ಆಧರಿಸಿವೆ.",
-      temp_only: "ತಾಪಮಾನ ಮಾತ್ರ", ban: "ಮೀನುಗಾರಿಕೆ ನಿಷೇಧ ಜಾರಿಯಲ್ಲಿದೆ:", official: (a) => `ಅಧಿಕೃತ ${a} ಸಲಹೆಗಳನ್ನು ಯಾವಾಗಲೂ ಪರಿಶೀಲಿಸಿ.`,
-      meta: (d) => `ಸಮುದ್ರ ತಾಪಮಾನ ${fmtDate(d.sst_date)}, ಕ್ಲೋರೋಫಿಲ್ ${fmtDate(d.chl_last_date)} ವರೆಗೆ.`,
-      say: (a, from) => `ವಲಯ ${a.rank}. ${from} ${Math.round(a.distance_km)} ಕಿಲೋಮೀಟರ್ ${dirWord(a.bearing_deg)}. ದಿಕ್ಕು ${Math.round(a.bearing_deg)} ಡಿಗ್ರಿ. ಸಮುದ್ರ ${seaWord(a)}.`,
-      dirs: ["ಉತ್ತರ", "ಈಶಾನ್ಯ", "ಪೂರ್ವ", "ಆಗ್ನೇಯ", "ದಕ್ಷಿಣ", "ನೈಋತ್ಯ", "ಪಶ್ಚಿಮ", "ವಾಯುವ್ಯ"],
-      error: "ಇಂದಿನ ಸಲಹೆ ಲೋಡ್ ಆಗಲಿಲ್ಲ. ನಂತರ ಪ್ರಯತ್ನಿಸಿ.",
-    },
+  const T = {
+    tagline: "Satellite fishing-zone advisory", pick: "Your harbour", world: "World map", myloc: "Find my nearest harbour",
+    choose_opt: "Choose your harbour…",
+    best: "Where to go today", best_all: "All spots near you",
+    more: (n) => `Show all ${n} spots near you`, less: "Show top 3 only",
+    share: "Share on WhatsApp", listen: "Listen", stop: "Stop",
+    fuel_h: "Your boat (for travel time and fuel)", speed: "Speed (km/h)", lph: "Fuel (L/hour)",
+    about_h: "About this advisory",
+    about: "Spots are where satellites see warm and cool water meeting and plankton (chlorophyll) is rich. Fish often gather there. It is a likelihood, not a guarantee.",
+    privacy: "Your location stays on your phone. No sign-up, no tracking.",
+    indep: "Independent open-source project, not an official government service. Sea state comes from a weather model, not an official warning.",
+    night: "Night mode", emergency: "Emergency at sea",
+    layer_score: "Fish map", layer_sst: "Water temperature",
+    legend: { score: ["Fewer fish", "More fish likely"], sst: ["Cooler", "Warmer"] },
+    tap: "Tap the map to measure from any point",
+    from_you: "From your location", picked: "From selected point", back: "Back to harbour", measure: "Measure from here",
+    locating: "Finding your location…", loc_err: "Could not get your location. Allow location access or choose a harbour.",
+    not_covered: (h, km) => `No harbour covered near you yet. Nearest is ${h}, ${km} km away.`,
+    verdict: { safe: "Calm sea: good day to go", caution: "Moderate sea: go with care", danger: "Rough sea: stay in harbour",
+      unknown: "No sea forecast: check local warnings" },
+    sea_tomorrow: "Tomorrow", calm: "Calm", moderate: "Moderate", rough: "Rough", unknown: "No forecast",
+    rough_note: "Rough sea at this spot. Not advised.",
+    trip: (dur, litres) => `${dur} each way · ${litres} L fuel`,
+    none: (h, near) => near ? `No spots within 120 km of ${h} today. The nearest is ${near} km away.` : `No spots within 120 km of ${h} today.`,
+    updated: (d) => `Updated ${d}`, stale: (n) => `This advisory is ${n} days old. Satellite data may be out of date.`,
+    cloudy: "Clouds hid part of the sea. Spots marked 'Cloudy, less sure' use water temperature only.",
+    temp_only: "Cloudy, less sure", ban: "Seasonal fishing ban in force:", official: (a) => `Always check official ${a} advisories.`,
+    meta: (d) => `Water temperature from ${fmtDate(d.sst_date)}, plankton (chlorophyll) up to ${fmtDate(d.chl_last_date)}.`,
+    say: (a, from) => `Spot ${a.rank}. ${Math.round(a.distance_km)} kilometres ${dirWord(a.bearing_deg)} from ${from}. Steer ${Math.round(a.bearing_deg)} degrees. About ${dur(a.distance_km)}. ${T.chance[chance(a.score)]}. Sea ${seaWord(a)}.`,
+    dirs: ["north", "north-east", "east", "south-east", "south", "south-west", "west", "north-west"],
+    error: "Could not load today's advisory. Please try again later.",
+    choose_h: "Choose your harbour",
+    choose_p: "Pick your harbour from the list above, tap it on the map, or press the location button to find the nearest one. Dot colours show today's sea.",
+    count: (h, c) => `${h} harbours in ${c} areas worldwide`,
+    score_help: "Fish score: how much better this spot looks than the rest of the sea in this area today (fronts and plankton). It is not yet a measured probability of catch.",
+    chance: { high: "High fish chance", good: "Good fish chance", fair: "Fair fish chance" },
+    live: (hm) => `Live · ${hm}`, saved: "Saved forecast (no signal)", now: "Now",
+    water: (c) => `Water ${c}°C`, air: (c) => `Air ${c}°C`,
   };
-  const VOICE = { en: "en-IN", ml: "ml-IN", kn: "kn-IN" };
   const LEVEL = { safe: "calm", caution: "moderate", danger: "rough", unknown: "unknown" }; // pipeline level -> label key
   const PILL = { safe: "safe", caution: "caution", danger: "danger", unknown: "" };
   const SEA_ORDER = { safe: 0, unknown: 1, caution: 2, danger: 3 };
+  const SEA_COLOUR = { safe: "#15803d", caution: "#d97706", danger: "#b91c1c", unknown: "#64748b" };
   const MAX_RANGE_KM = 120, DISTANCE_PENALTY = 0.4; // keep in sync with AdvisoryConfig
+  const NEAR_HARBOUR_KM = 150; // GPS further than this from every covered harbour = "not covered yet"
 
   const store = {
     get: (k, d) => { try { return localStorage.getItem("meenvazhi." + k) ?? d; } catch { return d; } },
     set: (k, v) => { try { localStorage.setItem("meenvazhi." + k, v); } catch { /* private mode */ } },
   };
-  const S = { lang: store.get("lang", "en"), region: null, regions: [], data: null, origin: null, list: [],
+  const S = { regions: [], harbours: [], region: null, harbour: null, data: null, origin: null, list: [], all: [], showAll: false,
     map: null, layers: {}, pins: {}, routes: null, originMarker: null, active: null };
   const $ = (s) => document.querySelector(s);
-  const t = (k) => I18N[S.lang][k] ?? I18N.en[k];
+  const t = (k) => T[k];
 
   // ---------- helpers ----------
   const rad = (d) => (d * Math.PI) / 180;
@@ -99,50 +69,128 @@
     const p1 = rad(a), p2 = rad(c), dl = rad(d - b);
     return ((Math.atan2(Math.sin(dl) * Math.cos(p2), Math.cos(p1) * Math.sin(p2) - Math.sin(p1) * Math.cos(p2) * Math.cos(dl)) * 180) / Math.PI + 360) % 360;
   }
-  function dirWord(b) { return t("dirs")[Math.floor((b % 360) / 45 + 0.5) % 8]; }
-  function dm(v, pos, neg) {
-    const h = v >= 0 ? pos : neg; v = Math.abs(v);
+  function dirWord(b) { return T.dirs[Math.floor((b % 360) / 45 + 0.5) % 8]; }
+  function dm(v, p, n) {
+    const h = v >= 0 ? p : n; v = Math.abs(v);
     let d = Math.floor(v), m = Math.round((v - d) * 600) / 10;
     if (m >= 60) { d += 1; m = 0; }
     return `${d}°${m.toFixed(1).padStart(4, "0")}′${h}`;
   }
+  // Formats for typing into a boat GPS / chartplotter (degrees + decimal minutes) and phone map apps (decimal degrees).
+  function gpsDDM(lat, lon) {
+    const f = (v, w, p, n) => {
+      const h = v >= 0 ? p : n; v = Math.abs(v);
+      let d = Math.floor(v), m = (v - d) * 60;
+      if (+m.toFixed(3) >= 60) { d += 1; m = 0; }
+      return `${h} ${String(d).padStart(w, "0")}°${m.toFixed(3).padStart(6, "0")}′`;
+    };
+    return `${f(lat, 2, "N", "S")} ${f(lon, 3, "E", "W")}`;
+  }
+  const gpsDec = (lat, lon) => `${lat.toFixed(5)}, ${lon.toFixed(5)}`;
+  async function copyText(txt) {
+    try { await navigator.clipboard.writeText(txt); return true; } catch {
+      const ta = el("textarea"); ta.value = txt; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.append(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch { /* ignore */ }
+      ta.remove(); return ok;
+    }
+  }
   const pos = (lat, lon) => `${dm(lat, "N", "S")}  ${dm(lon, "E", "W")}`;
   function fmtDate(iso) {
     if (!iso) return "–";
-    const d = new Date(iso + "T12:00:00");
-    return d.toLocaleDateString(S.lang === "en" ? "en-IN" : S.lang + "-IN", { day: "numeric", month: "short" });
+    return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
   }
+  const speed = () => +$("#speed").value || 15;
+  const lph = () => +$("#lph").value || 8;
+  function dur(km) {
+    const mins = Math.round((km / speed()) * 60);
+    return mins < 60 ? `${mins} min` : `${Math.floor(mins / 60)} h ${String(mins % 60).padStart(2, "0")} min`;
+  }
+  const litres = (km) => Math.round(((2 * km) / speed()) * lph());
+  // Fish chance from the zone score (relative to today's sea in this area), like INCOIS's Low/Medium/High.
+  const chance = (score) => (score >= 0.8 ? "high" : score >= 0.6 ? "good" : "fair");
   const level = (a) => (a.sea && a.sea[0] ? a.sea[0].level : "unknown");
-  function seaWord(a) { return t(LEVEL[level(a)]); }
+  function seaWord(a) { return T[LEVEL[level(a)]]; }
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function icon(id) { const ns = "http://www.w3.org/2000/svg"; const s = document.createElementNS(ns, "svg"); const u = document.createElementNS(ns, "use"); u.setAttribute("href", "#" + id); s.append(u); return s; }
 
   // ---------- advisories ----------
-  function harbour() { return S.data.harbours.find((h) => h.name === $("#harbour").value); }
-  function originName() { return S.origin ? (S.origin.picked ? t("picked") : t("from_you")) : $("#harbour").value; }
+  function harbour() { return S.data ? S.data.harbours.find((h) => h.name === S.harbour) : null; }
+  function originName() { return S.origin ? (S.origin.picked ? T.picked : T.from_you) : S.harbour; }
 
   function computeFrom(lat, lon) {
     return S.data.zones.map((z) => {
       const km = haversineKm(lat, lon, z.lat, z.lon), b = bearing(lat, lon, z.lat, z.lon);
       return { zone_id: z.zone_id, distance_km: km, distance_nm: km / 1.852, bearing_deg: b, lat: z.lat, lon: z.lon,
-        sst_c: z.sst_c, chl_mg_m3: z.chl_mg_m3, confidence: z.confidence, sea: z.sea, score: z.score,
+        sst_c: z.sst_c, chl_mg_m3: z.chl_mg_m3, confidence: z.confidence, sea: z.sea, now: z.now, score: z.score, why: z.why,
         u: z.score * (1 - DISTANCE_PENALTY * Math.min(km / MAX_RANGE_KM, 1)) };
     });
   }
-  function currentList() {
-    if (S.origin) {
-      return computeFrom(S.origin.lat, S.origin.lon).filter((a) => a.distance_km <= MAX_RANGE_KM)
-        .sort((a, b) => (SEA_ORDER[level(a)] - SEA_ORDER[level(b)]) || (b.u - a.u)).slice(0, 3).map((a, i) => ({ ...a, rank: i + 1 }));
-    }
-    return S.data.advisories.filter((a) => a.harbour === $("#harbour").value).sort((a, b) => a.rank - b.rank);
+  // Same ranking as the pipeline: calm sea first, then fish score discounted by distance.
+  function reachable() {
+    const o = S.origin || harbour();
+    if (!o) return [];
+    return computeFrom(o.lat, o.lon).filter((a) => a.distance_km <= MAX_RANGE_KM)
+      .sort((a, b) => (SEA_ORDER[level(a)] - SEA_ORDER[level(b)]) || (b.u - a.u)).map((a, i) => ({ ...a, rank: i + 1 }));
+  }
+
+  // ---------- live sea state (fetched in the browser each time the app opens) ----------
+  // Same thresholds as meenvazhi/marine.py SeaThresholds.
+  const TH = { cautionWave: 1.5, dangerWave: 2.5, cautionWind: 30, dangerWind: 45, dangerGust: 60, cautionRain: 30 };
+  function classify(wave, wind, gust, rain) {
+    if (wave == null && wind == null && gust == null) return "unknown";
+    let lv = 0;
+    if (wave != null) lv = Math.max(lv, wave >= TH.dangerWave ? 2 : wave >= TH.cautionWave ? 1 : 0);
+    if (wind != null) lv = Math.max(lv, wind >= TH.dangerWind ? 2 : wind >= TH.cautionWind ? 1 : 0);
+    if (gust != null && gust >= TH.dangerGust) lv = 2;
+    if (rain != null && rain >= TH.cautionRain) lv = Math.max(lv, 1);
+    return ["safe", "caution", "danger"][lv];
+  }
+  function daily(hourly, v, agg) {
+    const out = {};
+    (hourly.time || []).forEach((tm, i) => {
+      const x = (hourly[v] || [])[i]; if (x == null) return;
+      const d = tm.slice(0, 10);
+      out[d] = out[d] == null ? x : agg === "sum" ? out[d] + x : Math.max(out[d], x);
+    });
+    return out;
+  }
+  const r1 = (x) => (x == null ? null : Math.round(x * 10) / 10);
+  async function liveSea() {
+    const d = S.data;
+    const pts = [...d.harbours, ...d.zones];
+    if (!pts.length) return;
+    const q = `latitude=${pts.map((p) => p.lat.toFixed(3)).join(",")}&longitude=${pts.map((p) => p.lon.toFixed(3)).join(",")}&timezone=auto&forecast_days=2`;
+    const get = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((j) => (Array.isArray(j) ? j : [j]));
+    const [marine, weather] = await Promise.all([
+      get(`https://marine-api.open-meteo.com/v1/marine?${q}&hourly=wave_height&current=wave_height,sea_surface_temperature`),
+      get(`https://api.open-meteo.com/v1/forecast?${q}&hourly=wind_speed_10m,wind_gusts_10m,precipitation&current=temperature_2m,wind_speed_10m,wind_gusts_10m&daily=sunrise,sunset`),
+    ]);
+    pts.forEach((p, i) => {
+      const m = marine[i] || {}, w = weather[i] || {};
+      const wave = daily(m.hourly || {}, "wave_height"), wind = daily(w.hourly || {}, "wind_speed_10m");
+      const gust = daily(w.hourly || {}, "wind_gusts_10m"), rain = daily(w.hourly || {}, "precipitation", "sum");
+      const dates = [...new Set([...Object.keys(wave), ...Object.keys(wind)])].sort().slice(0, 2);
+      if (dates.length) {
+        p.sea = dates.map((dt) => ({ date: dt, level: classify(wave[dt], wind[dt], gust[dt], rain[dt]),
+          wave_m: r1(wave[dt]), wind_kmh: wind[dt] == null ? null : Math.round(wind[dt]), gust_kmh: gust[dt] == null ? null : Math.round(gust[dt]) }));
+      }
+      const mc = m.current || {}, wc = w.current || {};
+      p.now = { water_c: r1(mc.sea_surface_temperature), wave_m: r1(mc.wave_height), air_c: r1(wc.temperature_2m),
+        wind_kmh: wc.wind_speed_10m == null ? null : Math.round(wc.wind_speed_10m), time: wc.time || mc.time };
+      if (w.daily && w.daily.sunrise) { p.sunrise = w.daily.sunrise[0]; p.sunset = w.daily.sunset[0]; }
+    });
+    S.live = { at: new Date() };
+  }
+  async function refreshLive() {
+    const rid = S.region;
+    try { await liveSea(); } catch (e) { S.live = { failed: true }; }
+    if (S.region === rid && S.data) renderZones();
   }
 
   // ---------- render ----------
   function renderStatic() {
-    document.documentElement.lang = S.lang;
-    document.querySelectorAll("[data-i18n]").forEach((e) => { e.textContent = t(e.dataset.i18n); });
-    document.querySelectorAll("[data-i18n-aria]").forEach((e) => e.setAttribute("aria-label", t(e.dataset.i18nAria)));
-    $("#lang").value = S.lang;
+    document.querySelectorAll("[data-i18n]").forEach((e) => { if (typeof T[e.dataset.i18n] === "string") e.textContent = T[e.dataset.i18n]; });
+    document.querySelectorAll("[data-i18n-aria]").forEach((e) => e.setAttribute("aria-label", T[e.dataset.i18nAria]));
   }
 
   function renderStatus() {
@@ -152,31 +200,34 @@
     const today = days[0] || { level: "unknown" };
     box.className = "status " + (PILL[today.level] || "");
     const head = el("div", "status-head");
-    head.append(el("span", "dot"), el("span", null, `${t("sea_today")}: ${t(LEVEL[today.level])}`), el("span", "muted small", `(${t("forecast")})`));
+    head.append(el("span", "dot"), el("span", "verdict-big", T.verdict[today.level] || T.verdict.unknown));
+    if (S.live && S.live.at) head.append(el("span", "live-badge", T.live(S.live.at.toTimeString().slice(0, 5))));
+    else if (S.live && S.live.failed) head.append(el("span", "muted small", T.saved));
     const facts = el("div", "status-facts");
     const fact = (ic, txt) => { const s = el("span"); s.append(icon(ic), document.createTextNode(txt)); facts.append(s); };
-    if (today.wave_m != null) fact("i-wave", `${today.wave_m} m`);
-    if (today.wind_kmh != null) fact("i-wind", `${today.wind_kmh} km/h`);
-    if (days[1]) fact("i-info", `${t("sea_tomorrow")}: ${t(LEVEL[days[1].level])}`);
+    const now = src && src.now;
+    if (now && now.water_c != null) fact("i-thermo", `${T.now}: ${T.water(now.water_c)}${now.air_c != null ? " · " + T.air(now.air_c) : ""}`);
+    if (now && now.wind_kmh != null) fact("i-wind", `${T.now}: wind ${now.wind_kmh} km/h${now.wave_m != null ? ", waves " + now.wave_m + " m" : ""}`);
+    if (today.wave_m != null) fact("i-wave", `Today max: waves ${today.wave_m} m, wind ${today.wind_kmh ?? "–"} km/h`);
+    if (days[1]) fact("i-info", `${T.sea_tomorrow}: ${T[LEVEL[days[1].level]]}`);
     const h = !S.origin && harbour();
     if (h && h.sunrise) fact("i-sun", `${h.sunrise.slice(11, 16)} – ${h.sunset ? h.sunset.slice(11, 16) : "–"}`);
     box.append(head, facts);
   }
 
-  function fuel(km) {
-    const sp = +$("#speed").value || 15, lph = +$("#lph").value || 8, pr = +$("#price").value || 0;
-    const litres = ((2 * km) / sp) * lph, cur = S.data.currency || "";
-    return `${Math.round(litres)} L${pr ? ` · ${cur}${Math.round(litres * pr).toLocaleString("en-IN")}` : ""} ${t("round_trip")}`;
-  }
-
   function renderZones() {
-    S.list = currentList();
+    S.all = reachable();
+    S.list = S.showAll ? S.all : S.all.slice(0, 3);
+    $("#best-h").textContent = S.showAll ? T.best_all : T.best;
     const ol = $("#zones"); ol.replaceChildren();
     $("#actions").hidden = !S.list.length;
+    const more = $("#more");
+    more.hidden = S.all.length <= 3;
+    more.textContent = S.showAll ? T.less : T.more(S.all.length);
     if (!S.list.length) {
       const o = S.origin || harbour();
       const near = o && S.data.zones.length ? Math.round(Math.min(...computeFrom(o.lat, o.lon).map((a) => a.distance_km))) : null;
-      ol.append(el("li", "empty", t("none")(originName(), near)));
+      ol.append(el("li", "empty", T.none(originName(), near)));
     }
     const tpl = $("#zone-tpl");
     for (const a of S.list) {
@@ -187,21 +238,40 @@
       li.querySelector(".badge").textContent = a.rank;
       li.querySelector(".km").textContent = `${Math.round(a.distance_km)} km`;
       li.querySelector(".arrow").style.transform = `rotate(${a.bearing_deg}deg)`;
-      li.querySelector(".dirtxt").textContent = `${dirWord(a.bearing_deg)} · ${Math.round(a.bearing_deg)}°`;
-      li.querySelector(".zone-pos").textContent = `${pos(a.lat, a.lon)} · ${Math.round(a.distance_nm)} NM`;
+      li.querySelector(".dirtxt").textContent = `${dirWord(a.bearing_deg)} · steer ${Math.round(a.bearing_deg)}°`;
+      li.querySelector(".zone-pos").textContent = `${gpsDDM(a.lat, a.lon)} · ${Math.round(a.distance_nm)} NM`;
+      const ch = chance(a.score);
+      const tag = el("span", "chance chance-" + ch); tag.append(icon("i-fish"), document.createTextNode(`${T.chance[ch]} · ${Math.round(a.score * 100)}/100`));
+      tag.title = T.score_help;
+      li.querySelector(".zone-pos").before(tag);
       const meta = li.querySelector(".zone-meta");
       const m = (ic, txt) => { const s = el("span"); s.append(icon(ic), document.createTextNode(txt)); meta.append(s); };
-      m("i-fuel", fuel(a.distance_km));
+      m("i-fuel", T.trip(dur(a.distance_km), litres(a.distance_km)));
       if (a.sea && a.sea[0] && a.sea[0].wave_m != null) m("i-wave", `${a.sea[0].wave_m} m`);
-      m("i-thermo", `${a.sst_c.toFixed(1)}°C`);
-      if (a.confidence !== "high") meta.append(el("span", "tag", t("temp_only")));
+      const wt = a.now && a.now.water_c != null ? a.now.water_c : a.sst_c;
+      if (wt != null) m("i-thermo", `${wt.toFixed(1)}°C`);
+      if (a.confidence !== "high") meta.append(el("span", "tag", T.temp_only));
       const pill = li.querySelector(".pill");
-      pill.textContent = t(LEVEL[lv]);
+      pill.textContent = T[LEVEL[lv]];
       pill.className = "pill " + (PILL[lv] || "");
-      if (lv === "danger") li.querySelector(".zone-main").append(el("span", "rough-note", t("rough_note")));
+      if (lv === "danger") li.querySelector(".zone-main").append(el("span", "rough-note", T.rough_note));
       const btn = li.querySelector(".zone-btn");
-      btn.setAttribute("aria-label", `${a.rank}. ${Math.round(a.distance_km)} km ${dirWord(a.bearing_deg)}, ${pos(a.lat, a.lon)}, ${t("sea_today")} ${t(LEVEL[lv])}`);
+      btn.setAttribute("aria-label", `${a.rank}. ${T.chance[ch]}. ${Math.round(a.distance_km)} km ${dirWord(a.bearing_deg)}, ${dur(a.distance_km)}, ${pos(a.lat, a.lon)}, sea ${T[LEVEL[lv]]}`);
       btn.addEventListener("click", () => focusZone(a.zone_id, true));
+      for (const cb of li.querySelectorAll(".copy-btn[data-fmt]")) {
+        const txt = cb.dataset.fmt === "gps" ? gpsDDM(a.lat, a.lon) : gpsDec(a.lat, a.lon);
+        cb.title = txt;
+        cb.addEventListener("click", async () => {
+          const label = cb.querySelector("span"), was = label.textContent;
+          label.textContent = (await copyText(txt)) ? `Copied: ${txt}` : txt; // if copy is blocked, show it to type in
+          cb.classList.add("done"); setTimeout(() => { label.textContent = was; cb.classList.remove("done"); }, 4000);
+        });
+      }
+      // geo: opens the phone's map / navigation app (Android); Google Maps link elsewhere.
+      const nav = li.querySelector(".nav-link");
+      nav.href = /Android/i.test(navigator.userAgent) ? `geo:${a.lat},${a.lon}?q=${a.lat},${a.lon}(Spot ${a.rank})`
+        : `https://www.google.com/maps/search/?api=1&query=${a.lat},${a.lon}`;
+      renderWhy(li.querySelector(".why-body"), a);
       ol.append(li);
     }
     renderStatus();
@@ -209,19 +279,44 @@
     drawRoutes();
   }
 
+  // "How is this score calculated?": the real numbers behind one spot, in plain words.
+  const W = { temp: 0.45, pfront: 0.25, plevel: 0.30 }; // keep in sync with ScoringConfig
+  function renderWhy(box, a) {
+    box.replaceChildren();
+    const w = a.why || {};
+    const row = (title, plain, weight, v) => {
+      const r = el("div", "why-row");
+      const top = el("div", "why-top");
+      top.append(el("b", null, title), el("span", "why-pts", v == null ? "no data (cloud)" : `${Math.round(weight * v * 100)} of ${Math.round(weight * 100)} pts`));
+      const bar = el("div", "why-bar"); const fill = el("i"); fill.style.width = `${v == null ? 0 : Math.round(v * 100)}%`; bar.append(fill);
+      r.append(top, bar, el("div", "why-plain", plain)); box.append(r);
+    };
+    const dT = w.temp_change_c_per_10km;
+    row("Warm meets cool water", `Water temperature changes ${dT != null ? dT.toFixed(2) + " °C" : "–"} every 10 km here. Sharper change = stronger front, where fish feed.`, W.temp, w.temp_front);
+    row("Edge of plankton patch", "How sharply the plankton (fish food) changes here.", W.pfront, w.plankton_front);
+    row("Plankton amount", `${a.chl_mg_m3 != null ? a.chl_mg_m3.toFixed(2) : "–"} mg/m³ of chlorophyll. Best is 0.3 to 3: enough food, not a murky bloom.`, W.plevel, w.plankton_level);
+    const total = el("div", "why-total");
+    total.append(el("b", null, `Fish score: ${Math.round(a.score * 100)}/100`),
+      el("span", null, a.confidence === "high" ? "Both satellites saw this spot." : "Clouds hid the plankton, so this score uses water temperature only."));
+    box.append(total);
+    const rankV = Math.round(a.score * (1 - DISTANCE_PENALTY * Math.min(a.distance_km / MAX_RANGE_KM, 1)) * 100);
+    box.append(el("p", "why-note", `Ranking: calm sea comes first. Then the fish score is reduced for distance so closer spots save fuel: ${Math.round(a.score * 100)} × (1 − 0.4 × ${Math.round(a.distance_km)}/120) = ${rankV}.`));
+    box.append(el("p", "why-note", "The score compares spots in this area today. It is a likelihood from satellite data, not a guarantee or a measured catch rate."));
+  }
+
   function renderMeta() {
     const d = S.data;
     const age = Math.floor((Date.now() - new Date(d.run_date + "T00:00:00Z").getTime()) / 86400000);
-    $("#updated").textContent = t("updated")(fmtDate(d.run_date));
+    $("#updated").textContent = T.updated(fmtDate(d.run_date));
     const warn = $("#warn");
     const cloudy = S.list.some((z) => z.confidence !== "high");
     warn.hidden = !(age > 1 || cloudy);
-    warn.textContent = age > 1 ? t("stale")(age) : t("cloudy");
+    warn.textContent = age > 1 ? T.stale(age) : T.cloudy;
     warn.className = "alert " + (age > 1 ? "alert-danger" : "alert-info");
     const ban = $("#ban");
     ban.hidden = !inBan(d.fishing_ban);
-    ban.textContent = d.fishing_ban ? `${t("ban")} ${d.fishing_ban.note}` : "";
-    $("#meta").textContent = t("meta")(d) + (d.authority ? " " + t("official")(d.authority.name) : "");
+    ban.textContent = d.fishing_ban ? `${T.ban} ${d.fishing_ban.note}` : "";
+    $("#meta").textContent = T.meta(d) + (d.authority ? " " + T.official(d.authority.name) : "");
     const tel = $("#tel"); tel.replaceChildren();
     for (const e of d.emergency || []) {
       tel.append(document.createTextNode(`${e.label} `));
@@ -232,7 +327,7 @@
     from.replaceChildren();
     if (S.origin) {
       from.append(icon("i-pin"), document.createTextNode(`${originName()} · ${pos(S.origin.lat, S.origin.lon)} `));
-      const back = el("button", "link-btn", t("back")); back.type = "button";
+      const back = el("button", "link-btn", T.back); back.type = "button";
       back.addEventListener("click", clearOrigin); from.append(back);
     }
   }
@@ -244,21 +339,37 @@
   }
 
   // ---------- map ----------
+  // One map for the whole session: switching harbour or view only swaps the layers on it
+  // (re-creating the map during a zoom animation breaks Leaflet).
+  function baseMap(bounds) {
+    if (!S.map) {
+      const map = L.map("map", { zoomControl: false, worldCopyJump: true });
+      L.control.zoom({ position: "bottomright" }).addTo(map);
+      // Esri Ocean basemap: free with attribution, shows bathymetry (depth), which fishers use.
+      const esri = "https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/";
+      S.tiles = [
+        L.tileLayer(esri + "World_Ocean_Base/MapServer/tile/{z}/{y}/{x}", {
+          maxZoom: 13, maxNativeZoom: 10, attribution: "Tiles © Esri — GEBCO, NOAA, Garmin, HERE and other contributors" }),
+        L.tileLayer(esri + "World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}", { maxZoom: 13, maxNativeZoom: 10 }),
+      ];
+      S.tiles.forEach((tl) => tl.addTo(map));
+      S.map = map;
+    }
+    const map = S.map;
+    map.stop(); map.closePopup(); map.off("click");
+    map.eachLayer((l) => { if (!S.tiles.includes(l)) map.removeLayer(l); });
+    S.layers = {}; S.pins = {}; S.originMarker = null; S.routes = null;
+    map.fitBounds(bounds, { padding: [10, 10], animate: false });
+    return map;
+  }
+  // Spots are drawn as numbered fish, coloured like their card (grey when the sea is rough there).
   function pinIcon(rank, lv, active) {
-    return L.divIcon({ className: "", iconSize: [30, 30], iconAnchor: [15, 15],
-      html: `<div class="pin rank-${rank} ${lv === "danger" ? "danger" : ""} ${active ? "active" : ""}">${rank}</div>` });
+    return L.divIcon({ className: "", iconSize: [44, 31], iconAnchor: [22, 15],
+      html: `<div class="fishpin rank-${rank} ${lv === "danger" ? "danger" : ""} ${active ? "active" : ""}"><svg viewBox="0 0 24 17"><use href="#i-fish"/></svg><b>${rank}</b></div>` });
   }
   function initMap(geo) {
     const d = S.data, base = `data/${S.region}/`;
-    if (S.map) { S.map.remove(); S.map = null; }
-    S.layers = {}; S.pins = {}; S.originMarker = null; S.routes = null;
-    const map = L.map("map", { zoomControl: false }).fitBounds(d.bounds, { padding: [10, 10] });
-    L.control.zoom({ position: "bottomright" }).addTo(map);
-    // Esri Ocean basemap: free with attribution, shows bathymetry (depth), which fishers use.
-    const esri = "https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/";
-    L.tileLayer(esri + "World_Ocean_Base/MapServer/tile/{z}/{y}/{x}", {
-      maxZoom: 13, maxNativeZoom: 10, attribution: "Tiles © Esri — GEBCO, NOAA, Garmin, HERE and other contributors" }).addTo(map);
-    L.tileLayer(esri + "World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}", { maxZoom: 13, maxNativeZoom: 10 }).addTo(map);
+    const map = baseMap(d.bounds);
     S.layers.score = L.imageOverlay(base + "score.png", d.bounds, { opacity: 0.7 });
     S.layers.sst = L.imageOverlay(base + "sst.png", d.bounds, { opacity: 0.7 });
     S.layers.zones = L.geoJSON(geo, { style: () => ({ color: "#0a2540", weight: 1, opacity: 0.35, fillColor: "#0e7c86", fillOpacity: 0.08 }), interactive: false }).addTo(map);
@@ -267,20 +378,19 @@
       L.marker([h.lat, h.lon], { icon: L.divIcon({ className: "", iconSize: [26, 26], iconAnchor: [13, 13],
         html: '<div class="harbour-pin"><svg><use href="#i-pin"/></svg></div>' }), title: h.name, keyboard: false })
         .bindTooltip(h.name, { direction: "top", offset: [0, -12] })
-        .on("click", () => { $("#harbour").value = h.name; onHarbour(); }).addTo(map);
+        .on("click", () => selectHarbour(S.region, h.name)).addTo(map);
     }
     map.on("click", (e) => {
-      const b = el("button", "btn btn-small", t("measure")); b.type = "button";
+      const b = el("button", "btn btn-small", T.measure); b.type = "button";
       b.addEventListener("click", () => { map.closePopup(); setOrigin(e.latlng.lat, e.latlng.lng, true); });
       const div = el("div"); div.append(el("div", "small", pos(e.latlng.lat, e.latlng.lng)), b);
       L.popup({ closeButton: true }).setLatLng(e.latlng).setContent(div).openOn(map);
     });
-    S.map = map;
     applyLayerButtons();
   }
 
   function drawRoutes() {
-    if (!S.map) return;
+    if (!S.map || !S.layers.minor) return;
     if (S.routes) S.routes.remove();
     for (const p of Object.values(S.pins)) p.remove();
     S.pins = {}; S.layers.minor.clearLayers();
@@ -292,12 +402,13 @@
     }
     const pts = o ? [[o.lat, o.lon]] : [];
     for (const a of S.list) {
-      if (o) {
+      if (o && a.rank <= 3) { // routes for the top 3 only, so the map stays readable
         S.routes.addLayer(L.polyline([[o.lat, o.lon], [a.lat, a.lon]], { className: `route route-${a.rank}`, weight: 3, opacity: 0.9, dashArray: "6 8", interactive: false }));
         S.routes.addLayer(L.tooltip({ permanent: true, direction: "center", className: "route-label", interactive: false })
           .setLatLng([(o.lat + a.lat) / 2, (o.lon + a.lon) / 2]).setContent(`${Math.round(a.distance_km)} km`));
       }
       S.pins[a.zone_id] = L.marker([a.lat, a.lon], { icon: pinIcon(a.rank, level(a), S.active === a.zone_id), zIndexOffset: 1000 - a.rank, title: `${a.rank}` })
+        .bindTooltip(`<b>${T.chance[chance(a.score)]} · ${Math.round(a.score * 100)}/100</b><br>${Math.round(a.distance_km)} km ${dirWord(a.bearing_deg)} · steer ${Math.round(a.bearing_deg)}° · ${dur(a.distance_km)}<br>Sea: ${seaWord(a)}`, { direction: "top", offset: [0, -14] })
         .on("click", () => focusZone(a.zone_id, false)).addTo(S.map);
       pts.push([a.lat, a.lon]);
     }
@@ -319,13 +430,14 @@
   }
 
   function applyLayerButtons() {
-    const mode = store.get("layer", "none");
+    const mode = store.get("layer", "score");
     for (const [btn, key] of [["#heat", "score"], ["#sstbtn", "sst"]]) {
       const on = mode === key;
       $(btn).setAttribute("aria-pressed", String(on));
       if (S.map && S.layers[key]) { if (on) S.layers[key].addTo(S.map); else S.map.removeLayer(S.layers[key]); }
     }
-    const lg = $("#legend"); lg.hidden = mode === "none"; lg.classList.toggle("sst", mode === "sst");
+    const lg = $("#legend"); lg.hidden = mode === "none" || !S.data; lg.classList.toggle("sst", mode === "sst");
+    if (mode !== "none") { $("#leg-lo").textContent = T.legend[mode][0]; $("#leg-hi").textContent = T.legend[mode][1]; }
   }
 
   // ---------- origin ----------
@@ -333,85 +445,132 @@
   function clearOrigin() { S.origin = null; S.active = null; renderZones(); }
   function locate() {
     const from = $("#from");
-    if (!navigator.geolocation) { from.hidden = false; from.textContent = t("loc_err"); return; }
-    from.hidden = false; from.textContent = t("locating");
+    if (!navigator.geolocation) { from.hidden = false; from.textContent = T.loc_err; return; }
+    from.hidden = false; from.textContent = T.locating;
     navigator.geolocation.getCurrentPosition((p) => {
       const { latitude: la, longitude: lo } = p.coords;
-      const r = S.regions.find((x) => la >= x.bounds[0][0] && la <= x.bounds[1][0] && lo >= x.bounds[0][1] && lo <= x.bounds[1][1]);
-      if (r && r.id !== S.region) loadRegion(r.id).then(() => setOrigin(la, lo, false));
-      else setOrigin(la, lo, false);
-    }, () => { from.textContent = t("loc_err"); }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 60000 });
+      let best = null, bestKm = Infinity;
+      for (const h of S.harbours) { const km = haversineKm(la, lo, h.lat, h.lon); if (km < bestKm) { best = h; bestKm = km; } }
+      if (!best) return;
+      if (bestKm <= NEAR_HARBOUR_KM) selectHarbour(best.rid, best.name).then(() => setOrigin(la, lo, false));
+      else { from.hidden = false; from.textContent = T.not_covered(`${best.name} (${best.state})`, Math.round(bestKm)); }
+    }, () => { from.hidden = false; from.textContent = T.loc_err; }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 60000 });
   }
 
   // ---------- share / voice ----------
   function shareText() {
+    const top = harbour() && !S.origin ? harbour().sea : null;
     const lines = [`MeenVazhi · ${originName()} · ${fmtDate(S.data.run_date)}`];
+    if (top && top[0]) lines.push(T.verdict[top[0].level] || T.verdict.unknown);
     for (const a of S.list) {
-      lines.push(`${a.rank}) ${Math.round(a.distance_km)} km ${dirWord(a.bearing_deg)} (${Math.round(a.bearing_deg)}°) · ${pos(a.lat, a.lon)} · ${t("sea_today")}: ${seaWord(a)}`);
+      lines.push(`${a.rank}) ${Math.round(a.distance_km)} km ${dirWord(a.bearing_deg)}, steer ${Math.round(a.bearing_deg)}° · ${dur(a.distance_km)} · GPS ${gpsDDM(a.lat, a.lon)} · sea ${seaWord(a)}`);
     }
-    if (S.data.authority) lines.push(t("official")(S.data.authority.name));
-    lines.push(location.href.split("#")[0]);
+    if (S.data.authority) lines.push(T.official(S.data.authority.name));
+    lines.push(location.href.split("#")[0].split("?")[0]);
     return lines.join("\n");
   }
   function speak() {
     const sy = window.speechSynthesis; if (!sy) return;
     const label = $("#listen span");
-    if (sy.speaking) { sy.cancel(); label.textContent = t("listen"); return; }
-    const u = new SpeechSynthesisUtterance(S.list.map((a) => t("say")(a, originName())).join(" "));
-    u.lang = VOICE[S.lang];
-    const v = sy.getVoices().find((x) => x.lang && x.lang.toLowerCase().startsWith(S.lang)); if (v) u.voice = v;
-    u.rate = 0.9; u.onend = () => { label.textContent = t("listen"); };
-    label.textContent = t("stop"); sy.speak(u);
+    if (sy.speaking) { sy.cancel(); label.textContent = T.listen; return; }
+    const src = S.origin ? S.list[0] : harbour();
+    const verdict = src && src.sea && src.sea[0] ? T.verdict[src.sea[0].level] + ". " : "";
+    const u = new SpeechSynthesisUtterance(verdict + S.list.slice(0, 3).map((a) => T.say(a, originName())).join(" "));
+    u.lang = "en"; u.rate = 0.9; u.onend = () => { label.textContent = T.listen; };
+    label.textContent = T.stop; sy.speak(u);
+  }
+
+  // ---------- harbour picker (worldwide) ----------
+  function setPickerUI(on) {
+    for (const s of ["#status", "#fuel-fold", ".map-ctrl", ".map-hint"]) $(s).hidden = on;
+    if (on) for (const s of ["#ban", "#from", "#actions", "#more", "#warn", "#legend"]) $(s).hidden = true;
+  }
+  function showWorld() {
+    S.data = null; S.region = null; S.harbour = null; S.origin = null; S.active = null; S.list = [];
+    store.set("harbour", "");
+    setPickerUI(true);
+    $("#harbour").value = "";
+    $("#best-h").textContent = T.choose_h;
+    $("#updated").textContent = T.count(S.harbours.length, S.regions.length);
+    const ol = $("#zones"); ol.replaceChildren();
+    const li = el("li", "choose", T.choose_p);
+    const lg = el("div", "harbour-dot-legend");
+    for (const lv of ["safe", "caution", "danger"]) { const s = el("span"); const i = el("i"); i.style.background = SEA_COLOUR[lv]; s.append(i, document.createTextNode(T[LEVEL[lv]])); lg.append(s); }
+    li.append(lg); ol.append(li);
+    $("#tel").replaceChildren();
+    if (!window.L) return;
+    const map = baseMap(S.regions.flatMap((r) => r.bounds));
+    for (const h of S.harbours) {
+      L.circleMarker([h.lat, h.lon], { radius: 7, color: "#fff", weight: 2, fillColor: SEA_COLOUR[h.level] || SEA_COLOUR.unknown, fillOpacity: 0.95 })
+        .bindTooltip(`<b>${h.name}</b>, ${h.state}<br>Sea today: ${T[LEVEL[h.level] || "unknown"]}`, { direction: "top" })
+        .on("click", () => selectHarbour(h.rid, h.name)).addTo(map);
+    }
   }
 
   // ---------- data ----------
-  function onHarbour() { store.set("harbour." + S.region, $("#harbour").value); S.origin = null; S.active = null; renderZones(); }
+  async function selectHarbour(rid, name) {
+    store.set("harbour", `${rid}|${name}`);
+    S.origin = null; S.active = null; S.showAll = false;
+    if (rid !== S.region || !S.data) return loadRegion(rid, name);
+    S.harbour = name; $("#harbour").value = `${rid}|${name}`;
+    renderZones();
+  }
 
-  async function loadRegion(id) {
-    S.region = id; store.set("region", id); $("#region").value = id;
-    const base = `data/${id}/`;
+  async function loadRegion(rid, name) {
+    const base = `data/${rid}/`;
     const [data, geo] = await Promise.all([
       fetch(base + "latest.json", { cache: "no-cache" }).then((r) => r.json()),
       fetch(base + "zones.geojson", { cache: "no-cache" }).then((r) => r.json()),
     ]);
-    S.data = data; S.origin = null; S.active = null;
-    const sel = $("#harbour"); sel.replaceChildren();
-    for (const h of data.harbours) { const o = el("option", null, `${h.name} · ${h.state}`); o.value = h.name; sel.append(o); }
-    const saved = store.get("harbour." + id, "");
-    const withZones = data.harbours.find((h) => data.advisories.some((a) => a.harbour === h.name));
-    sel.value = data.harbours.some((h) => h.name === saved) ? saved : (withZones || data.harbours[0] || {}).name || "";
+    S.data = data; S.region = rid;
+    S.harbour = data.harbours.some((h) => h.name === name) ? name : (data.harbours[0] || {}).name;
+    $("#harbour").value = `${rid}|${S.harbour}`;
+    setPickerUI(false);
     $("#mapjson").href = base + "latest.json"; $("#mapgeo").href = base + "zones.geojson"; $("#mappng").href = base + "map.png";
-    $("#price").placeholder = data.currency || "";
     if (window.L) initMap(geo);
+    S.live = null;
     renderStatic(); renderZones();
+    refreshLive(); // replace the saved forecast with live sea state when there is signal
   }
 
   async function main() {
     const setTheme = (th) => { document.documentElement.dataset.theme = th; $("#theme").setAttribute("aria-pressed", th === "night"); };
     setTheme(store.get("theme", matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day"));
     $("#theme").addEventListener("click", () => { const th = document.documentElement.dataset.theme === "night" ? "day" : "night"; store.set("theme", th); setTheme(th); });
-    $("#lang").addEventListener("change", (e) => { S.lang = e.target.value; store.set("lang", S.lang); renderStatic(); if (S.data) renderZones(); });
-    for (const [id, def] of [["speed", 15], ["lph", 8], ["price", ""]]) {
+    for (const [id, def] of [["speed", 15], ["lph", 8]]) {
       const inp = $("#" + id); inp.value = store.get(id, def);
       inp.addEventListener("input", () => { store.set(id, inp.value); if (S.data) renderZones(); });
     }
     $("#myloc").addEventListener("click", locate);
+    $("#worldbtn").addEventListener("click", showWorld);
+    $("#more").addEventListener("click", () => { S.showAll = !S.showAll; S.active = null; renderZones(); });
     $("#listen").addEventListener("click", speak);
     if (!window.speechSynthesis) $("#listen").hidden = true;
     $("#share").addEventListener("click", () => window.open("https://wa.me/?text=" + encodeURIComponent(shareText()), "_blank", "noopener"));
-    $("#harbour").addEventListener("change", onHarbour);
-    $("#heat").addEventListener("click", () => { store.set("layer", store.get("layer", "none") === "score" ? "none" : "score"); applyLayerButtons(); });
-    $("#sstbtn").addEventListener("click", () => { store.set("layer", store.get("layer", "none") === "sst" ? "none" : "sst"); applyLayerButtons(); });
+    $("#heat").addEventListener("click", () => { store.set("layer", store.get("layer", "score") === "score" ? "none" : "score"); applyLayerButtons(); });
+    $("#sstbtn").addEventListener("click", () => { store.set("layer", store.get("layer", "score") === "sst" ? "none" : "sst"); applyLayerButtons(); });
     renderStatic();
+
     const idx = await fetch("data/regions.json", { cache: "no-cache" }).then((r) => r.json());
     S.regions = idx.regions;
-    const rs = $("#region");
-    for (const r of idx.regions) { const o = el("option", null, r.name); o.value = r.id; rs.append(o); }
-    rs.addEventListener("change", () => loadRegion(rs.value));
-    const saved = store.get("region", "");
-    await loadRegion(idx.regions.some((r) => r.id === saved) ? saved : idx.regions[0].id);
+    S.harbours = S.regions.flatMap((r) => (r.harbours || []).map((h) => ({ ...h, rid: r.id, rname: r.name, group: r.group || "Other" })));
+    // One harbour list for the whole world, grouped by area (continent, then region).
+    const sel = $("#harbour");
+    const ph = el("option", null, T.choose_opt); ph.value = ""; ph.disabled = true; sel.append(ph);
+    const regions = [...S.regions].sort((a, b) => (a.group || "").localeCompare(b.group || "") || a.name.localeCompare(b.name));
+    for (const r of regions) {
+      const og = document.createElement("optgroup"); og.label = `${r.group ? r.group + " · " : ""}${r.name}`;
+      for (const h of r.harbours || []) { const o = el("option", null, `${h.name} (${h.state})`); o.value = `${r.id}|${h.name}`; og.append(o); }
+      sel.append(og);
+    }
+    sel.addEventListener("change", () => { const [rid, name] = sel.value.split("|"); if (rid) selectHarbour(rid, name); });
+
+    setInterval(() => { if (S.data && !document.hidden) refreshLive(); }, 15 * 60 * 1000); // keep sea state live while open
+    const [rid, name] = (store.get("harbour", "") || "").split("|");
+    if (rid && S.harbours.some((h) => h.rid === rid && h.name === name)) await loadRegion(rid, name);
+    else showWorld();
   }
 
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-  main().catch((e) => { console.error(e); const w = $("#warn"); w.hidden = false; w.className = "alert alert-danger"; w.textContent = t("error"); });
+  main().catch((e) => { console.error(e); const w = $("#warn"); w.hidden = false; w.className = "alert alert-danger"; w.textContent = T.error; });
 })();

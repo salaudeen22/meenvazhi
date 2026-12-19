@@ -1,0 +1,1177 @@
+{
+ "run_date": "2026-12-19",
+ "region": "North Sea",
+ "region_id": "north-sea",
+ "region_group": "Europe",
+ "sst_date": "2026-12-17",
+ "chl_last_date": null,
+ "chl_composite_days": 8,
+ "chl_coverage": 0.0,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "5775 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": false,
+   "severity": "warn",
+   "detail": "no chlorophyll scene in composite window"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": false,
+   "severity": "warn",
+   "detail": "0% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:32:53+00:00",
+ "harbours": [
+  {
+   "name": "Peterhead",
+   "state": "Scotland, UK",
+   "lat": 57.5,
+   "lon": -1.78,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 29.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 36 km/h",
+      "gusts up to 71 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 36.0,
+     "gust_kmh": 71.0,
+     "rain_mm": 12.0
+    }
+   ],
+   "sunrise": "2026-12-19T08:46",
+   "sunset": "2026-12-19T15:22"
+  },
+  {
+   "name": "Grimsby",
+   "state": "England, UK",
+   "lat": 53.58,
+   "lon": -0.07,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 27.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 30.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T08:13",
+   "sunset": "2026-12-19T15:41"
+  },
+  {
+   "name": "IJmuiden",
+   "state": "Netherlands",
+   "lat": 52.46,
+   "lon": 4.6,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 23.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 11.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 14.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T08:48",
+   "sunset": "2026-12-19T16:28"
+  },
+  {
+   "name": "Esbjerg",
+   "state": "Denmark",
+   "lat": 55.47,
+   "lon": 8.45,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 25.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T08:50",
+   "sunset": "2026-12-19T15:55"
+  },
+  {
+   "name": "Hanstholm",
+   "state": "Denmark",
+   "lat": 57.12,
+   "lon": 8.62,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 31.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 26.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 2.0
+    }
+   ],
+   "sunrise": "2026-12-19T09:01",
+   "sunset": "2026-12-19T15:43"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "112"
+  }
+ ],
+ "authority": null,
+ "build": "202612191532",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 51.300000000000004,
+   "lon": 2.75,
+   "area_km2": 464.88558489661386,
+   "score": 1.0,
+   "sst_c": 8.493188376388888,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.89
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "wind up to 53 km/h",
+      "gusts up to 68 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 53.0,
+     "gust_kmh": 68.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 38.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 51.6375,
+   "lon": 1.1625,
+   "area_km2": 615.278936399635,
+   "score": 1.0,
+   "sst_c": 8.783848088541667,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.8
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "wind up to 46 km/h",
+      "gusts up to 63 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 46.0,
+     "gust_kmh": 63.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 36.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 10.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 53.25,
+   "lon": 5.05,
+   "area_km2": 667.3064510747784,
+   "score": 1.0,
+   "sst_c": 6.984068023148148,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.86
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "wind up to 53 km/h",
+      "gusts up to 66 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 53.0,
+     "gust_kmh": 66.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 37.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 54.04999999999999,
+   "lon": 8.25,
+   "area_km2": 654.7643575738991,
+   "score": 1.0,
+   "sst_c": 6.53832726111111,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.92
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 39.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 28.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 54.45,
+   "lon": 7.949999999999999,
+   "area_km2": 648.4452891733199,
+   "score": 1.0,
+   "sst_c": 6.613790254629629,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.85
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 39.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 29.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 54.85,
+   "lon": 7.849999999999999,
+   "area_km2": 642.0946164641663,
+   "score": 1.0,
+   "sst_c": 6.99184577962963,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.78
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 39.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 54.85,
+   "lon": 8.25,
+   "area_km2": 642.0946164641663,
+   "score": 1.0,
+   "sst_c": 4.6590679972222215,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.95
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 31.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 55.25,
+   "lon": 7.849999999999999,
+   "area_km2": 635.7126489692665,
+   "score": 1.0,
+   "sst_c": 6.476567990740741,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.8
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 41.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 55.650000000000006,
+   "lon": 7.849999999999999,
+   "area_km2": 629.2996977367128,
+   "score": 1.0,
+   "sst_c": 6.2944383749999995,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.89
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 40.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 32.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 56.650000000000006,
+   "lon": 7.949999999999999,
+   "area_km2": 613.1338206412685,
+   "score": 1.0,
+   "sst_c": 6.887123568518518,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.93
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 41.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 52.05028550455828,
+   "lon": 1.8497144954417155,
+   "area_km2": 685.874910312111,
+   "score": 0.9971530824963959,
+   "sst_c": 10.14832726851852,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.997,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.8
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.3 m",
+      "wind up to 55 km/h",
+      "gusts up to 75 km/h"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 55.0,
+     "gust_kmh": 75.0,
+     "rain_mm": 10.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 40.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 10.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 52.978206962021865,
+   "lon": 4.6360419453657,
+   "area_km2": 522.3030940708068,
+   "score": 0.9949233719615451,
+   "sst_c": 7.760470136904763,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.995,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.83
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 42.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 31.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 55.24931141850577,
+   "lon": 8.250475924769672,
+   "area_km2": 635.7126489692665,
+   "score": 0.9931612752508118,
+   "sst_c": 4.50221615,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.993,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.87
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 36.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 53.60958809296669,
+   "lon": 0.16917618593337272,
+   "area_km2": 367.5993845897475,
+   "score": 0.9898072854375792,
+   "sst_c": 8.802882721666666,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.99,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.85
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "wind up to 41 km/h",
+      "gusts up to 68 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 41.0,
+     "gust_kmh": 68.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 32.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 57.08240501748573,
+   "lon": 8.317594982514265,
+   "area_km2": 404.04694486813725,
+   "score": 0.9862664977033938,
+   "sst_c": 7.244855062500001,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "why": {
+    "temp_front": 0.986,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.79
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 37.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 2.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Grimsby",
+   "state": "England, UK",
+   "rank": 1,
+   "zone_id": "Z14",
+   "distance_km": 16.1,
+   "distance_nm": 8.7,
+   "bearing_deg": 78.0,
+   "compass": "ENE",
+   "position": "53°36.6'N 0°10.2'E",
+   "lat": 53.6096,
+   "lon": 0.1692,
+   "area_km2": 368.0,
+   "score": 0.99,
+   "sst_c": 8.8,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z14: 16 km (9 nautical miles) ENE of Grimsby, bearing 78°, near 53°36.6'N 0°10.2'E. Sea temperature 8.8°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "wind up to 41 km/h",
+      "gusts up to 68 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 41.0,
+     "gust_kmh": 68.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 32.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "IJmuiden",
+   "state": "Netherlands",
+   "rank": 1,
+   "zone_id": "Z12",
+   "distance_km": 57.7,
+   "distance_nm": 31.1,
+   "bearing_deg": 2.0,
+   "compass": "N",
+   "position": "52°58.7'N 4°38.2'E",
+   "lat": 52.9782,
+   "lon": 4.636,
+   "area_km2": 522.0,
+   "score": 0.995,
+   "sst_c": 7.76,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z12: 58 km (31 nautical miles) N of IJmuiden, bearing 2°, near 52°58.7'N 4°38.2'E. Sea temperature 7.8°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 42.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 31.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "IJmuiden",
+   "state": "Netherlands",
+   "rank": 2,
+   "zone_id": "Z03",
+   "distance_km": 92.9,
+   "distance_nm": 50.2,
+   "bearing_deg": 19.0,
+   "compass": "NNE",
+   "position": "53°15.0'N 5°03.0'E",
+   "lat": 53.25,
+   "lon": 5.05,
+   "area_km2": 667.0,
+   "score": 1.0,
+   "sst_c": 6.98,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z03: 93 km (50 nautical miles) NNE of IJmuiden, bearing 19°, near 53°15.0'N 5°03.0'E. Sea temperature 7.0°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "wind up to 53 km/h",
+      "gusts up to 66 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 53.0,
+     "gust_kmh": 66.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 37.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Esbjerg",
+   "state": "Denmark",
+   "rank": 1,
+   "zone_id": "Z13",
+   "distance_km": 27.6,
+   "distance_nm": 14.9,
+   "bearing_deg": 207.0,
+   "compass": "SSW",
+   "position": "55°15.0'N 8°15.0'E",
+   "lat": 55.2493,
+   "lon": 8.2505,
+   "area_km2": 636.0,
+   "score": 0.993,
+   "sst_c": 4.5,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z13: 28 km (15 nautical miles) SSW of Esbjerg, bearing 207°, near 55°15.0'N 8°15.0'E. Sea temperature 4.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 36.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Esbjerg",
+   "state": "Denmark",
+   "rank": 2,
+   "zone_id": "Z09",
+   "distance_km": 42.7,
+   "distance_nm": 23.1,
+   "bearing_deg": 298.0,
+   "compass": "WNW",
+   "position": "55°39.0'N 7°51.0'E",
+   "lat": 55.65,
+   "lon": 7.85,
+   "area_km2": 629.0,
+   "score": 1.0,
+   "sst_c": 6.29,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z09: 43 km (23 nautical miles) WNW of Esbjerg, bearing 298°, near 55°39.0'N 7°51.0'E. Sea temperature 6.3°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 40.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 32.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Esbjerg",
+   "state": "Denmark",
+   "rank": 3,
+   "zone_id": "Z08",
+   "distance_km": 45.1,
+   "distance_nm": 24.4,
+   "bearing_deg": 237.0,
+   "compass": "WSW",
+   "position": "55°15.0'N 7°51.0'E",
+   "lat": 55.25,
+   "lon": 7.85,
+   "area_km2": 636.0,
+   "score": 1.0,
+   "sst_c": 6.48,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z08: 45 km (24 nautical miles) WSW of Esbjerg, bearing 237°, near 55°15.0'N 7°51.0'E. Sea temperature 6.5°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 41.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Hanstholm",
+   "state": "Denmark",
+   "rank": 1,
+   "zone_id": "Z15",
+   "distance_km": 18.7,
+   "distance_nm": 10.1,
+   "bearing_deg": 257.0,
+   "compass": "WSW",
+   "position": "57°04.9'N 8°19.1'E",
+   "lat": 57.0824,
+   "lon": 8.3176,
+   "area_km2": 404.0,
+   "score": 0.986,
+   "sst_c": 7.24,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z15: 19 km (10 nautical miles) WSW of Hanstholm, bearing 257°, near 57°04.9'N 8°19.1'E. Sea temperature 7.2°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 37.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "harbour": "Hanstholm",
+   "state": "Denmark",
+   "rank": 2,
+   "zone_id": "Z10",
+   "distance_km": 66.2,
+   "distance_nm": 35.8,
+   "bearing_deg": 218.0,
+   "compass": "SW",
+   "position": "56°39.0'N 7°57.0'E",
+   "lat": 56.65,
+   "lon": 7.95,
+   "area_km2": 613.0,
+   "score": 1.0,
+   "sst_c": 6.89,
+   "chl_mg_m3": null,
+   "confidence": "low",
+   "text": "Z10: 66 km (36 nautical miles) SW of Hanstholm, bearing 218°, near 56°39.0'N 7°57.0'E. Sea temperature 6.9°C. Confidence: low.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 41.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 1.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   51.0,
+   -3.0
+  ],
+  [
+   58.0,
+   9.0
+  ]
+ ]
+}

@@ -1,0 +1,1114 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Benguela: Namibia and southern Angola",
+ "region_id": "benguela",
+ "region_group": "Africa",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.961,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "3950 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "96% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:23:30+00:00",
+ "harbours": [
+  {
+   "name": "Namibe",
+   "state": "Angola",
+   "lat": -15.19,
+   "lon": 12.15,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 22.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 24.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:37",
+   "sunset": "2026-12-19T18:39"
+  },
+  {
+   "name": "Tombua",
+   "state": "Angola",
+   "lat": -15.8,
+   "lon": 11.85,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.5,
+     "wind_kmh": 27.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:37",
+   "sunset": "2026-12-19T18:41"
+  },
+  {
+   "name": "Walvis Bay",
+   "state": "Namibia",
+   "lat": -22.95,
+   "lon": 14.5,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 22.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 29.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:12",
+   "sunset": "2026-12-19T19:45"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [],
+ "authority": null,
+ "build": "202612191523",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": -16.350299621310203,
+   "lon": 11.44922696261704,
+   "area_km2": 1070.1892863322578,
+   "score": 0.9923289264367194,
+   "sst_c": 22.337123490740744,
+   "chl_mg_m3": 1.58292088375,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.908,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.95
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m",
+      "wind up to 47 km/h",
+      "gusts up to 60 km/h"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 47.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": -15.616681197932623,
+   "lon": 11.818516887861719,
+   "area_km2": 716.0800617863881,
+   "score": 0.9713059409179436,
+   "sst_c": 21.808604847222224,
+   "chl_mg_m3": 0.541469215,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.885,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.78
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 30.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": -16.746773161475467,
+   "lon": 11.247627665220097,
+   "area_km2": 1067.9713751031786,
+   "score": 0.9633678917985651,
+   "sst_c": 22.05564205555556,
+   "chl_mg_m3": 0.84054479875,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.78,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.82
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m",
+      "wind up to 48 km/h",
+      "gusts up to 63 km/h"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 48.0,
+     "gust_kmh": 63.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": -14.098501815197201,
+   "lon": 12.147358617734751,
+   "area_km2": 721.1272528060225,
+   "score": 0.9588202119995511,
+   "sst_c": 23.98721618055556,
+   "chl_mg_m3": 0.9942213,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.835,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.87
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 26.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": -15.254498046861684,
+   "lon": 11.901315241188822,
+   "area_km2": 717.3461857683917,
+   "score": 0.9515736549398238,
+   "sst_c": 23.20888269444444,
+   "chl_mg_m3": 0.736478365,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.995,
+    "plankton_front": 0.816,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.78
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": -15.95187228830905,
+   "lon": 11.449765421483873,
+   "area_km2": 1072.3550380453332,
+   "score": 0.9346046394780743,
+   "sst_c": 22.898049601851852,
+   "chl_mg_m3": 0.83738072,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.994,
+    "plankton_front": 0.772,
+    "plankton_level": 0.982,
+    "temp_change_c_per_10km": 0.67
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 38.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": -18.35101726709658,
+   "lon": 11.446192541384743,
+   "area_km2": 1058.580335005322,
+   "score": 0.8978717010897612,
+   "sst_c": 19.16666065740741,
+   "chl_mg_m3": 1.02347319,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.997,
+    "plankton_front": 0.597,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.51
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 31.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": -17.146396770450615,
+   "lon": 11.250220949049421,
+   "area_km2": 1065.7014124559598,
+   "score": 0.8917144658601518,
+   "sst_c": 20.273975351851856,
+   "chl_mg_m3": 2.0922786,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.57,
+    "plankton_level": 0.997,
+    "temp_change_c_per_10km": 0.71
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 46 km/h",
+      "gusts up to 61 km/h"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 46.0,
+     "gust_kmh": 61.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": -23.89996253585198,
+   "lon": 14.250350633624508,
+   "area_km2": 679.7736533428707,
+   "score": 0.8911980652987594,
+   "sst_c": 16.45096611111111,
+   "chl_mg_m3": 2.0417811500000003,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.957,
+    "plankton_front": 0.645,
+    "plankton_level": 0.999,
+    "temp_change_c_per_10km": 0.51
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 30.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": -14.635593382210777,
+   "lon": 12.115253579754569,
+   "area_km2": 839.3019426981774,
+   "score": 0.8888143385011575,
+   "sst_c": 22.94499407142857,
+   "chl_mg_m3": 1.7641509,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.968,
+    "plankton_front": 0.614,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.52
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 22.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": -23.45055373668768,
+   "lon": 14.158393834282322,
+   "area_km2": 1023.1771775103973,
+   "score": 0.8832933991390428,
+   "sst_c": 16.836753319444444,
+   "chl_mg_m3": 1.4414204,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.922,
+    "plankton_front": 0.674,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.49
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 23.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 33.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": -18.743310709313796,
+   "lon": 11.351489273009708,
+   "area_km2": 1056.1032983208186,
+   "score": 0.8766272445303345,
+   "sst_c": 19.861382805555554,
+   "chl_mg_m3": 2.3212517,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.843,
+    "plankton_front": 0.815,
+    "plankton_level": 0.978,
+    "temp_change_c_per_10km": 0.42
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 32.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 34.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": -17.542258915734013,
+   "lon": 10.448070755683556,
+   "area_km2": 1063.3795090253782,
+   "score": 0.8755158365768012,
+   "sst_c": 21.825086592592598,
+   "chl_mg_m3": 1.06837779,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.949,
+    "plankton_front": 0.496,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.5
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 36.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": -19.349958939868532,
+   "lon": 12.44807835391183,
+   "area_km2": 1052.291269860939,
+   "score": 0.8491054647749322,
+   "sst_c": 17.87388275,
+   "chl_mg_m3": 3.01788775,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.92,
+    "plankton_front": 0.709,
+    "plankton_level": 0.86,
+    "temp_change_c_per_10km": 0.48
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 19.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 32.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": -19.151034440531312,
+   "lon": 11.241487903944746,
+   "area_km2": 1053.5747886514941,
+   "score": 0.8299973210056302,
+   "sst_c": 20.244716083333334,
+   "chl_mg_m3": 2.425509985,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.747,
+    "plankton_front": 0.874,
+    "plankton_level": 0.918,
+    "temp_change_c_per_10km": 0.37
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 33.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Namibe",
+   "state": "Angola",
+   "rank": 1,
+   "zone_id": "Z05",
+   "distance_km": 27.6,
+   "distance_nm": 14.9,
+   "bearing_deg": 255.0,
+   "compass": "WSW",
+   "position": "15°15.3'S 11°54.1'E",
+   "lat": -15.2545,
+   "lon": 11.9013,
+   "area_km2": 717.0,
+   "score": 0.952,
+   "sst_c": 23.21,
+   "chl_mg_m3": 0.736,
+   "confidence": "high",
+   "text": "Z05: 28 km (15 nautical miles) WSW of Namibe, bearing 255°, near 15°15.3'S 11°54.1'E. Sea temperature 23.2°C, chlorophyll 0.74 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Namibe",
+   "state": "Angola",
+   "rank": 2,
+   "zone_id": "Z02",
+   "distance_km": 59.3,
+   "distance_nm": 32.0,
+   "bearing_deg": 217.0,
+   "compass": "SW",
+   "position": "15°37.0'S 11°49.1'E",
+   "lat": -15.6167,
+   "lon": 11.8185,
+   "area_km2": 716.0,
+   "score": 0.971,
+   "sst_c": 21.81,
+   "chl_mg_m3": 0.541,
+   "confidence": "high",
+   "text": "Z02: 59 km (32 nautical miles) SW of Namibe, bearing 217°, near 15°37.0'S 11°49.1'E. Sea temperature 21.8°C, chlorophyll 0.54 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 30.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Namibe",
+   "state": "Angola",
+   "rank": 3,
+   "zone_id": "Z10",
+   "distance_km": 61.8,
+   "distance_nm": 33.3,
+   "bearing_deg": 357.0,
+   "compass": "N",
+   "position": "14°38.1'S 12°06.9'E",
+   "lat": -14.6356,
+   "lon": 12.1153,
+   "area_km2": 839.0,
+   "score": 0.889,
+   "sst_c": 22.94,
+   "chl_mg_m3": 1.764,
+   "confidence": "high",
+   "text": "Z10: 62 km (33 nautical miles) N of Namibe, bearing 357°, near 14°38.1'S 12°06.9'E. Sea temperature 22.9°C, chlorophyll 1.76 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 22.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tombua",
+   "state": "Angola",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 20.7,
+   "distance_nm": 11.2,
+   "bearing_deg": 351.0,
+   "compass": "N",
+   "position": "15°37.0'S 11°49.1'E",
+   "lat": -15.6167,
+   "lon": 11.8185,
+   "area_km2": 716.0,
+   "score": 0.971,
+   "sst_c": 21.81,
+   "chl_mg_m3": 0.541,
+   "confidence": "high",
+   "text": "Z02: 21 km (11 nautical miles) N of Tombua, bearing 351°, near 15°37.0'S 11°49.1'E. Sea temperature 21.8°C, chlorophyll 0.54 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 30.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tombua",
+   "state": "Angola",
+   "rank": 2,
+   "zone_id": "Z05",
+   "distance_km": 60.9,
+   "distance_nm": 32.9,
+   "bearing_deg": 5.0,
+   "compass": "N",
+   "position": "15°15.3'S 11°54.1'E",
+   "lat": -15.2545,
+   "lon": 11.9013,
+   "area_km2": 717.0,
+   "score": 0.952,
+   "sst_c": 23.21,
+   "chl_mg_m3": 0.736,
+   "confidence": "high",
+   "text": "Z05: 61 km (33 nautical miles) N of Tombua, bearing 5°, near 15°15.3'S 11°54.1'E. Sea temperature 23.2°C, chlorophyll 0.74 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 29.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Tombua",
+   "state": "Angola",
+   "rank": 3,
+   "zone_id": "Z06",
+   "distance_km": 46.0,
+   "distance_nm": 24.8,
+   "bearing_deg": 248.0,
+   "compass": "WSW",
+   "position": "15°57.1'S 11°27.0'E",
+   "lat": -15.9519,
+   "lon": 11.4498,
+   "area_km2": 1072.0,
+   "score": 0.935,
+   "sst_c": 22.9,
+   "chl_mg_m3": 0.837,
+   "confidence": "high",
+   "text": "Z06: 46 km (25 nautical miles) WSW of Tombua, bearing 248°, near 15°57.1'S 11°27.0'E. Sea temperature 22.9°C, chlorophyll 0.84 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 38.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Walvis Bay",
+   "state": "Namibia",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 65.7,
+   "distance_nm": 35.5,
+   "bearing_deg": 212.0,
+   "compass": "SSW",
+   "position": "23°27.0'S 14°09.5'E",
+   "lat": -23.4506,
+   "lon": 14.1584,
+   "area_km2": 1023.0,
+   "score": 0.883,
+   "sst_c": 16.84,
+   "chl_mg_m3": 1.441,
+   "confidence": "high",
+   "text": "Z11: 66 km (36 nautical miles) SSW of Walvis Bay, bearing 212°, near 23°27.0'S 14°09.5'E. Sea temperature 16.8°C, chlorophyll 1.44 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 23.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 33.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Walvis Bay",
+   "state": "Namibia",
+   "rank": 2,
+   "zone_id": "Z09",
+   "distance_km": 108.7,
+   "distance_nm": 58.7,
+   "bearing_deg": 194.0,
+   "compass": "SSW",
+   "position": "23°54.0'S 14°15.0'E",
+   "lat": -23.9,
+   "lon": 14.2504,
+   "area_km2": 680.0,
+   "score": 0.891,
+   "sst_c": 16.45,
+   "chl_mg_m3": 2.042,
+   "confidence": "high",
+   "text": "Z09: 109 km (59 nautical miles) SSW of Walvis Bay, bearing 194°, near 23°54.0'S 14°15.0'E. Sea temperature 16.4°C, chlorophyll 2.04 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 30.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   -24.0,
+   9.0
+  ],
+  [
+   -14.0,
+   15.0
+  ]
+ ]
+}

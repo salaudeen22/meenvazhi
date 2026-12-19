@@ -1,0 +1,1056 @@
+{
+ "run_date": "2026-12-19",
+ "region": "India: Gujarat and Maharashtra coast",
+ "region_id": "india-northwest",
+ "region_group": "South Asia",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.98,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "4902 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "98% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:17:07+00:00",
+ "harbours": [
+  {
+   "name": "Veraval",
+   "state": "Gujarat, India",
+   "lat": 20.9,
+   "lon": 70.37,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 11.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:19",
+   "sunset": "2026-12-19T18:11"
+  },
+  {
+   "name": "Porbandar",
+   "state": "Gujarat, India",
+   "lat": 21.63,
+   "lon": 69.6,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 14.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 11.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:24",
+   "sunset": "2026-12-19T18:12"
+  },
+  {
+   "name": "Mumbai (Sassoon Dock)",
+   "state": "Maharashtra, India",
+   "lat": 18.91,
+   "lon": 72.83,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 17.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 17.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:05",
+   "sunset": "2026-12-19T18:05"
+  },
+  {
+   "name": "Ratnagiri",
+   "state": "Maharashtra, India",
+   "lat": 16.99,
+   "lon": 73.28,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 17.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 19.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:00",
+   "sunset": "2026-12-19T18:07"
+  }
+ ],
+ "fishing_ban": {
+  "start": "06-01",
+  "end": "07-31",
+  "note": "Uniform monsoon fishing ban for mechanised boats on India's west coast (1 June to 31 July)."
+ },
+ "emergency": [
+  {
+   "label": "Coast Guard",
+   "number": "1554"
+  },
+  {
+   "label": "Emergency",
+   "number": "112"
+  }
+ ],
+ "authority": {
+  "name": "INCOIS",
+  "url": "https://incois.gov.in"
+ },
+ "build": "202612191517",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 22.1,
+   "lon": 72.4,
+   "area_km2": 459.2668143817383,
+   "score": 1.0,
+   "sst_c": 23.179785499999998,
+   "chl_mg_m3": 24.09901625,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": 0.0,
+    "temp_change_c_per_10km": 0.44
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 15.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 11.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 18.04950627035063,
+   "lon": 72.90059647537997,
+   "area_km2": 706.9361737686146,
+   "score": 0.9882111278404965,
+   "sst_c": 27.124160597222225,
+   "chl_mg_m3": 4.8547590750000005,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.621,
+    "temp_change_c_per_10km": 0.34
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 15.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 18.450843688772245,
+   "lon": 72.64886121181306,
+   "area_km2": 1057.9659080717252,
+   "score": 0.9487549718076507,
+   "sst_c": 27.239345750000002,
+   "chl_mg_m3": 2.6485114,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.991,
+    "plankton_front": 0.916,
+    "plankton_level": 0.913,
+    "temp_change_c_per_10km": 0.3
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 19.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 22.845719094446416,
+   "lon": 67.75001601965648,
+   "area_km2": 1027.7687554239906,
+   "score": 0.9395379386361576,
+   "sst_c": 25.90277178703704,
+   "chl_mg_m3": 1.3304954,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.758,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.31
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 18.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 23.402546864100543,
+   "lon": 67.75107455033525,
+   "area_km2": 682.3765007542819,
+   "score": 0.9385235146931228,
+   "sst_c": 24.993049430555555,
+   "chl_mg_m3": 2.4223312875000005,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.946,
+    "plankton_front": 0.852,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.32
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 17.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 23.203437373132203,
+   "lon": 68.5034373731322,
+   "area_km2": 455.6020668764644,
+   "score": 0.9356747360372912,
+   "sst_c": 23.785618895833334,
+   "chl_mg_m3": 2.7147479,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.5,
+    "plankton_level": 0.992,
+    "temp_change_c_per_10km": 0.46
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 16.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 20.14925275004341,
+   "lon": 72.60470113904381,
+   "area_km2": 698.0194233755485,
+   "score": 0.9140577485955189,
+   "sst_c": 25.78374398611111,
+   "chl_mg_m3": 5.545758375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.732,
+    "plankton_level": 0.463,
+    "temp_change_c_per_10km": 0.4
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 22.848784138770956,
+   "lon": 68.15144772879148,
+   "area_km2": 1027.7687554239906,
+   "score": 0.9094654326936618,
+   "sst_c": 25.641197620370367,
+   "chl_mg_m3": 1.9290525500000002,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.983,
+    "plankton_front": 0.699,
+    "plankton_level": 0.975,
+    "temp_change_c_per_10km": 0.32
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 21.487717847481772,
+   "lon": 69.53170716554592,
+   "area_km2": 576.5327642955007,
+   "score": 0.8925003523877695,
+   "sst_c": 25.80849406666667,
+   "chl_mg_m3": 2.872742875,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.981,
+    "plankton_front": 0.617,
+    "plankton_level": 0.99,
+    "temp_change_c_per_10km": 0.3
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 21.506254196255846,
+   "lon": 72.60625419625586,
+   "area_km2": 461.19450414589164,
+   "score": 0.8888225826318851,
+   "sst_c": 23.85374372916667,
+   "chl_mg_m3": 19.1650395,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.421,
+    "plankton_level": 0.0,
+    "temp_change_c_per_10km": 0.88
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 13.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 11.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 20.44662849026482,
+   "lon": 70.74919042980854,
+   "area_km2": 1045.003153351174,
+   "score": 0.8860535805826184,
+   "sst_c": 26.633697555555553,
+   "chl_mg_m3": 1.7736087,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.855,
+    "plankton_front": 0.922,
+    "plankton_level": 0.902,
+    "temp_change_c_per_10km": 0.23
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 18.850742539888365,
+   "lon": 72.54944377420553,
+   "area_km2": 1055.4759917247363,
+   "score": 0.8848927498677107,
+   "sst_c": 27.07990127777778,
+   "chl_mg_m3": 2.5749113,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.874,
+    "plankton_front": 0.835,
+    "plankton_level": 0.943,
+    "temp_change_c_per_10km": 0.23
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 17.651019230468545,
+   "lon": 72.85676635951565,
+   "area_km2": 1062.7909306264619,
+   "score": 0.8833047303776767,
+   "sst_c": 28.06119753703704,
+   "chl_mg_m3": 2.3401483,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.898,
+    "plankton_front": 0.758,
+    "plankton_level": 0.965,
+    "temp_change_c_per_10km": 0.24
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 22.507677331650694,
+   "lon": 69.73778425207881,
+   "area_km2": 572.4007343099364,
+   "score": 0.8817201970982677,
+   "sst_c": 24.927160766666667,
+   "chl_mg_m3": 2.8144773,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.92,
+    "plankton_front": 0.647,
+    "plankton_level": 0.93,
+    "temp_change_c_per_10km": 0.29
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 21.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 22.350090054302754,
+   "lon": 68.45116859845521,
+   "area_km2": 1031.508996162801,
+   "score": 0.8804551071075976,
+   "sst_c": 26.206568046296297,
+   "chl_mg_m3": 1.41667905,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.925,
+    "plankton_front": 0.657,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.25
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Veraval",
+   "state": "Gujarat, India",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 64.0,
+   "distance_nm": 34.6,
+   "bearing_deg": 142.0,
+   "compass": "SE",
+   "position": "20°26.8'N 70°45.0'E",
+   "lat": 20.4466,
+   "lon": 70.7492,
+   "area_km2": 1045.0,
+   "score": 0.886,
+   "sst_c": 26.63,
+   "chl_mg_m3": 1.774,
+   "confidence": "high",
+   "text": "Z11: 64 km (35 nautical miles) SE of Veraval, bearing 142°, near 20°26.8'N 70°45.0'E. Sea temperature 26.6°C, chlorophyll 1.77 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 24.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Veraval",
+   "state": "Gujarat, India",
+   "rank": 2,
+   "zone_id": "Z09",
+   "distance_km": 108.7,
+   "distance_nm": 58.7,
+   "bearing_deg": 307.0,
+   "compass": "NW",
+   "position": "21°29.3'N 69°31.9'E",
+   "lat": 21.4877,
+   "lon": 69.5317,
+   "area_km2": 577.0,
+   "score": 0.893,
+   "sst_c": 25.81,
+   "chl_mg_m3": 2.873,
+   "confidence": "high",
+   "text": "Z09: 109 km (59 nautical miles) NW of Veraval, bearing 307°, near 21°29.3'N 69°31.9'E. Sea temperature 25.8°C, chlorophyll 2.87 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Porbandar",
+   "state": "Gujarat, India",
+   "rank": 1,
+   "zone_id": "Z09",
+   "distance_km": 17.3,
+   "distance_nm": 9.4,
+   "bearing_deg": 204.0,
+   "compass": "SSW",
+   "position": "21°29.3'N 69°31.9'E",
+   "lat": 21.4877,
+   "lon": 69.5317,
+   "area_km2": 577.0,
+   "score": 0.893,
+   "sst_c": 25.81,
+   "chl_mg_m3": 2.873,
+   "confidence": "high",
+   "text": "Z09: 17 km (9 nautical miles) SSW of Porbandar, bearing 204°, near 21°29.3'N 69°31.9'E. Sea temperature 25.8°C, chlorophyll 2.87 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Porbandar",
+   "state": "Gujarat, India",
+   "rank": 2,
+   "zone_id": "Z14",
+   "distance_km": 98.6,
+   "distance_nm": 53.3,
+   "bearing_deg": 8.0,
+   "compass": "N",
+   "position": "22°30.5'N 69°44.3'E",
+   "lat": 22.5077,
+   "lon": 69.7378,
+   "area_km2": 572.0,
+   "score": 0.882,
+   "sst_c": 24.93,
+   "chl_mg_m3": 2.814,
+   "confidence": "high",
+   "text": "Z14: 99 km (53 nautical miles) N of Porbandar, bearing 8°, near 22°30.5'N 69°44.3'E. Sea temperature 24.9°C, chlorophyll 2.81 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 21.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 18.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Mumbai (Sassoon Dock)",
+   "state": "Maharashtra, India",
+   "rank": 1,
+   "zone_id": "Z12",
+   "distance_km": 30.2,
+   "distance_nm": 16.3,
+   "bearing_deg": 257.0,
+   "compass": "WSW",
+   "position": "18°51.0'N 72°33.0'E",
+   "lat": 18.8507,
+   "lon": 72.5494,
+   "area_km2": 1055.0,
+   "score": 0.885,
+   "sst_c": 27.08,
+   "chl_mg_m3": 2.575,
+   "confidence": "high",
+   "text": "Z12: 30 km (16 nautical miles) WSW of Mumbai (Sassoon Dock), bearing 257°, near 18°51.0'N 72°33.0'E. Sea temperature 27.1°C, chlorophyll 2.58 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Mumbai (Sassoon Dock)",
+   "state": "Maharashtra, India",
+   "rank": 2,
+   "zone_id": "Z03",
+   "distance_km": 54.5,
+   "distance_nm": 29.4,
+   "bearing_deg": 201.0,
+   "compass": "SSW",
+   "position": "18°27.1'N 72°38.9'E",
+   "lat": 18.4508,
+   "lon": 72.6489,
+   "area_km2": 1058.0,
+   "score": 0.949,
+   "sst_c": 27.24,
+   "chl_mg_m3": 2.649,
+   "confidence": "high",
+   "text": "Z03: 54 km (29 nautical miles) SSW of Mumbai (Sassoon Dock), bearing 201°, near 18°27.1'N 72°38.9'E. Sea temperature 27.2°C, chlorophyll 2.65 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 19.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Mumbai (Sassoon Dock)",
+   "state": "Maharashtra, India",
+   "rank": 3,
+   "zone_id": "Z02",
+   "distance_km": 96.0,
+   "distance_nm": 51.8,
+   "bearing_deg": 176.0,
+   "compass": "S",
+   "position": "18°03.0'N 72°54.0'E",
+   "lat": 18.0495,
+   "lon": 72.9006,
+   "area_km2": 707.0,
+   "score": 0.988,
+   "sst_c": 27.12,
+   "chl_mg_m3": 4.855,
+   "confidence": "high",
+   "text": "Z02: 96 km (52 nautical miles) S of Mumbai (Sassoon Dock), bearing 176°, near 18°03.0'N 72°54.0'E. Sea temperature 27.1°C, chlorophyll 4.86 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 15.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Ratnagiri",
+   "state": "Maharashtra, India",
+   "rank": 1,
+   "zone_id": "Z13",
+   "distance_km": 86.1,
+   "distance_nm": 46.5,
+   "bearing_deg": 329.0,
+   "compass": "NNW",
+   "position": "17°39.1'N 72°51.4'E",
+   "lat": 17.651,
+   "lon": 72.8568,
+   "area_km2": 1063.0,
+   "score": 0.883,
+   "sst_c": 28.06,
+   "chl_mg_m3": 2.34,
+   "confidence": "high",
+   "text": "Z13: 86 km (46 nautical miles) NNW of Ratnagiri, bearing 329°, near 17°39.1'N 72°51.4'E. Sea temperature 28.1°C, chlorophyll 2.34 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   15.5,
+   66.0
+  ],
+  [
+   23.5,
+   73.5
+  ]
+ ]
+}

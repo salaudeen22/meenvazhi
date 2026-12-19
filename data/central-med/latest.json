@@ -1,0 +1,1045 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Central Mediterranean: Sicily, Malta and Tunisia",
+ "region_id": "central-med",
+ "region_group": "Europe",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.978,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "3512 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "98% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:35:18+00:00",
+ "harbours": [
+  {
+   "name": "Mazara del Vallo",
+   "state": "Sicily, Italy",
+   "lat": 37.65,
+   "lon": 12.59,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.5,
+     "wind_kmh": 22.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 28.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:19",
+   "sunset": "2026-12-19T16:53"
+  },
+  {
+   "name": "Marsaxlokk",
+   "state": "Malta",
+   "lat": 35.84,
+   "lon": 14.54,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 18.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 25.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:06",
+   "sunset": "2026-12-19T16:50"
+  },
+  {
+   "name": "Lampedusa",
+   "state": "Italy",
+   "lat": 35.5,
+   "lon": 12.6,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 36.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 36.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:13",
+   "sunset": "2026-12-19T16:59"
+  },
+  {
+   "name": "Sfax",
+   "state": "Tunisia",
+   "lat": 34.73,
+   "lon": 10.77,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 17.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:19",
+   "sunset": "2026-12-19T17:09"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "112"
+  }
+ ],
+ "authority": null,
+ "build": "202612191535",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 33.1,
+   "lon": 11.8,
+   "area_km2": 415.2450269865929,
+   "score": 1.0,
+   "sst_c": 19.311799472222223,
+   "chl_mg_m3": 1.5712839,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.79
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 15.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 16.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 33.3,
+   "lon": 11.3,
+   "area_km2": 414.2975958888736,
+   "score": 1.0,
+   "sst_c": 17.31124408333333,
+   "chl_mg_m3": 2.9315329,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.731,
+    "temp_change_c_per_10km": 1.09
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 11.0,
+     "gust_kmh": 14.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 35.05000767086823,
+   "lon": 11.449993559737365,
+   "area_km2": 913.0348668016729,
+   "score": 0.9999232972013472,
+   "sst_c": 17.847030898148144,
+   "chl_mg_m3": 1.383088775,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.73
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 38.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 40.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 34.617377761816606,
+   "lon": 10.8826222381834,
+   "area_km2": 611.9020267096735,
+   "score": 0.9894461446809211,
+   "sst_c": 16.916799534722223,
+   "chl_mg_m3": 1.66944015,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.958,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.7
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 41.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 42.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 34.00037853036899,
+   "lon": 10.850757060737974,
+   "area_km2": 616.4128645304495,
+   "score": 0.9615471467251681,
+   "sst_c": 19.065688402777777,
+   "chl_mg_m3": 1.6896707375000002,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.965,
+    "plankton_front": 0.909,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.49
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 40.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 34.225419475170675,
+   "lon": 10.364827648058924,
+   "area_km2": 717.2680783023569,
+   "score": 0.937621646923807,
+   "sst_c": 18.35380346428571,
+   "chl_mg_m3": 1.6448549,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.98,
+    "plankton_front": 0.786,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.43
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "wind up to 45 km/h",
+      "gusts up to 68 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 45.0,
+     "gust_kmh": 68.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 34.645680720379325,
+   "lon": 11.249485213671235,
+   "area_km2": 917.4841282929813,
+   "score": 0.913611754961035,
+   "sst_c": 16.989963095679013,
+   "chl_mg_m3": 1.2597813,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.99,
+    "plankton_front": 0.879,
+    "plankton_level": 0.828,
+    "temp_change_c_per_10km": 0.82
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 35.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 35.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 34.66065965317345,
+   "lon": 11.646431037292325,
+   "area_km2": 917.4841282929813,
+   "score": 0.8906542976087116,
+   "sst_c": 18.386197499999998,
+   "chl_mg_m3": 0.46584408,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.936,
+    "plankton_front": 0.68,
+    "plankton_level": 0.997,
+    "temp_change_c_per_10km": 0.56
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 38.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 38.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 33.80476486541972,
+   "lon": 10.473376684755834,
+   "area_km2": 514.8235388930049,
+   "score": 0.8593542569945442,
+   "sst_c": 17.925994016666667,
+   "chl_mg_m3": 3.0999744,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.89,
+    "plankton_front": 0.772,
+    "plankton_level": 0.886,
+    "temp_change_c_per_10km": 0.4
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 22.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 0.4,
+     "wind_kmh": 37.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 33.55,
+   "lon": 10.86681311032044,
+   "area_km2": 309.8297751033504,
+   "score": 0.8560682934105758,
+   "sst_c": 16.506845805555557,
+   "chl_mg_m3": 57.8617765,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.856,
+    "plankton_front": null,
+    "plankton_level": 0.0,
+    "temp_change_c_per_10km": 0.62
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 13.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 16.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 33.642492587836685,
+   "lon": 11.242310594481351,
+   "area_km2": 928.4111766674134,
+   "score": 0.7734652191064983,
+   "sst_c": 19.66730866666667,
+   "chl_mg_m3": 0.831666945,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.896,
+    "plankton_front": 0.282,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.55
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 26.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 36.89707920089326,
+   "lon": 10.39829436267031,
+   "area_km2": 396.3920955877261,
+   "score": 0.7451254965122008,
+   "sst_c": 18.853952145833336,
+   "chl_mg_m3": 0.6737366087500001,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.434,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.18
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 11.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 16.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 37.85173035792917,
+   "lon": 12.303786344640647,
+   "area_km2": 587.1043007002024,
+   "score": 0.7445257486570801,
+   "sst_c": 17.210966097222222,
+   "chl_mg_m3": 0.27114391875,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.654,
+    "plankton_front": 0.761,
+    "plankton_level": 0.866,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 39.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 44.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 37.7542608541401,
+   "lon": 16.401762111662855,
+   "area_km2": 587.8996705730167,
+   "score": 0.717540752494433,
+   "sst_c": 17.903188375000003,
+   "chl_mg_m3": 0.20887308999999998,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.257,
+    "plankton_level": 0.678,
+    "temp_change_c_per_10km": 0.53
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m",
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 42.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 40.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 36.80006146044377,
+   "lon": 14.304060953694913,
+   "area_km2": 396.9109357852277,
+   "score": 0.6898210709221257,
+   "sst_c": 18.019577354166668,
+   "chl_mg_m3": 0.159563,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.952,
+    "plankton_front": 0.529,
+    "plankton_level": 0.431,
+    "temp_change_c_per_10km": 0.41
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Mazara del Vallo",
+   "state": "Sicily, Italy",
+   "rank": 1,
+   "zone_id": "Z13",
+   "distance_km": 33.7,
+   "distance_nm": 18.2,
+   "bearing_deg": 312.0,
+   "compass": "NW",
+   "position": "37°51.1'N 12°18.2'E",
+   "lat": 37.8517,
+   "lon": 12.3038,
+   "area_km2": 587.0,
+   "score": 0.745,
+   "sst_c": 17.21,
+   "chl_mg_m3": 0.271,
+   "confidence": "high",
+   "text": "Z13: 34 km (18 nautical miles) NW of Mazara del Vallo, bearing 312°, near 37°51.1'N 12°18.2'E. Sea temperature 17.2°C, chlorophyll 0.27 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 39.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 44.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "harbour": "Marsaxlokk",
+   "state": "Malta",
+   "rank": 1,
+   "zone_id": "Z15",
+   "distance_km": 108.8,
+   "distance_nm": 58.8,
+   "bearing_deg": 349.0,
+   "compass": "N",
+   "position": "36°48.0'N 14°18.2'E",
+   "lat": 36.8001,
+   "lon": 14.3041,
+   "area_km2": 397.0,
+   "score": 0.69,
+   "sst_c": 18.02,
+   "chl_mg_m3": 0.16,
+   "confidence": "high",
+   "text": "Z15: 109 km (59 nautical miles) N of Marsaxlokk, bearing 349°, near 36°48.0'N 14°18.2'E. Sea temperature 18.0°C, chlorophyll 0.16 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 30.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Lampedusa",
+   "state": "Italy",
+   "rank": 1,
+   "zone_id": "Z03",
+   "distance_km": 115.8,
+   "distance_nm": 62.5,
+   "bearing_deg": 245.0,
+   "compass": "WSW",
+   "position": "35°03.0'N 11°27.0'E",
+   "lat": 35.05,
+   "lon": 11.45,
+   "area_km2": 913.0,
+   "score": 1.0,
+   "sst_c": 17.85,
+   "chl_mg_m3": 1.383,
+   "confidence": "high",
+   "text": "Z03: 116 km (62 nautical miles) WSW of Lampedusa, bearing 245°, near 35°03.0'N 11°27.0'E. Sea temperature 17.9°C, chlorophyll 1.38 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 38.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 40.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Sfax",
+   "state": "Tunisia",
+   "rank": 1,
+   "zone_id": "Z04",
+   "distance_km": 16.2,
+   "distance_nm": 8.8,
+   "bearing_deg": 141.0,
+   "compass": "SE",
+   "position": "34°37.0'N 10°53.0'E",
+   "lat": 34.6174,
+   "lon": 10.8826,
+   "area_km2": 612.0,
+   "score": 0.989,
+   "sst_c": 16.92,
+   "chl_mg_m3": 1.669,
+   "confidence": "high",
+   "text": "Z04: 16 km (9 nautical miles) SE of Sfax, bearing 141°, near 34°37.0'N 10°53.0'E. Sea temperature 16.9°C, chlorophyll 1.67 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 41.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 42.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Sfax",
+   "state": "Tunisia",
+   "rank": 2,
+   "zone_id": "Z07",
+   "distance_km": 44.8,
+   "distance_nm": 24.2,
+   "bearing_deg": 102.0,
+   "compass": "ESE",
+   "position": "34°38.7'N 11°15.0'E",
+   "lat": 34.6457,
+   "lon": 11.2495,
+   "area_km2": 917.0,
+   "score": 0.914,
+   "sst_c": 16.99,
+   "chl_mg_m3": 1.26,
+   "confidence": "high",
+   "text": "Z07: 45 km (24 nautical miles) ESE of Sfax, bearing 102°, near 34°38.7'N 11°15.0'E. Sea temperature 17.0°C, chlorophyll 1.26 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 35.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 35.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Sfax",
+   "state": "Tunisia",
+   "rank": 3,
+   "zone_id": "Z03",
+   "distance_km": 71.5,
+   "distance_nm": 38.6,
+   "bearing_deg": 60.0,
+   "compass": "ENE",
+   "position": "35°03.0'N 11°27.0'E",
+   "lat": 35.05,
+   "lon": 11.45,
+   "area_km2": 913.0,
+   "score": 1.0,
+   "sst_c": 17.85,
+   "chl_mg_m3": 1.383,
+   "confidence": "high",
+   "text": "Z03: 72 km (39 nautical miles) ENE of Sfax, bearing 60°, near 35°03.0'N 11°27.0'E. Sea temperature 17.9°C, chlorophyll 1.38 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 38.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.3,
+     "wind_kmh": 40.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   33.0,
+   9.5
+  ],
+  [
+   39.0,
+   16.5
+  ]
+ ]
+}

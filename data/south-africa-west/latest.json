@@ -1,0 +1,1292 @@
+{
+ "run_date": "2026-12-19",
+ "region": "South Africa: west coast",
+ "region_id": "south-africa-west",
+ "region_group": "Africa",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.98,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "2302 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "98% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:23:51+00:00",
+ "harbours": [
+  {
+   "name": "Lamberts Bay",
+   "state": "Western Cape, South Africa",
+   "lat": -32.09,
+   "lon": 18.31,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 20.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 15.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:36",
+   "sunset": "2026-12-19T19:51"
+  },
+  {
+   "name": "St Helena Bay",
+   "state": "Western Cape, South Africa",
+   "lat": -32.76,
+   "lon": 18.03,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 17.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 15.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:35",
+   "sunset": "2026-12-19T19:54"
+  },
+  {
+   "name": "Saldanha Bay",
+   "state": "Western Cape, South Africa",
+   "lat": -33.01,
+   "lon": 17.94,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.5 m"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 22.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 20.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:35",
+   "sunset": "2026-12-19T19:55"
+  },
+  {
+   "name": "Hout Bay",
+   "state": "Western Cape, South Africa",
+   "lat": -34.05,
+   "lon": 18.35,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.5 m"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 26.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 21.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:30",
+   "sunset": "2026-12-19T19:56"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "112"
+  }
+ ],
+ "authority": null,
+ "build": "202612191523",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": -28.10171733077856,
+   "lon": 15.450414433268397,
+   "area_km2": 655.8862545703472,
+   "score": 0.9650371054697712,
+   "sst_c": 16.735549513888888,
+   "chl_mg_m3": 1.4211768249999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.922,
+    "plankton_level": 0.948,
+    "temp_change_c_per_10km": 1.08
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 22.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": -32.94907966405427,
+   "lon": 17.551920569961645,
+   "area_km2": 935.8920373173099,
+   "score": 0.9635549729708224,
+   "sst_c": 18.29527172685185,
+   "chl_mg_m3": 0.77296608,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.99,
+    "plankton_front": 0.92,
+    "plankton_level": 0.96,
+    "temp_change_c_per_10km": 1.2
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.8 m"
+     ],
+     "wave_m": 2.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 17.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": -34.35266141297778,
+   "lon": 18.151477386557385,
+   "area_km2": 920.7917407348073,
+   "score": 0.9383417537226395,
+   "sst_c": 18.417216296296296,
+   "chl_mg_m3": 1.0511672,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.996,
+    "plankton_front": 0.967,
+    "plankton_level": 0.829,
+    "temp_change_c_per_10km": 1.19
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 41.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": -32.54999774669007,
+   "lon": 17.35107005728578,
+   "area_km2": 940.1041667885685,
+   "score": 0.9232368682579932,
+   "sst_c": 18.13341982407407,
+   "chl_mg_m3": 0.8139318799999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.941,
+    "plankton_front": 0.799,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.84
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.7 m"
+     ],
+     "wave_m": 2.7,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 16.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": -28.281854187436938,
+   "lon": 15.816816787425584,
+   "area_km2": 654.7620004119859,
+   "score": 0.92295564248628,
+   "sst_c": 16.411938375000002,
+   "chl_mg_m3": 1.3180341875000001,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.985,
+    "plankton_front": 0.791,
+    "plankton_level": 0.94,
+    "temp_change_c_per_10km": 1.0
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 19.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": -28.098145511112513,
+   "lon": 15.101129069028401,
+   "area_km2": 437.25750304689814,
+   "score": 0.88074538203062,
+   "sst_c": 18.626868916666666,
+   "chl_mg_m3": 0.9451399199999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.747,
+    "plankton_front": 0.983,
+    "plankton_level": 0.997,
+    "temp_change_c_per_10km": 0.63
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.5 m"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 26.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 22.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": -34.56069375320359,
+   "lon": 18.65293842533834,
+   "area_km2": 918.5894650759145,
+   "score": 0.875413261257673,
+   "sst_c": 18.934623555555557,
+   "chl_mg_m3": 1.7850716,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.864,
+    "plankton_front": 0.831,
+    "plankton_level": 0.93,
+    "temp_change_c_per_10km": 0.8
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 44.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.3 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 30.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 3.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": -34.051067906822354,
+   "lon": 17.745505248874302,
+   "area_km2": 924.0741092059264,
+   "score": 0.869316222064755,
+   "sst_c": 19.0036050462963,
+   "chl_mg_m3": 1.7186334625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.942,
+    "plankton_front": 0.886,
+    "plankton_level": 0.746,
+    "temp_change_c_per_10km": 0.91
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.0 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 3.0,
+     "wind_kmh": 36.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 23.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": -33.44862025988027,
+   "lon": 17.44407929018675,
+   "area_km2": 930.5627549794287,
+   "score": 0.8482322384143755,
+   "sst_c": 19.04203088888889,
+   "chl_mg_m3": 1.65340975,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.793,
+    "plankton_front": 0.796,
+    "plankton_level": 0.975,
+    "temp_change_c_per_10km": 0.67
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 31.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": -34.66740132204772,
+   "lon": 19.03810363851721,
+   "area_km2": 815.4185285369293,
+   "score": 0.8763960094852079,
+   "sst_c": 19.637702208333334,
+   "chl_mg_m3": 1.8506364075000001,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.898,
+    "plankton_front": 0.9,
+    "plankton_level": 0.824,
+    "temp_change_c_per_10km": 0.77
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.7 m",
+      "wind up to 43 km/h"
+     ],
+     "wave_m": 2.7,
+     "wind_kmh": 43.0,
+     "gust_kmh": 57.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": -34.817518376883896,
+   "lon": 19.431116411011857,
+   "area_km2": 508.7279848195185,
+   "score": 0.8286000711174148,
+   "sst_c": 19.960493883333335,
+   "chl_mg_m3": 2.7171875649999997,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.859,
+    "plankton_front": 1.0,
+    "plankton_level": 0.64,
+    "temp_change_c_per_10km": 0.72
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.6 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 2.6,
+     "wind_kmh": 44.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 36.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": -29.74861087663245,
+   "lon": 16.749922745665,
+   "area_km2": 968.2949174603772,
+   "score": 0.7847691201069926,
+   "sst_c": 15.895364189814813,
+   "chl_mg_m3": 2.867893375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.973,
+    "plankton_front": 0.296,
+    "plankton_level": 0.91,
+    "temp_change_c_per_10km": 0.86
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.4 m"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 30.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 14.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": -33.856523564162295,
+   "lon": 17.355639975260353,
+   "area_km2": 926.2482859581992,
+   "score": 0.7754029374270617,
+   "sst_c": 19.692679046296295,
+   "chl_mg_m3": 0.80941474,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.674,
+    "plankton_front": 0.76,
+    "plankton_level": 0.94,
+    "temp_change_c_per_10km": 0.57
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.0 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 3.0,
+     "wind_kmh": 37.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 25.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": -30.351042231278885,
+   "lon": 16.95392986035244,
+   "area_km2": 962.4464661755653,
+   "score": 0.7626143987230211,
+   "sst_c": 16.83045689814815,
+   "chl_mg_m3": 3.35051785,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.904,
+    "plankton_front": 0.371,
+    "plankton_level": 0.877,
+    "temp_change_c_per_10km": 0.8
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.5 m"
+     ],
+     "wave_m": 2.5,
+     "wind_kmh": 25.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 15.0,
+     "gust_kmh": 17.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": -32.47148129509181,
+   "lon": 16.9644364144819,
+   "area_km2": 836.4618235523383,
+   "score": 0.784115673727646,
+   "sst_c": 18.60218146875,
+   "chl_mg_m3": 1.07650862125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.689,
+    "plankton_front": 0.696,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.59
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.8 m"
+     ],
+     "wave_m": 2.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 18.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Lamberts Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 1,
+   "zone_id": "Z04",
+   "distance_km": 103.6,
+   "distance_nm": 55.9,
+   "bearing_deg": 240.0,
+   "compass": "WSW",
+   "position": "32°33.0'S 17°21.1'E",
+   "lat": -32.55,
+   "lon": 17.3511,
+   "area_km2": 940.0,
+   "score": 0.923,
+   "sst_c": 18.13,
+   "chl_mg_m3": 0.814,
+   "confidence": "high",
+   "text": "Z04: 104 km (56 nautical miles) WSW of Lamberts Bay, bearing 240°, near 32°33.0'S 17°21.1'E. Sea temperature 18.1°C, chlorophyll 0.81 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.7 m"
+     ],
+     "wave_m": 2.7,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 16.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Lamberts Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 2,
+   "zone_id": "Z02",
+   "distance_km": 119.1,
+   "distance_nm": 64.3,
+   "bearing_deg": 216.0,
+   "compass": "SW",
+   "position": "32°56.9'S 17°33.1'E",
+   "lat": -32.9491,
+   "lon": 17.5519,
+   "area_km2": 936.0,
+   "score": 0.964,
+   "sst_c": 18.3,
+   "chl_mg_m3": 0.773,
+   "confidence": "high",
+   "text": "Z02: 119 km (64 nautical miles) SW of Lamberts Bay, bearing 216°, near 32°56.9'S 17°33.1'E. Sea temperature 18.3°C, chlorophyll 0.77 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.8 m"
+     ],
+     "wave_m": 2.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 17.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "St Helena Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 49.4,
+   "distance_nm": 26.7,
+   "bearing_deg": 245.0,
+   "compass": "WSW",
+   "position": "32°56.9'S 17°33.1'E",
+   "lat": -32.9491,
+   "lon": 17.5519,
+   "area_km2": 936.0,
+   "score": 0.964,
+   "sst_c": 18.3,
+   "chl_mg_m3": 0.773,
+   "confidence": "high",
+   "text": "Z02: 49 km (27 nautical miles) WSW of St Helena Bay, bearing 245°, near 32°56.9'S 17°33.1'E. Sea temperature 18.3°C, chlorophyll 0.77 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.8 m"
+     ],
+     "wave_m": 2.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 17.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "St Helena Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 2,
+   "zone_id": "Z04",
+   "distance_km": 67.7,
+   "distance_nm": 36.6,
+   "bearing_deg": 290.0,
+   "compass": "WNW",
+   "position": "32°33.0'S 17°21.1'E",
+   "lat": -32.55,
+   "lon": 17.3511,
+   "area_km2": 940.0,
+   "score": 0.923,
+   "sst_c": 18.13,
+   "chl_mg_m3": 0.814,
+   "confidence": "high",
+   "text": "Z04: 68 km (37 nautical miles) WNW of St Helena Bay, bearing 290°, near 32°33.0'S 17°21.1'E. Sea temperature 18.1°C, chlorophyll 0.81 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.7 m"
+     ],
+     "wave_m": 2.7,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 16.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "St Helena Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 3,
+   "zone_id": "Z09",
+   "distance_km": 94.0,
+   "distance_nm": 50.8,
+   "bearing_deg": 215.0,
+   "compass": "SW",
+   "position": "33°26.9'S 17°26.6'E",
+   "lat": -33.4486,
+   "lon": 17.4441,
+   "area_km2": 931.0,
+   "score": 0.848,
+   "sst_c": 19.04,
+   "chl_mg_m3": 1.653,
+   "confidence": "high",
+   "text": "Z09: 94 km (51 nautical miles) SW of St Helena Bay, bearing 215°, near 33°26.9'S 17°26.6'E. Sea temperature 19.0°C, chlorophyll 1.65 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 31.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Saldanha Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 36.8,
+   "distance_nm": 19.9,
+   "bearing_deg": 280.0,
+   "compass": "W",
+   "position": "32°56.9'S 17°33.1'E",
+   "lat": -32.9491,
+   "lon": 17.5519,
+   "area_km2": 936.0,
+   "score": 0.964,
+   "sst_c": 18.3,
+   "chl_mg_m3": 0.773,
+   "confidence": "high",
+   "text": "Z02: 37 km (20 nautical miles) W of Saldanha Bay, bearing 280°, near 32°56.9'S 17°33.1'E. Sea temperature 18.3°C, chlorophyll 0.77 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.8 m"
+     ],
+     "wave_m": 2.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 17.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Saldanha Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 2,
+   "zone_id": "Z04",
+   "distance_km": 75.2,
+   "distance_nm": 40.6,
+   "bearing_deg": 313.0,
+   "compass": "NW",
+   "position": "32°33.0'S 17°21.1'E",
+   "lat": -32.55,
+   "lon": 17.3511,
+   "area_km2": 940.0,
+   "score": 0.923,
+   "sst_c": 18.13,
+   "chl_mg_m3": 0.814,
+   "confidence": "high",
+   "text": "Z04: 75 km (41 nautical miles) NW of Saldanha Bay, bearing 313°, near 32°33.0'S 17°21.1'E. Sea temperature 18.1°C, chlorophyll 0.81 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.7 m"
+     ],
+     "wave_m": 2.7,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 16.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Saldanha Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 3,
+   "zone_id": "Z09",
+   "distance_km": 67.1,
+   "distance_nm": 36.2,
+   "bearing_deg": 223.0,
+   "compass": "SW",
+   "position": "33°26.9'S 17°26.6'E",
+   "lat": -33.4486,
+   "lon": 17.4441,
+   "area_km2": 931.0,
+   "score": 0.848,
+   "sst_c": 19.04,
+   "chl_mg_m3": 1.653,
+   "confidence": "high",
+   "text": "Z09: 67 km (36 nautical miles) SW of Saldanha Bay, bearing 223°, near 33°26.9'S 17°26.6'E. Sea temperature 19.0°C, chlorophyll 1.65 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 31.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Hout Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 1,
+   "zone_id": "Z03",
+   "distance_km": 38.3,
+   "distance_nm": 20.7,
+   "bearing_deg": 208.0,
+   "compass": "SSW",
+   "position": "34°21.2'S 18°09.1'E",
+   "lat": -34.3527,
+   "lon": 18.1515,
+   "area_km2": 921.0,
+   "score": 0.938,
+   "sst_c": 18.42,
+   "chl_mg_m3": 1.051,
+   "confidence": "high",
+   "text": "Z03: 38 km (21 nautical miles) SSW of Hout Bay, bearing 208°, near 34°21.2'S 18°09.1'E. Sea temperature 18.4°C, chlorophyll 1.05 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 41.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Hout Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 2,
+   "zone_id": "Z08",
+   "distance_km": 55.7,
+   "distance_nm": 30.1,
+   "bearing_deg": 270.0,
+   "compass": "W",
+   "position": "34°03.1'S 17°44.7'E",
+   "lat": -34.0511,
+   "lon": 17.7455,
+   "area_km2": 924.0,
+   "score": 0.869,
+   "sst_c": 19.0,
+   "chl_mg_m3": 1.719,
+   "confidence": "high",
+   "text": "Z08: 56 km (30 nautical miles) W of Hout Bay, bearing 270°, near 34°03.1'S 17°44.7'E. Sea temperature 19.0°C, chlorophyll 1.72 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 3.0 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 3.0,
+     "wind_kmh": 36.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 23.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Hout Bay",
+   "state": "Western Cape, South Africa",
+   "rank": 3,
+   "zone_id": "Z07",
+   "distance_km": 63.2,
+   "distance_nm": 34.1,
+   "bearing_deg": 154.0,
+   "compass": "SSE",
+   "position": "34°33.6'S 18°39.2'E",
+   "lat": -34.5607,
+   "lon": 18.6529,
+   "area_km2": 919.0,
+   "score": 0.875,
+   "sst_c": 18.93,
+   "chl_mg_m3": 1.785,
+   "confidence": "high",
+   "text": "Z07: 63 km (34 nautical miles) SSE of Hout Bay, bearing 154°, near 34°33.6'S 18°39.2'E. Sea temperature 18.9°C, chlorophyll 1.78 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.9 m",
+      "wind up to 44 km/h"
+     ],
+     "wave_m": 2.9,
+     "wind_kmh": 44.0,
+     "gust_kmh": 59.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.3 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 30.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 3.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   -35.5,
+   15.0
+  ],
+  [
+   -28.0,
+   20.5
+  ]
+ ]
+}

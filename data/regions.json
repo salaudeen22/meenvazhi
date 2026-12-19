@@ -1,6 +1,657 @@
 {
  "regions": [
   {
+   "id": "arabian-sea",
+   "name": "Arabian Sea: Pakistan and Oman",
+   "bounds": [
+    [
+     20.0,
+     57.0
+    ],
+    [
+     25.5,
+     67.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Middle East",
+   "harbours": [
+    {
+     "name": "Karachi",
+     "state": "Sindh, Pakistan",
+     "lat": 24.85,
+     "lon": 66.99,
+     "level": "safe"
+    },
+    {
+     "name": "Gwadar",
+     "state": "Balochistan, Pakistan",
+     "lat": 25.12,
+     "lon": 62.33,
+     "level": "safe"
+    },
+    {
+     "name": "Muscat",
+     "state": "Oman",
+     "lat": 23.62,
+     "lon": 58.59,
+     "level": "safe"
+    },
+    {
+     "name": "Sur",
+     "state": "Oman",
+     "lat": 22.57,
+     "lon": 59.53,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "bay-of-bengal",
+   "name": "Bay of Bengal: Bangladesh and Myanmar",
+   "bounds": [
+    [
+     15.0,
+     87.0
+    ],
+    [
+     22.5,
+     95.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "South Asia",
+   "harbours": [
+    {
+     "name": "Chattogram",
+     "state": "Bangladesh",
+     "lat": 22.33,
+     "lon": 91.83,
+     "level": "safe"
+    },
+    {
+     "name": "Cox's Bazar",
+     "state": "Bangladesh",
+     "lat": 21.43,
+     "lon": 91.97,
+     "level": "safe"
+    },
+    {
+     "name": "Sittwe",
+     "state": "Rakhine, Myanmar",
+     "lat": 20.15,
+     "lon": 92.9,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "benguela",
+   "name": "Benguela: Namibia and southern Angola",
+   "bounds": [
+    [
+     -24.0,
+     9.0
+    ],
+    [
+     -14.0,
+     15.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Africa",
+   "harbours": [
+    {
+     "name": "Namibe",
+     "state": "Angola",
+     "lat": -15.19,
+     "lon": 12.15,
+     "level": "safe"
+    },
+    {
+     "name": "Tombua",
+     "state": "Angola",
+     "lat": -15.8,
+     "lon": 11.85,
+     "level": "safe"
+    },
+    {
+     "name": "Walvis Bay",
+     "state": "Namibia",
+     "lat": -22.95,
+     "lon": 14.5,
+     "level": "caution"
+    }
+   ]
+  },
+  {
+   "id": "brazil-northeast",
+   "name": "Brazil: northeast coast",
+   "bounds": [
+    [
+     -10.0,
+     -40.0
+    ],
+    [
+     -1.9999999999999998,
+     -33.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Americas",
+   "harbours": [
+    {
+     "name": "Fortaleza",
+     "state": "Ceara, Brazil",
+     "lat": -3.72,
+     "lon": -38.53,
+     "level": "caution"
+    },
+    {
+     "name": "Areia Branca",
+     "state": "Rio Grande do Norte, Brazil",
+     "lat": -4.95,
+     "lon": -37.13,
+     "level": "safe"
+    },
+    {
+     "name": "Natal",
+     "state": "Rio Grande do Norte, Brazil",
+     "lat": -5.78,
+     "lon": -35.2,
+     "level": "safe"
+    },
+    {
+     "name": "Recife",
+     "state": "Pernambuco, Brazil",
+     "lat": -8.06,
+     "lon": -34.87,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "central-med",
+   "name": "Central Mediterranean: Sicily, Malta and Tunisia",
+   "bounds": [
+    [
+     33.0,
+     9.5
+    ],
+    [
+     39.0,
+     16.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Europe",
+   "harbours": [
+    {
+     "name": "Mazara del Vallo",
+     "state": "Sicily, Italy",
+     "lat": 37.65,
+     "lon": 12.59,
+     "level": "safe"
+    },
+    {
+     "name": "Marsaxlokk",
+     "state": "Malta",
+     "lat": 35.84,
+     "lon": 14.54,
+     "level": "safe"
+    },
+    {
+     "name": "Lampedusa",
+     "state": "Italy",
+     "lat": 35.5,
+     "lon": 12.6,
+     "level": "caution"
+    },
+    {
+     "name": "Sfax",
+     "state": "Tunisia",
+     "lat": 34.73,
+     "lon": 10.77,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "chile-central",
+   "name": "Chile: central",
+   "bounds": [
+    [
+     -38.0,
+     -76.0
+    ],
+    [
+     -30.0,
+     -71.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Americas",
+   "harbours": [
+    {
+     "name": "Valparaiso",
+     "state": "Chile",
+     "lat": -33.03,
+     "lon": -71.63,
+     "level": "caution"
+    },
+    {
+     "name": "San Antonio",
+     "state": "Chile",
+     "lat": -33.59,
+     "lon": -71.62,
+     "level": "caution"
+    },
+    {
+     "name": "Talcahuano",
+     "state": "Biobio, Chile",
+     "lat": -36.72,
+     "lon": -73.11,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "chile-north",
+   "name": "Chile: north",
+   "bounds": [
+    [
+     -27.0,
+     -74.5
+    ],
+    [
+     -18.0,
+     -69.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Americas",
+   "harbours": [
+    {
+     "name": "Arica",
+     "state": "Chile",
+     "lat": -18.48,
+     "lon": -70.32,
+     "level": "safe"
+    },
+    {
+     "name": "Iquique",
+     "state": "Chile",
+     "lat": -20.21,
+     "lon": -70.15,
+     "level": "safe"
+    },
+    {
+     "name": "Mejillones",
+     "state": "Chile",
+     "lat": -23.1,
+     "lon": -70.45,
+     "level": "safe"
+    },
+    {
+     "name": "Antofagasta",
+     "state": "Chile",
+     "lat": -23.65,
+     "lon": -70.4,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "east-africa",
+   "name": "East Africa: Kenya and Tanzania",
+   "bounds": [
+    [
+     -11.0,
+     38.5
+    ],
+    [
+     -1.5,
+     44.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Africa",
+   "harbours": [
+    {
+     "name": "Malindi",
+     "state": "Kenya",
+     "lat": -3.22,
+     "lon": 40.12,
+     "level": "safe"
+    },
+    {
+     "name": "Mombasa",
+     "state": "Kenya",
+     "lat": -4.06,
+     "lon": 39.67,
+     "level": "safe"
+    },
+    {
+     "name": "Zanzibar",
+     "state": "Tanzania",
+     "lat": -6.16,
+     "lon": 39.19,
+     "level": "safe"
+    },
+    {
+     "name": "Dar es Salaam",
+     "state": "Tanzania",
+     "lat": -6.82,
+     "lon": 39.29,
+     "level": "safe"
+    },
+    {
+     "name": "Mtwara",
+     "state": "Tanzania",
+     "lat": -10.27,
+     "lon": 40.19,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "ecuador",
+   "name": "Ecuador",
+   "bounds": [
+    [
+     -4.0,
+     -82.5
+    ],
+    [
+     2.0,
+     -79.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 11,
+   "group": "Americas",
+   "harbours": [
+    {
+     "name": "Esmeraldas",
+     "state": "Ecuador",
+     "lat": 0.98,
+     "lon": -79.65,
+     "level": "safe"
+    },
+    {
+     "name": "Manta",
+     "state": "Manabi, Ecuador",
+     "lat": -0.95,
+     "lon": -80.72,
+     "level": "safe"
+    },
+    {
+     "name": "Puerto Lopez",
+     "state": "Manabi, Ecuador",
+     "lat": -1.56,
+     "lon": -80.81,
+     "level": "safe"
+    },
+    {
+     "name": "Santa Rosa (Salinas)",
+     "state": "Santa Elena, Ecuador",
+     "lat": -2.21,
+     "lon": -80.95,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "gulf-of-guinea",
+   "name": "Gulf of Guinea: Ghana, Togo and Benin",
+   "bounds": [
+    [
+     3.0,
+     -5.0
+    ],
+    [
+     7.0,
+     3.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 12,
+   "group": "Africa",
+   "harbours": [
+    {
+     "name": "Abidjan",
+     "state": "Cote d'Ivoire",
+     "lat": 5.3,
+     "lon": -4.01,
+     "level": "safe"
+    },
+    {
+     "name": "Elmina",
+     "state": "Ghana",
+     "lat": 5.08,
+     "lon": -1.35,
+     "level": "safe"
+    },
+    {
+     "name": "Tema",
+     "state": "Ghana",
+     "lat": 5.63,
+     "lon": 0.01,
+     "level": "safe"
+    },
+    {
+     "name": "Lome",
+     "state": "Togo",
+     "lat": 6.13,
+     "lon": 1.28,
+     "level": "safe"
+    },
+    {
+     "name": "Cotonou",
+     "state": "Benin",
+     "lat": 6.35,
+     "lon": 2.43,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "gulf-of-mexico",
+   "name": "Gulf of Mexico: US coast",
+   "bounds": [
+    [
+     25.5,
+     -98.0
+    ],
+    [
+     30.5,
+     -84.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Americas",
+   "harbours": [
+    {
+     "name": "Port Isabel",
+     "state": "Texas, USA",
+     "lat": 26.07,
+     "lon": -97.21,
+     "level": "safe"
+    },
+    {
+     "name": "Galveston",
+     "state": "Texas, USA",
+     "lat": 29.31,
+     "lon": -94.79,
+     "level": "safe"
+    },
+    {
+     "name": "Venice",
+     "state": "Louisiana, USA",
+     "lat": 29.28,
+     "lon": -89.36,
+     "level": "safe"
+    },
+    {
+     "name": "Biloxi",
+     "state": "Mississippi, USA",
+     "lat": 30.4,
+     "lon": -88.89,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "gulf-of-thailand",
+   "name": "Gulf of Thailand",
+   "bounds": [
+    [
+     6.0,
+     98.0
+    ],
+    [
+     13.5,
+     105.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Southeast Asia",
+   "harbours": [
+    {
+     "name": "Songkhla",
+     "state": "Thailand",
+     "lat": 7.2,
+     "lon": 100.6,
+     "level": "safe"
+    },
+    {
+     "name": "Chumphon",
+     "state": "Thailand",
+     "lat": 10.5,
+     "lon": 99.18,
+     "level": "safe"
+    },
+    {
+     "name": "Sihanoukville",
+     "state": "Cambodia",
+     "lat": 10.63,
+     "lon": 103.5,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "iberia-atlantic",
+   "name": "Iberia: Atlantic coast",
+   "bounds": [
+    [
+     36.0,
+     -11.0
+    ],
+    [
+     44.0,
+     -6.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Europe",
+   "harbours": [
+    {
+     "name": "A Coruna",
+     "state": "Galicia, Spain",
+     "lat": 43.37,
+     "lon": -8.4,
+     "level": "danger"
+    },
+    {
+     "name": "Vigo",
+     "state": "Galicia, Spain",
+     "lat": 42.24,
+     "lon": -8.72,
+     "level": "danger"
+    },
+    {
+     "name": "Peniche",
+     "state": "Portugal",
+     "lat": 39.36,
+     "lon": -9.38,
+     "level": "danger"
+    },
+    {
+     "name": "Sines",
+     "state": "Portugal",
+     "lat": 37.95,
+     "lon": -8.87,
+     "level": "danger"
+    },
+    {
+     "name": "Portimao",
+     "state": "Algarve, Portugal",
+     "lat": 37.12,
+     "lon": -8.54,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "india-northwest",
+   "name": "India: Gujarat and Maharashtra coast",
+   "bounds": [
+    [
+     15.5,
+     66.0
+    ],
+    [
+     23.5,
+     73.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "South Asia",
+   "harbours": [
+    {
+     "name": "Veraval",
+     "state": "Gujarat, India",
+     "lat": 20.9,
+     "lon": 70.37,
+     "level": "safe"
+    },
+    {
+     "name": "Porbandar",
+     "state": "Gujarat, India",
+     "lat": 21.63,
+     "lon": 69.6,
+     "level": "safe"
+    },
+    {
+     "name": "Mumbai (Sassoon Dock)",
+     "state": "Maharashtra, India",
+     "lat": 18.91,
+     "lon": 72.83,
+     "level": "safe"
+    },
+    {
+     "name": "Ratnagiri",
+     "state": "Maharashtra, India",
+     "lat": 16.99,
+     "lon": 73.28,
+     "level": "safe"
+    }
+   ]
+  },
+  {
    "id": "india-southwest",
    "name": "India: Kerala and Karnataka coast",
    "bounds": [
@@ -14,7 +665,66 @@
     ]
    ],
    "run_date": "2026-12-19",
-   "zones_count": 15
+   "zones_count": 15,
+   "group": "South Asia",
+   "harbours": [
+    {
+     "name": "Karwar",
+     "state": "Karnataka, India",
+     "lat": 14.805,
+     "lon": 74.124,
+     "level": "safe"
+    },
+    {
+     "name": "Bhatkal",
+     "state": "Karnataka, India",
+     "lat": 13.985,
+     "lon": 74.556,
+     "level": "safe"
+    },
+    {
+     "name": "Malpe",
+     "state": "Karnataka, India",
+     "lat": 13.35,
+     "lon": 74.704,
+     "level": "safe"
+    },
+    {
+     "name": "Mangaluru",
+     "state": "Karnataka, India",
+     "lat": 12.864,
+     "lon": 74.837,
+     "level": "safe"
+    },
+    {
+     "name": "Beypore",
+     "state": "Kerala, India",
+     "lat": 11.17,
+     "lon": 75.806,
+     "level": "safe"
+    },
+    {
+     "name": "Kochi (Thoppumpady)",
+     "state": "Kerala, India",
+     "lat": 9.94,
+     "lon": 76.26,
+     "level": "safe"
+    },
+    {
+     "name": "Neendakara",
+     "state": "Kerala, India",
+     "lat": 8.937,
+     "lon": 76.54,
+     "level": "safe"
+    },
+    {
+     "name": "Vizhinjam",
+     "state": "Kerala, India",
+     "lat": 8.379,
+     "lon": 76.989,
+     "level": "safe"
+    }
+   ]
   },
   {
    "id": "india-east",
@@ -30,7 +740,294 @@
     ]
    ],
    "run_date": "2026-12-19",
-   "zones_count": 15
+   "zones_count": 15,
+   "group": "South Asia",
+   "harbours": [
+    {
+     "name": "Thoothukudi",
+     "state": "Tamil Nadu, India",
+     "lat": 8.8,
+     "lon": 78.16,
+     "level": "safe"
+    },
+    {
+     "name": "Nagapattinam",
+     "state": "Tamil Nadu, India",
+     "lat": 10.77,
+     "lon": 79.85,
+     "level": "safe"
+    },
+    {
+     "name": "Chennai (Kasimedu)",
+     "state": "Tamil Nadu, India",
+     "lat": 13.12,
+     "lon": 80.3,
+     "level": "safe"
+    },
+    {
+     "name": "Kakinada",
+     "state": "Andhra Pradesh, India",
+     "lat": 16.94,
+     "lon": 82.25,
+     "level": "safe"
+    },
+    {
+     "name": "Visakhapatnam",
+     "state": "Andhra Pradesh, India",
+     "lat": 17.69,
+     "lon": 83.29,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-java",
+   "name": "Indonesia: Java, Bali and Java Sea",
+   "bounds": [
+    [
+     -9.5,
+     105.0
+    ],
+    [
+     -1.9999999999999998,
+     116.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Southeast Asia",
+   "harbours": [
+    {
+     "name": "Jakarta (Muara Baru)",
+     "state": "Jakarta, Indonesia",
+     "lat": -6.1,
+     "lon": 106.8,
+     "level": "safe"
+    },
+    {
+     "name": "Pelabuhan Ratu",
+     "state": "West Java, Indonesia",
+     "lat": -7.0,
+     "lon": 106.55,
+     "level": "safe"
+    },
+    {
+     "name": "Pekalongan",
+     "state": "Central Java, Indonesia",
+     "lat": -6.86,
+     "lon": 109.68,
+     "level": "safe"
+    },
+    {
+     "name": "Muncar",
+     "state": "East Java, Indonesia",
+     "lat": -8.43,
+     "lon": 114.34,
+     "level": "safe"
+    },
+    {
+     "name": "Benoa",
+     "state": "Bali, Indonesia",
+     "lat": -8.75,
+     "lon": 115.21,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "japan-pacific",
+   "name": "Japan: Pacific coast",
+   "bounds": [
+    [
+     32.5,
+     133.0
+    ],
+    [
+     37.5,
+     142.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "East Asia",
+   "harbours": [
+    {
+     "name": "Choshi",
+     "state": "Chiba, Japan",
+     "lat": 35.73,
+     "lon": 140.83,
+     "level": "danger"
+    },
+    {
+     "name": "Yaizu",
+     "state": "Shizuoka, Japan",
+     "lat": 34.87,
+     "lon": 138.33,
+     "level": "caution"
+    },
+    {
+     "name": "Katsuura (Kii)",
+     "state": "Wakayama, Japan",
+     "lat": 33.63,
+     "lon": 135.94,
+     "level": "caution"
+    },
+    {
+     "name": "Tosa-Shimizu",
+     "state": "Kochi, Japan",
+     "lat": 32.78,
+     "lon": 133.05,
+     "level": "caution"
+    }
+   ]
+  },
+  {
+   "id": "gulf-of-california",
+   "name": "Mexico: Gulf of California",
+   "bounds": [
+    [
+     22.0,
+     -115.0
+    ],
+    [
+     31.5,
+     -105.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Americas",
+   "harbours": [
+    {
+     "name": "San Felipe",
+     "state": "Baja California, Mexico",
+     "lat": 31.03,
+     "lon": -114.84,
+     "level": "safe"
+    },
+    {
+     "name": "Guaymas",
+     "state": "Sonora, Mexico",
+     "lat": 27.92,
+     "lon": -110.9,
+     "level": "safe"
+    },
+    {
+     "name": "La Paz",
+     "state": "Baja California Sur, Mexico",
+     "lat": 24.16,
+     "lon": -110.31,
+     "level": "safe"
+    },
+    {
+     "name": "Mazatlan",
+     "state": "Sinaloa, Mexico",
+     "lat": 23.2,
+     "lon": -106.42,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "morocco",
+   "name": "Morocco: Atlantic coast",
+   "bounds": [
+    [
+     27.0,
+     -14.0
+    ],
+    [
+     35.0,
+     -6.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Africa",
+   "harbours": [
+    {
+     "name": "Safi",
+     "state": "Morocco",
+     "lat": 32.3,
+     "lon": -9.24,
+     "level": "danger"
+    },
+    {
+     "name": "Essaouira",
+     "state": "Morocco",
+     "lat": 31.51,
+     "lon": -9.77,
+     "level": "danger"
+    },
+    {
+     "name": "Agadir",
+     "state": "Morocco",
+     "lat": 30.42,
+     "lon": -9.62,
+     "level": "caution"
+    },
+    {
+     "name": "Tan-Tan",
+     "state": "Morocco",
+     "lat": 28.49,
+     "lon": -11.33,
+     "level": "caution"
+    }
+   ]
+  },
+  {
+   "id": "north-sea",
+   "name": "North Sea",
+   "bounds": [
+    [
+     51.0,
+     -3.0
+    ],
+    [
+     58.0,
+     9.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Europe",
+   "harbours": [
+    {
+     "name": "Peterhead",
+     "state": "Scotland, UK",
+     "lat": 57.5,
+     "lon": -1.78,
+     "level": "caution"
+    },
+    {
+     "name": "Grimsby",
+     "state": "England, UK",
+     "lat": 53.58,
+     "lon": -0.07,
+     "level": "safe"
+    },
+    {
+     "name": "IJmuiden",
+     "state": "Netherlands",
+     "lat": 52.46,
+     "lon": 4.6,
+     "level": "safe"
+    },
+    {
+     "name": "Esbjerg",
+     "state": "Denmark",
+     "lat": 55.47,
+     "lon": 8.45,
+     "level": "safe"
+    },
+    {
+     "name": "Hanstholm",
+     "state": "Denmark",
+     "lat": 57.12,
+     "lon": 8.62,
+     "level": "caution"
+    }
+   ]
   },
   {
    "id": "peru",
@@ -46,7 +1043,219 @@
     ]
    ],
    "run_date": "2026-12-19",
-   "zones_count": 15
+   "zones_count": 15,
+   "group": "Americas",
+   "harbours": [
+    {
+     "name": "Paita",
+     "state": "Piura, Peru",
+     "lat": -5.08,
+     "lon": -81.11,
+     "level": "safe"
+    },
+    {
+     "name": "Chimbote",
+     "state": "Ancash, Peru",
+     "lat": -9.07,
+     "lon": -78.59,
+     "level": "safe"
+    },
+    {
+     "name": "Callao",
+     "state": "Lima, Peru",
+     "lat": -12.05,
+     "lon": -77.15,
+     "level": "caution"
+    }
+   ]
+  },
+  {
+   "id": "philippines",
+   "name": "Philippines",
+   "bounds": [
+    [
+     5.0,
+     118.0
+    ],
+    [
+     15.0,
+     127.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Southeast Asia",
+   "harbours": [
+    {
+     "name": "Navotas (Manila)",
+     "state": "Metro Manila, Philippines",
+     "lat": 14.66,
+     "lon": 120.94,
+     "level": "safe"
+    },
+    {
+     "name": "Iloilo",
+     "state": "Western Visayas, Philippines",
+     "lat": 10.69,
+     "lon": 122.57,
+     "level": "safe"
+    },
+    {
+     "name": "Zamboanga",
+     "state": "Mindanao, Philippines",
+     "lat": 6.91,
+     "lon": 122.07,
+     "level": "safe"
+    },
+    {
+     "name": "General Santos",
+     "state": "Mindanao, Philippines",
+     "lat": 6.11,
+     "lon": 125.17,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "south-africa-west",
+   "name": "South Africa: west coast",
+   "bounds": [
+    [
+     -35.5,
+     15.0
+    ],
+    [
+     -28.0,
+     20.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Africa",
+   "harbours": [
+    {
+     "name": "Lamberts Bay",
+     "state": "Western Cape, South Africa",
+     "lat": -32.09,
+     "lon": 18.31,
+     "level": "caution"
+    },
+    {
+     "name": "St Helena Bay",
+     "state": "Western Cape, South Africa",
+     "lat": -32.76,
+     "lon": 18.03,
+     "level": "safe"
+    },
+    {
+     "name": "Saldanha Bay",
+     "state": "Western Cape, South Africa",
+     "lat": -33.01,
+     "lon": 17.94,
+     "level": "caution"
+    },
+    {
+     "name": "Hout Bay",
+     "state": "Western Cape, South Africa",
+     "lat": -34.05,
+     "lon": 18.35,
+     "level": "caution"
+    }
+   ]
+  },
+  {
+   "id": "sri-lanka",
+   "name": "Sri Lanka",
+   "bounds": [
+    [
+     5.5,
+     78.5
+    ],
+    [
+     10.5,
+     82.5
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 11,
+   "group": "South Asia",
+   "harbours": [
+    {
+     "name": "Negombo",
+     "state": "Western, Sri Lanka",
+     "lat": 7.21,
+     "lon": 79.83,
+     "level": "safe"
+    },
+    {
+     "name": "Beruwala",
+     "state": "Western, Sri Lanka",
+     "lat": 6.47,
+     "lon": 79.98,
+     "level": "safe"
+    },
+    {
+     "name": "Galle",
+     "state": "Southern, Sri Lanka",
+     "lat": 6.03,
+     "lon": 80.22,
+     "level": "caution"
+    },
+    {
+     "name": "Trincomalee",
+     "state": "Eastern, Sri Lanka",
+     "lat": 8.57,
+     "lon": 81.23,
+     "level": "safe"
+    }
+   ]
+  },
+  {
+   "id": "vietnam-central",
+   "name": "Vietnam: central coast",
+   "bounds": [
+    [
+     10.0,
+     107.0
+    ],
+    [
+     17.0,
+     112.0
+    ]
+   ],
+   "run_date": "2026-12-19",
+   "zones_count": 15,
+   "group": "Southeast Asia",
+   "harbours": [
+    {
+     "name": "Da Nang",
+     "state": "Vietnam",
+     "lat": 16.07,
+     "lon": 108.22,
+     "level": "safe"
+    },
+    {
+     "name": "Quy Nhon",
+     "state": "Binh Dinh, Vietnam",
+     "lat": 13.77,
+     "lon": 109.23,
+     "level": "safe"
+    },
+    {
+     "name": "Nha Trang",
+     "state": "Khanh Hoa, Vietnam",
+     "lat": 12.24,
+     "lon": 109.2,
+     "level": "safe"
+    },
+    {
+     "name": "Phan Thiet",
+     "state": "Binh Thuan, Vietnam",
+     "lat": 10.93,
+     "lon": 108.1,
+     "level": "safe"
+    }
+   ]
   },
   {
    "id": "west-africa",
@@ -62,7 +1271,24 @@
     ]
    ],
    "run_date": "2026-12-19",
-   "zones_count": 15
+   "zones_count": 15,
+   "group": "Africa",
+   "harbours": [
+    {
+     "name": "Nouadhibou",
+     "state": "Mauritania",
+     "lat": 20.92,
+     "lon": -17.05,
+     "level": "safe"
+    },
+    {
+     "name": "Dakar",
+     "state": "Senegal",
+     "lat": 14.68,
+     "lon": -17.43,
+     "level": "caution"
+    }
+   ]
   }
  ]
 }

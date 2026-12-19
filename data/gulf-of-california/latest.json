@@ -1,0 +1,870 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Mexico: Gulf of California",
+ "region_id": "gulf-of-california",
+ "region_group": "Americas",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.975,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "4323 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "97% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:28:43+00:00",
+ "harbours": [
+  {
+   "name": "San Felipe",
+   "state": "Baja California, Mexico",
+   "lat": 31.03,
+   "lon": -114.84,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.1,
+     "wind_kmh": 13.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:32",
+   "sunset": "2026-12-19T16:40"
+  },
+  {
+   "name": "Guaymas",
+   "state": "Sonora, Mexico",
+   "lat": 27.92,
+   "lon": -110.9,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 26.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 25.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:09",
+   "sunset": "2026-12-19T17:32"
+  },
+  {
+   "name": "La Paz",
+   "state": "Baja California Sur, Mexico",
+   "lat": 24.16,
+   "lon": -110.31,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": null,
+     "wind_kmh": 19.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": null,
+     "wind_kmh": 18.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:59",
+   "sunset": "2026-12-19T17:37"
+  },
+  {
+   "name": "Mazatlan",
+   "state": "Sinaloa, Mexico",
+   "lat": 23.2,
+   "lon": -106.42,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 12.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 17.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 16.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:41",
+   "sunset": "2026-12-19T17:24"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "911"
+  }
+ ],
+ "authority": null,
+ "build": "202612191528",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 24.75,
+   "lon": -108.10000000000001,
+   "area_km2": 675.2296861547635,
+   "score": 1.0,
+   "sst_c": 24.972216185185186,
+   "chl_mg_m3": 2.1541444125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.729,
+    "temp_change_c_per_10km": 1.28
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 23.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 16.0,
+     "gust_kmh": 17.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 27.70022961396225,
+   "lon": -110.69977038603774,
+   "area_km2": 438.8767885040945,
+   "score": 0.9954287133796489,
+   "sst_c": 24.386868854166668,
+   "chl_mg_m3": 1.7508378574999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.99,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.58
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 29.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 25.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 24.390185051712983,
+   "lon": -111.77055515513894,
+   "area_km2": 564.3105393153644,
+   "score": 0.995395011202121,
+   "sst_c": 24.364938316666667,
+   "chl_mg_m3": 1.84284114375,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.869,
+    "temp_change_c_per_10km": 1.06
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 24.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.1 m"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 16.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 27.90035431871696,
+   "lon": -114.30035431871696,
+   "area_km2": 438.06981464671884,
+   "score": 0.992963489011763,
+   "sst_c": 20.77179942361111,
+   "chl_mg_m3": 2.3759296874999998,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.977,
+    "temp_change_c_per_10km": 0.96
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 20.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 22.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 28.7836543491257,
+   "lon": -112.11634565087428,
+   "area_km2": 325.83148863124626,
+   "score": 0.9904613875854859,
+   "sst_c": 22.932771555555558,
+   "chl_mg_m3": 1.1140842,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.962,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.94
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 38.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 0.4,
+     "wind_kmh": 32.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 25.090652068652794,
+   "lon": -108.46869586269443,
+   "area_km2": 561.1425355689184,
+   "score": 0.9839597670081155,
+   "sst_c": 25.11249385,
+   "chl_mg_m3": 1.20169555,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.936,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.89
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 28.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 21.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 28.415440156330924,
+   "lon": -111.88269451736981,
+   "area_km2": 653.9403719312825,
+   "score": 0.9829351878574508,
+   "sst_c": 23.357910625000002,
+   "chl_mg_m3": 1.45905595,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.932,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.69
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 34.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 28.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 25.301024654779763,
+   "lon": -108.95204930955954,
+   "area_km2": 672.2109258460576,
+   "score": 0.979918437779045,
+   "sst_c": 25.319716166666666,
+   "chl_mg_m3": 1.1973049629166665,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.92,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 1.07
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 28.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 19.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 26.900943309447765,
+   "lon": -110.09968723239878,
+   "area_km2": 442.0511108328017,
+   "score": 0.9754829429461735,
+   "sst_c": 24.483535562500002,
+   "chl_mg_m3": 1.28418135,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.99,
+    "plankton_front": 0.92,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.72
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 25.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 24.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 24.298332640236623,
+   "lon": -107.60166735976338,
+   "area_km2": 451.7693954946321,
+   "score": 0.9677289536177309,
+   "sst_c": 25.833327180555557,
+   "chl_mg_m3": 1.32286025,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 0.892,
+    "temp_change_c_per_10km": 0.86
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 18.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 20.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 25.58870643477806,
+   "lon": -109.36976044145565,
+   "area_km2": 558.8283681831856,
+   "score": 0.9630867214577442,
+   "sst_c": 25.792160583333335,
+   "chl_mg_m3": 1.194724525,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.942,
+    "plankton_front": 1.0,
+    "plankton_level": 0.963,
+    "temp_change_c_per_10km": 0.53
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 20.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 30.967067550689254,
+   "lon": -113.20785194799993,
+   "area_km2": 531.2735280562565,
+   "score": 0.9314435492844808,
+   "sst_c": 20.188993933333332,
+   "chl_mg_m3": 1.7713607,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.657,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.81
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 25.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 20.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 26.283105090494054,
+   "lon": -109.31904046021448,
+   "area_km2": 333.3294127742817,
+   "score": 0.927591217027817,
+   "sst_c": 24.80721613888889,
+   "chl_mg_m3": 1.1202592,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.942,
+    "plankton_front": 1.0,
+    "plankton_level": 0.846,
+    "temp_change_c_per_10km": 0.53
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 23.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 19.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 24.603650224039455,
+   "lon": -112.14119694632087,
+   "area_km2": 676.0427428939154,
+   "score": 0.9131468266396725,
+   "sst_c": 25.489993930555556,
+   "chl_mg_m3": 0.389234135,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.89,
+    "plankton_front": 0.876,
+    "plankton_level": 0.979,
+    "temp_change_c_per_10km": 0.52
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.2 m"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 19.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.3 m"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 18.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 30.772377365645614,
+   "lon": -114.59391337462277,
+   "area_km2": 532.3832606216548,
+   "score": 0.9108842202086693,
+   "sst_c": 21.3148271,
+   "chl_mg_m3": 1.53032225,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.406,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.6
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.5,
+     "wind_kmh": 33.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 16.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "San Felipe",
+   "state": "Baja California, Mexico",
+   "rank": 1,
+   "zone_id": "Z15",
+   "distance_km": 37.0,
+   "distance_nm": 20.0,
+   "bearing_deg": 141.0,
+   "compass": "SE",
+   "position": "30°46.3'N 114°35.6'W",
+   "lat": 30.7724,
+   "lon": -114.5939,
+   "area_km2": 532.0,
+   "score": 0.911,
+   "sst_c": 21.31,
+   "chl_mg_m3": 1.53,
+   "confidence": "high",
+   "text": "Z15: 37 km (20 nautical miles) SE of San Felipe, bearing 141°, near 30°46.3'N 114°35.6'W. Sea temperature 21.3°C, chlorophyll 1.53 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.5,
+     "wind_kmh": 33.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 16.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Guaymas",
+   "state": "Sonora, Mexico",
+   "rank": 1,
+   "zone_id": "Z02",
+   "distance_km": 31.4,
+   "distance_nm": 16.9,
+   "bearing_deg": 141.0,
+   "compass": "SE",
+   "position": "27°42.0'N 110°42.0'W",
+   "lat": 27.7002,
+   "lon": -110.6998,
+   "area_km2": 439.0,
+   "score": 0.995,
+   "sst_c": 24.39,
+   "chl_mg_m3": 1.751,
+   "confidence": "high",
+   "text": "Z02: 31 km (17 nautical miles) SE of Guaymas, bearing 141°, near 27°42.0'N 110°42.0'W. Sea temperature 24.4°C, chlorophyll 1.75 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 29.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 25.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Guaymas",
+   "state": "Sonora, Mexico",
+   "rank": 2,
+   "zone_id": "Z07",
+   "distance_km": 111.0,
+   "distance_nm": 59.9,
+   "bearing_deg": 300.0,
+   "compass": "WNW",
+   "position": "28°24.9'N 111°53.0'W",
+   "lat": 28.4154,
+   "lon": -111.8827,
+   "area_km2": 654.0,
+   "score": 0.983,
+   "sst_c": 23.36,
+   "chl_mg_m3": 1.459,
+   "confidence": "high",
+   "text": "Z07: 111 km (60 nautical miles) WNW of Guaymas, bearing 300°, near 28°24.9'N 111°53.0'W. Sea temperature 23.4°C, chlorophyll 1.46 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 34.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 28.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   22.0,
+   -115.0
+  ],
+  [
+   31.5,
+   -105.5
+  ]
+ ]
+}

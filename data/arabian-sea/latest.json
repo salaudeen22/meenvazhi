@@ -1,0 +1,988 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Arabian Sea: Pakistan and Oman",
+ "region_id": "arabian-sea",
+ "region_group": "Middle East",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.99,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "4894 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "99% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:18:50+00:00",
+ "harbours": [
+  {
+   "name": "Karachi",
+   "state": "Sindh, Pakistan",
+   "lat": 24.85,
+   "lon": 66.99,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 9.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 11.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:11",
+   "sunset": "2026-12-19T17:46"
+  },
+  {
+   "name": "Gwadar",
+   "state": "Balochistan, Pakistan",
+   "lat": 25.12,
+   "lon": 62.33,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 7.0,
+     "gust_kmh": 12.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 23.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:30",
+   "sunset": "2026-12-19T18:04"
+  },
+  {
+   "name": "Muscat",
+   "state": "Oman",
+   "lat": 23.62,
+   "lon": 58.59,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 38 km/h",
+      "gusts up to 64 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 38.0,
+     "gust_kmh": 64.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:41",
+   "sunset": "2026-12-19T17:23"
+  },
+  {
+   "name": "Sur",
+   "state": "Oman",
+   "lat": 22.57,
+   "lon": 59.53,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 23.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.4 m",
+      "wind up to 45 km/h",
+      "gusts up to 69 km/h"
+     ],
+     "wave_m": 2.4,
+     "wind_kmh": 45.0,
+     "gust_kmh": 69.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:36",
+   "sunset": "2026-12-19T17:21"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [],
+ "authority": null,
+ "build": "202612191518",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 24.99,
+   "lon": 62.17,
+   "area_km2": 561.6002466471272,
+   "score": 1.0,
+   "sst_c": 25.7336607,
+   "chl_mg_m3": 0.98491637,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.4
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 11.0,
+     "gust_kmh": 15.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.5,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 25.189615159865326,
+   "lon": 65.36935199974708,
+   "area_km2": 560.6831151532306,
+   "score": 0.9919650797182301,
+   "sst_c": 25.61816055,
+   "chl_mg_m3": 1.441244,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.982,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.25
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 12.0,
+     "gust_kmh": 17.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 25.200433338465725,
+   "lon": 65.94922523228983,
+   "area_km2": 672.764484722063,
+   "score": 0.9914076981831818,
+   "sst_c": 25.503882888888892,
+   "chl_mg_m3": 1.82124475,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.999,
+    "plankton_front": 0.968,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 12.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 25.099695543292217,
+   "lon": 66.59969554329221,
+   "area_km2": 448.8773294938492,
+   "score": 0.9904769747774678,
+   "sst_c": 25.126660645833333,
+   "chl_mg_m3": 2.968116575,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.992,
+    "plankton_front": 0.986,
+    "plankton_level": 0.926,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 10.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 15.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 25.400254562360633,
+   "lon": 59.299510964986794,
+   "area_km2": 447.77021286599637,
+   "score": 0.9903140352536965,
+   "sst_c": 25.381591020833334,
+   "chl_mg_m3": 2.373086425,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.961,
+    "plankton_level": 0.974,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 11.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 23.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 20.33320237495282,
+   "lon": 58.67955596103221,
+   "area_km2": 813.3831173999649,
+   "score": 0.9745268192852186,
+   "sst_c": 25.934438404761902,
+   "chl_mg_m3": 3.9468573750000004,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.975,
+    "plankton_front": null,
+    "plankton_level": 0.743,
+    "temp_change_c_per_10km": 0.33
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 10.0,
+     "gust_kmh": 16.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 28.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 25.101284679507792,
+   "lon": 64.74733237620931,
+   "area_km2": 673.3159942407736,
+   "score": 0.9730855383593356,
+   "sst_c": 25.878188166666664,
+   "chl_mg_m3": 1.4198140750000001,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.973,
+    "plankton_front": 0.944,
+    "plankton_level": 0.997,
+    "temp_change_c_per_10km": 0.32
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 13.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 33.0,
+     "gust_kmh": 58.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 25.198302721670178,
+   "lon": 63.850478995405936,
+   "area_km2": 672.764484722063,
+   "score": 0.9604383855981687,
+   "sst_c": 24.928049402777777,
+   "chl_mg_m3": 3.118493925,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.987,
+    "plankton_level": 0.775,
+    "temp_change_c_per_10km": 0.42
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 25.049726294783994,
+   "lon": 62.84984431690578,
+   "area_km2": 1010.3858287377623,
+   "score": 0.9508551004787394,
+   "sst_c": 25.560919759259257,
+   "chl_mg_m3": 1.743878,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.805,
+    "plankton_level": 0.999,
+    "temp_change_c_per_10km": 0.3
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 13.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 26.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 25.02000844808793,
+   "lon": 63.46479699599302,
+   "area_km2": 786.0389113940518,
+   "score": 0.9499410482737579,
+   "sst_c": 25.75844629761904,
+   "chl_mg_m3": 1.68081755,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.8,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.39
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 16.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 28.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 23.749644470682544,
+   "lon": 67.40186214382167,
+   "area_km2": 680.559520341359,
+   "score": 0.9432379698278597,
+   "sst_c": 25.27263276388889,
+   "chl_mg_m3": 2.41091085,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.983,
+    "plankton_front": 0.867,
+    "plankton_level": 0.947,
+    "temp_change_c_per_10km": 0.41
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 16.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 24.931415086433795,
+   "lon": 61.63934866608693,
+   "area_km2": 898.9432706427242,
+   "score": 0.9400798830624092,
+   "sst_c": 25.454160583333334,
+   "chl_mg_m3": 2.11047425625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.76,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.44
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 11.0,
+     "gust_kmh": 16.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 24.150640536417455,
+   "lon": 66.95327720380575,
+   "area_km2": 1017.6785606424484,
+   "score": 0.9212647730131278,
+   "sst_c": 25.39054953703704,
+   "chl_mg_m3": 2.1776285,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.9,
+    "plankton_front": 0.94,
+    "plankton_level": 0.938,
+    "temp_change_c_per_10km": 0.26
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 14.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 24.54951581054914,
+   "lon": 66.85124926701641,
+   "area_km2": 1014.4682405555427,
+   "score": 0.910213540909537,
+   "sst_c": 25.012308685185186,
+   "chl_mg_m3": 2.2553775,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.974,
+    "plankton_front": 0.869,
+    "plankton_level": 0.85,
+    "temp_change_c_per_10km": 0.39
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 11.0,
+     "gust_kmh": 17.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 25.40213076549994,
+   "lon": 58.80269769174268,
+   "area_km2": 447.77021286599637,
+   "score": 0.9096404173945775,
+   "sst_c": 25.426244125000004,
+   "chl_mg_m3": 1.0747122999999998,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.986,
+    "plankton_front": 0.663,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.25
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 32.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 44 km/h",
+      "gusts up to 63 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 44.0,
+     "gust_kmh": 63.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Karachi",
+   "state": "Sindh, Pakistan",
+   "rank": 1,
+   "zone_id": "Z04",
+   "distance_km": 48.2,
+   "distance_nm": 26.0,
+   "bearing_deg": 305.0,
+   "compass": "NW",
+   "position": "25°06.0'N 66°36.0'E",
+   "lat": 25.0997,
+   "lon": 66.5997,
+   "area_km2": 449.0,
+   "score": 0.99,
+   "sst_c": 25.13,
+   "chl_mg_m3": 2.968,
+   "confidence": "high",
+   "text": "Z04: 48 km (26 nautical miles) NW of Karachi, bearing 305°, near 25°06.0'N 66°36.0'E. Sea temperature 25.1°C, chlorophyll 2.97 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 10.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 15.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Karachi",
+   "state": "Sindh, Pakistan",
+   "rank": 2,
+   "zone_id": "Z14",
+   "distance_km": 36.2,
+   "distance_nm": 19.6,
+   "bearing_deg": 203.0,
+   "compass": "SSW",
+   "position": "24°33.0'N 66°51.1'E",
+   "lat": 24.5495,
+   "lon": 66.8512,
+   "area_km2": 1014.0,
+   "score": 0.91,
+   "sst_c": 25.01,
+   "chl_mg_m3": 2.255,
+   "confidence": "high",
+   "text": "Z14: 36 km (20 nautical miles) SSW of Karachi, bearing 203°, near 24°33.0'N 66°51.1'E. Sea temperature 25.0°C, chlorophyll 2.25 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 11.0,
+     "gust_kmh": 17.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Karachi",
+   "state": "Sindh, Pakistan",
+   "rank": 3,
+   "zone_id": "Z13",
+   "distance_km": 77.9,
+   "distance_nm": 42.0,
+   "bearing_deg": 183.0,
+   "compass": "S",
+   "position": "24°09.0'N 66°57.2'E",
+   "lat": 24.1506,
+   "lon": 66.9533,
+   "area_km2": 1018.0,
+   "score": 0.921,
+   "sst_c": 25.39,
+   "chl_mg_m3": 2.178,
+   "confidence": "high",
+   "text": "Z13: 78 km (42 nautical miles) S of Karachi, bearing 183°, near 24°09.0'N 66°57.2'E. Sea temperature 25.4°C, chlorophyll 2.18 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 14.0,
+     "gust_kmh": 19.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Gwadar",
+   "state": "Balochistan, Pakistan",
+   "rank": 1,
+   "zone_id": "Z01",
+   "distance_km": 21.6,
+   "distance_nm": 11.7,
+   "bearing_deg": 228.0,
+   "compass": "SW",
+   "position": "24°59.4'N 62°10.2'E",
+   "lat": 24.99,
+   "lon": 62.17,
+   "area_km2": 562.0,
+   "score": 1.0,
+   "sst_c": 25.73,
+   "chl_mg_m3": 0.985,
+   "confidence": "high",
+   "text": "Z01: 22 km (12 nautical miles) SW of Gwadar, bearing 228°, near 24°59.4'N 62°10.2'E. Sea temperature 25.7°C, chlorophyll 0.98 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 11.0,
+     "gust_kmh": 15.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.5,
+     "wind_kmh": 28.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Gwadar",
+   "state": "Balochistan, Pakistan",
+   "rank": 2,
+   "zone_id": "Z09",
+   "distance_km": 52.9,
+   "distance_nm": 28.6,
+   "bearing_deg": 98.0,
+   "compass": "E",
+   "position": "25°03.0'N 62°51.0'E",
+   "lat": 25.0497,
+   "lon": 62.8498,
+   "area_km2": 1010.0,
+   "score": 0.951,
+   "sst_c": 25.56,
+   "chl_mg_m3": 1.744,
+   "confidence": "high",
+   "text": "Z09: 53 km (29 nautical miles) E of Gwadar, bearing 98°, near 25°03.0'N 62°51.0'E. Sea temperature 25.6°C, chlorophyll 1.74 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 13.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 26.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "harbour": "Gwadar",
+   "state": "Balochistan, Pakistan",
+   "rank": 3,
+   "zone_id": "Z12",
+   "distance_km": 72.7,
+   "distance_nm": 39.2,
+   "bearing_deg": 253.0,
+   "compass": "WSW",
+   "position": "24°55.9'N 61°38.4'E",
+   "lat": 24.9314,
+   "lon": 61.6393,
+   "area_km2": 899.0,
+   "score": 0.94,
+   "sst_c": 25.45,
+   "chl_mg_m3": 2.11,
+   "confidence": "high",
+   "text": "Z12: 73 km (39 nautical miles) WSW of Gwadar, bearing 253°, near 24°55.9'N 61°38.4'E. Sea temperature 25.4°C, chlorophyll 2.11 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 11.0,
+     "gust_kmh": 16.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 1.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   20.0,
+   57.0
+  ],
+  [
+   25.5,
+   67.5
+  ]
+ ]
+}

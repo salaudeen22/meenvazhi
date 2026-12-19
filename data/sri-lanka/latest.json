@@ -1,0 +1,857 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Sri Lanka",
+ "region_id": "sri-lanka",
+ "region_group": "South Asia",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.718,
+ "zones_count": 11,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "1449 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "72% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:17:30+00:00",
+ "harbours": [
+  {
+   "name": "Negombo",
+   "state": "Western, Sri Lanka",
+   "lat": 7.21,
+   "lon": 79.83,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 22.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 21.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:16",
+   "sunset": "2026-12-19T17:58"
+  },
+  {
+   "name": "Beruwala",
+   "state": "Western, Sri Lanka",
+   "lat": 6.47,
+   "lon": 79.98,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 6.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 17.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 9.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:14",
+   "sunset": "2026-12-19T17:59"
+  },
+  {
+   "name": "Galle",
+   "state": "Southern, Sri Lanka",
+   "lat": 6.03,
+   "lon": 80.22,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 11.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 24.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 8.0,
+     "gust_kmh": 18.0,
+     "rain_mm": 18.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:12",
+   "sunset": "2026-12-19T17:59"
+  },
+  {
+   "name": "Trincomalee",
+   "state": "Eastern, Sri Lanka",
+   "lat": 8.57,
+   "lon": 81.23,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 26.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 23.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 3.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:13",
+   "sunset": "2026-12-19T17:51"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "119"
+  }
+ ],
+ "authority": {
+  "name": "NARA",
+  "url": "https://www.nara.ac.lk"
+ },
+ "build": "202612191517",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 9.58130285959475,
+   "lon": 80.135074916994,
+   "area_km2": 855.3556369074381,
+   "score": 0.9466950016911768,
+   "sst_c": 28.06412103968254,
+   "chl_mg_m3": 3.31974255,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.937,
+    "plankton_front": 0.956,
+    "plankton_level": 0.815,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 25.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 5.898499116052688,
+   "lon": 81.04607471172957,
+   "area_km2": 739.5896557088757,
+   "score": 0.939604295625207,
+   "sst_c": 28.298327277777776,
+   "chl_mg_m3": null,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.94,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 32 km/h",
+      "heavy rain 32 mm"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 32.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 32.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 20.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 9.001072549898844,
+   "lon": 78.64855805546378,
+   "area_km2": 734.3741941794249,
+   "score": 0.9315018960770033,
+   "sst_c": 27.947355125,
+   "chl_mg_m3": 0.58034054875,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.949,
+    "plankton_front": 0.735,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 33.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 9.051866799328163,
+   "lon": 81.24726175659085,
+   "area_km2": 1101.4079189250785,
+   "score": 0.9209720981243356,
+   "sst_c": 28.138697592592592,
+   "chl_mg_m3": 0.2853063875,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.969,
+    "plankton_front": 0.123,
+    "plankton_level": 0.866,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 8.850987716889358,
+   "lon": 79.04439321638931,
+   "area_km2": 1102.0135782318898,
+   "score": 0.9036760861061229,
+   "sst_c": 28.140827342592594,
+   "chl_mg_m3": 0.457090825,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.904,
+    "plankton_front": null,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 40.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 34.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 8.35284145975596,
+   "lon": 79.70564308643478,
+   "area_km2": 735.6459764165024,
+   "score": 0.8728160290463535,
+   "sst_c": 28.54513273611111,
+   "chl_mg_m3": 1.567318,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.865,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.2,
+     "wind_kmh": 24.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 10.101705454979404,
+   "lon": 79.39518019267511,
+   "area_km2": 488.0039581616497,
+   "score": 0.8616726503017282,
+   "sst_c": 27.633535499999997,
+   "chl_mg_m3": 1.4643879000000002,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.895,
+    "plankton_front": 0.636,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 29.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 8.947893382572602,
+   "lon": 79.44905296513497,
+   "area_km2": 1101.7124265820419,
+   "score": 0.8578290695453054,
+   "sst_c": 28.08508651851852,
+   "chl_mg_m3": 0.9775119,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.973,
+    "plankton_front": 0.48,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.13
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.2,
+     "wind_kmh": 39.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.1,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 8.572323947781959,
+   "lon": 81.40878329600739,
+   "area_km2": 612.6884001518098,
+   "score": 0.8435166840578544,
+   "sst_c": 28.054160583333335,
+   "chl_mg_m3": 0.40702394,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.863,
+    "plankton_front": 0.584,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.11
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 27.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 5.653850669145152,
+   "lon": 81.45581195420796,
+   "area_km2": 1109.8734447443933,
+   "score": 0.8114234148578575,
+   "sst_c": 28.31434575925926,
+   "chl_mg_m3": null,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.811,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.1
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.3 m",
+      "wind up to 44 km/h",
+      "heavy rain 37 mm"
+     ],
+     "wave_m": 2.3,
+     "wind_kmh": 44.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 37.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 43 km/h",
+      "heavy rain 39 mm"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 43.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 39.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 5.664336223689463,
+   "lon": 79.67551462747893,
+   "area_km2": 863.2135454464184,
+   "score": 0.8620072361189652,
+   "sst_c": 28.718922416666665,
+   "chl_mg_m3": 0.27738881,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.884,
+    "plankton_front": 0.374,
+    "plankton_level": 0.933,
+    "temp_change_c_per_10km": 0.12
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 37.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 20.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 30.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 14.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Beruwala",
+   "state": "Western, Sri Lanka",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 95.7,
+   "distance_nm": 51.7,
+   "bearing_deg": 201.0,
+   "compass": "SSW",
+   "position": "5°39.9'N 79°40.5'E",
+   "lat": 5.6643,
+   "lon": 79.6755,
+   "area_km2": 863.0,
+   "score": 0.862,
+   "sst_c": 28.72,
+   "chl_mg_m3": 0.277,
+   "confidence": "medium",
+   "text": "Z11: 96 km (52 nautical miles) SSW of Beruwala, bearing 201°, near 5°39.9'N 79°40.5'E. Sea temperature 28.7°C, chlorophyll 0.28 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 37.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 20.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 30.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 14.0
+    }
+   ]
+  },
+  {
+   "harbour": "Galle",
+   "state": "Southern, Sri Lanka",
+   "rank": 1,
+   "zone_id": "Z11",
+   "distance_km": 72.7,
+   "distance_nm": 39.2,
+   "bearing_deg": 236.0,
+   "compass": "SW",
+   "position": "5°39.9'N 79°40.5'E",
+   "lat": 5.6643,
+   "lon": 79.6755,
+   "area_km2": 863.0,
+   "score": 0.862,
+   "sst_c": 28.72,
+   "chl_mg_m3": 0.277,
+   "confidence": "medium",
+   "text": "Z11: 73 km (39 nautical miles) SW of Galle, bearing 236°, near 5°39.9'N 79°40.5'E. Sea temperature 28.7°C, chlorophyll 0.28 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 37.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 20.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 30.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 14.0
+    }
+   ]
+  },
+  {
+   "harbour": "Galle",
+   "state": "Southern, Sri Lanka",
+   "rank": 2,
+   "zone_id": "Z02",
+   "distance_km": 92.5,
+   "distance_nm": 50.0,
+   "bearing_deg": 99.0,
+   "compass": "E",
+   "position": "5°53.9'N 81°02.8'E",
+   "lat": 5.8985,
+   "lon": 81.0461,
+   "area_km2": 740.0,
+   "score": 0.94,
+   "sst_c": 28.3,
+   "chl_mg_m3": null,
+   "confidence": "medium",
+   "text": "Z02: 92 km (50 nautical miles) E of Galle, bearing 99°, near 5°53.9'N 81°02.8'E. Sea temperature 28.3°C. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 32 km/h",
+      "heavy rain 32 mm"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 32.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 32.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 35.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 20.0
+    }
+   ]
+  },
+  {
+   "harbour": "Trincomalee",
+   "state": "Eastern, Sri Lanka",
+   "rank": 1,
+   "zone_id": "Z09",
+   "distance_km": 19.7,
+   "distance_nm": 10.6,
+   "bearing_deg": 89.0,
+   "compass": "E",
+   "position": "8°34.3'N 81°24.5'E",
+   "lat": 8.5723,
+   "lon": 81.4088,
+   "area_km2": 613.0,
+   "score": 0.844,
+   "sst_c": 28.05,
+   "chl_mg_m3": 0.407,
+   "confidence": "high",
+   "text": "Z09: 20 km (11 nautical miles) E of Trincomalee, bearing 89°, near 8°34.3'N 81°24.5'E. Sea temperature 28.1°C, chlorophyll 0.41 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 29.0,
+     "gust_kmh": 54.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.1,
+     "wind_kmh": 27.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "harbour": "Trincomalee",
+   "state": "Eastern, Sri Lanka",
+   "rank": 2,
+   "zone_id": "Z04",
+   "distance_km": 53.6,
+   "distance_nm": 28.9,
+   "bearing_deg": 2.0,
+   "compass": "N",
+   "position": "9°03.1'N 81°14.8'E",
+   "lat": 9.0519,
+   "lon": 81.2473,
+   "area_km2": 1101.0,
+   "score": 0.921,
+   "sst_c": 28.14,
+   "chl_mg_m3": 0.285,
+   "confidence": "medium",
+   "text": "Z04: 54 km (29 nautical miles) N of Trincomalee, bearing 2°, near 9°03.1'N 81°14.8'E. Sea temperature 28.1°C, chlorophyll 0.28 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 34.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   5.5,
+   78.5
+  ],
+  [
+   10.5,
+   82.5
+  ]
+ ]
+}

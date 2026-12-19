@@ -1,0 +1,1134 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Gulf of Mexico: US coast",
+ "region_id": "gulf-of-mexico",
+ "region_group": "Americas",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.936,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "5708 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "94% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:29:28+00:00",
+ "harbours": [
+  {
+   "name": "Port Isabel",
+   "state": "Texas, USA",
+   "lat": 26.07,
+   "lon": -97.21,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 26.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 11.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 13.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:10",
+   "sunset": "2026-12-19T17:41"
+  },
+  {
+   "name": "Galveston",
+   "state": "Texas, USA",
+   "lat": 29.31,
+   "lon": -94.79,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 18.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 18.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 2.0
+    }
+   ],
+   "sunrise": "2026-12-19T07:08",
+   "sunset": "2026-12-19T17:24"
+  },
+  {
+   "name": "Venice",
+   "state": "Louisiana, USA",
+   "lat": 29.28,
+   "lon": -89.36,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 19.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 13.0,
+     "gust_kmh": 22.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:46",
+   "sunset": "2026-12-19T17:02"
+  },
+  {
+   "name": "Biloxi",
+   "state": "Mississippi, USA",
+   "lat": 30.4,
+   "lon": -88.89,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 17.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 13.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:47",
+   "sunset": "2026-12-19T16:58"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "911"
+  }
+ ],
+ "authority": {
+  "name": "NOAA NWS Marine",
+  "url": "https://www.weather.gov/marine"
+ },
+ "build": "202612191529",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 30.201041536124613,
+   "lon": -87.35208307224923,
+   "area_km2": 642.612740423655,
+   "score": 0.979594342104645,
+   "sst_c": 18.985410736111113,
+   "chl_mg_m3": 1.05411324125,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.902,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 1.17
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 38.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 20.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 29.521031777098056,
+   "lon": -85.36647874173947,
+   "area_km2": 754.8296499740401,
+   "score": 0.9760952526659091,
+   "sst_c": 19.11773205952381,
+   "chl_mg_m3": 1.1670585999999998,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.988,
+    "plankton_level": 0.93,
+    "temp_change_c_per_10km": 1.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 40.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 24.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 27.049785310373377,
+   "lon": -97.14836940420894,
+   "area_km2": 993.2899302035183,
+   "score": 0.972686307516772,
+   "sst_c": 20.44129015740741,
+   "chl_mg_m3": 1.363583775,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.973,
+    "plankton_front": null,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 1.02
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 29.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 24.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 29.850368851942612,
+   "lon": -85.74858344315501,
+   "area_km2": 967.3275323230583,
+   "score": 0.96491425910641,
+   "sst_c": 19.539623601851854,
+   "chl_mg_m3": 0.8086240950000001,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.988,
+    "plankton_front": 0.887,
+    "plankton_level": 0.995,
+    "temp_change_c_per_10km": 1.06
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "wind up to 45 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 45.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 25.0,
+     "gust_kmh": 25.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 28.95323215085738,
+   "lon": -88.95253448684252,
+   "area_km2": 975.9275675220877,
+   "score": 0.9504426542492257,
+   "sst_c": 21.864530953703706,
+   "chl_mg_m3": 1.262040775,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.951,
+    "plankton_front": 0.92,
+    "plankton_level": 0.975,
+    "temp_change_c_per_10km": 1.53
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 35.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 23.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 26.149987661858738,
+   "lon": -96.94966486453072,
+   "area_km2": 1001.1341234649076,
+   "score": 0.948492244926946,
+   "sst_c": 20.962216268518517,
+   "chl_mg_m3": 1.02995545,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.948,
+    "plankton_front": 0.69,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.96
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 33.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 16.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 25.635373513525973,
+   "lon": -97.01949210721159,
+   "area_km2": 782.0599850054814,
+   "score": 0.9458716065393488,
+   "sst_c": 21.226303511904764,
+   "chl_mg_m3": 0.87810487,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.958,
+    "plankton_front": 0.835,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 1.0
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 38.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 17.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 30.122175228295994,
+   "lon": -87.86543982671381,
+   "area_km2": 750.3122570453573,
+   "score": 0.9326538818042808,
+   "sst_c": 17.81654157142857,
+   "chl_mg_m3": 0.994742,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.978,
+    "plankton_front": 0.848,
+    "plankton_level": 0.936,
+    "temp_change_c_per_10km": 1.08
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 29.346781308736904,
+   "lon": -84.95123404283427,
+   "area_km2": 972.1349327338041,
+   "score": 0.9085795447237941,
+   "sst_c": 20.09508646296296,
+   "chl_mg_m3": 2.0169372250000004,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.941,
+    "plankton_front": 0.842,
+    "plankton_level": 0.916,
+    "temp_change_c_per_10km": 1.09
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 42.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 22.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 29.35197802854468,
+   "lon": -88.85766525478236,
+   "area_km2": 972.1349327338041,
+   "score": 0.9062303430642766,
+   "sst_c": 19.773142111111113,
+   "chl_mg_m3": 2.61799695,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.988,
+    "plankton_front": 0.913,
+    "plankton_level": 0.778,
+    "temp_change_c_per_10km": 1.21
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 35.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 23.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 28.553499944152147,
+   "lon": -89.45051525637119,
+   "area_km2": 979.6726369775583,
+   "score": 0.9061348999373428,
+   "sst_c": 22.14999389814815,
+   "chl_mg_m3": 1.85556075,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.858,
+    "plankton_front": 0.9,
+    "plankton_level": 0.984,
+    "temp_change_c_per_10km": 0.93
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 35.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 22.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 27.649477419872664,
+   "lon": -96.94851361905236,
+   "area_km2": 987.9241908265917,
+   "score": 0.897065373172587,
+   "sst_c": 19.234808712962963,
+   "chl_mg_m3": 1.85995375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.588,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 1.08
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 31 km/h"
+     ],
+     "wave_m": 0.6,
+     "wind_kmh": 31.0,
+     "gust_kmh": 33.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "heavy rain 51 mm"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 28.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 51.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 30.224123927447383,
+   "lon": -86.96271314640681,
+   "area_km2": 749.5513452498966,
+   "score": 0.8927357879361206,
+   "sst_c": 20.320589202380955,
+   "chl_mg_m3": 0.5510538,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.981,
+    "plankton_front": 0.704,
+    "plankton_level": 0.918,
+    "temp_change_c_per_10km": 1.25
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 40 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 40.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 20.0,
+     "gust_kmh": 21.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 28.051404018078713,
+   "lon": -96.45061216622958,
+   "area_km2": 984.2868071969482,
+   "score": 0.8900176232781583,
+   "sst_c": 19.358604916666664,
+   "chl_mg_m3": 1.296369425,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.56,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 1.1
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 23.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h",
+      "heavy rain 38 mm"
+     ],
+     "wave_m": 1.4,
+     "wind_kmh": 36.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 38.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 30.057083745796803,
+   "lon": -88.24727645386966,
+   "area_km2": 965.3839250619542,
+   "score": 0.8824808529487415,
+   "sst_c": 17.897493842592596,
+   "chl_mg_m3": 1.2181468,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.937,
+    "plankton_front": 0.673,
+    "plankton_level": 0.975,
+    "temp_change_c_per_10km": 0.96
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Port Isabel",
+   "state": "Texas, USA",
+   "rank": 1,
+   "zone_id": "Z03",
+   "distance_km": 109.1,
+   "distance_nm": 58.9,
+   "bearing_deg": 3.0,
+   "compass": "N",
+   "position": "27°03.0'N 97°08.9'W",
+   "lat": 27.0498,
+   "lon": -97.1484,
+   "area_km2": 993.0,
+   "score": 0.973,
+   "sst_c": 20.44,
+   "chl_mg_m3": 1.364,
+   "confidence": "medium",
+   "text": "Z03: 109 km (59 nautical miles) N of Port Isabel, bearing 3°, near 27°03.0'N 97°08.9'W. Sea temperature 20.4°C, chlorophyll 1.36 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 29.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 24.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 6.0
+    }
+   ]
+  },
+  {
+   "harbour": "Port Isabel",
+   "state": "Texas, USA",
+   "rank": 2,
+   "zone_id": "Z06",
+   "distance_km": 27.5,
+   "distance_nm": 14.8,
+   "bearing_deg": 71.0,
+   "compass": "ENE",
+   "position": "26°09.0'N 96°57.0'W",
+   "lat": 26.15,
+   "lon": -96.9497,
+   "area_km2": 1001.0,
+   "score": 0.948,
+   "sst_c": 20.96,
+   "chl_mg_m3": 1.03,
+   "confidence": "medium",
+   "text": "Z06: 28 km (15 nautical miles) ENE of Port Isabel, bearing 71°, near 26°09.0'N 96°57.0'W. Sea temperature 21.0°C, chlorophyll 1.03 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 33.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 5.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.9,
+     "wind_kmh": 21.0,
+     "gust_kmh": 32.0,
+     "rain_mm": 16.0
+    }
+   ]
+  },
+  {
+   "harbour": "Port Isabel",
+   "state": "Texas, USA",
+   "rank": 3,
+   "zone_id": "Z07",
+   "distance_km": 52.0,
+   "distance_nm": 28.1,
+   "bearing_deg": 158.0,
+   "compass": "SSE",
+   "position": "25°38.1'N 97°01.2'W",
+   "lat": 25.6354,
+   "lon": -97.0195,
+   "area_km2": 782.0,
+   "score": 0.946,
+   "sst_c": 21.23,
+   "chl_mg_m3": 0.878,
+   "confidence": "high",
+   "text": "Z07: 52 km (28 nautical miles) SSE of Port Isabel, bearing 158°, near 25°38.1'N 97°01.2'W. Sea temperature 21.2°C, chlorophyll 0.88 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 38.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.0,
+     "wind_kmh": 17.0,
+     "gust_kmh": 20.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Venice",
+   "state": "Louisiana, USA",
+   "rank": 1,
+   "zone_id": "Z05",
+   "distance_km": 53.7,
+   "distance_nm": 29.0,
+   "bearing_deg": 132.0,
+   "compass": "SE",
+   "position": "28°57.2'N 88°57.2'W",
+   "lat": 28.9532,
+   "lon": -88.9525,
+   "area_km2": 976.0,
+   "score": 0.95,
+   "sst_c": 21.86,
+   "chl_mg_m3": 1.262,
+   "confidence": "high",
+   "text": "Z05: 54 km (29 nautical miles) SE of Venice, bearing 132°, near 28°57.2'N 88°57.2'W. Sea temperature 21.9°C, chlorophyll 1.26 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 35.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 23.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Venice",
+   "state": "Louisiana, USA",
+   "rank": 2,
+   "zone_id": "Z10",
+   "distance_km": 49.4,
+   "distance_nm": 26.7,
+   "bearing_deg": 81.0,
+   "compass": "E",
+   "position": "29°21.1'N 88°51.5'W",
+   "lat": 29.352,
+   "lon": -88.8577,
+   "area_km2": 972.0,
+   "score": 0.906,
+   "sst_c": 19.77,
+   "chl_mg_m3": 2.618,
+   "confidence": "high",
+   "text": "Z10: 49 km (27 nautical miles) E of Venice, bearing 81°, near 29°21.1'N 88°51.5'W. Sea temperature 19.8°C, chlorophyll 2.62 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 35.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 23.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Venice",
+   "state": "Louisiana, USA",
+   "rank": 3,
+   "zone_id": "Z11",
+   "distance_km": 81.3,
+   "distance_nm": 43.9,
+   "bearing_deg": 186.0,
+   "compass": "S",
+   "position": "28°33.2'N 89°27.0'W",
+   "lat": 28.5535,
+   "lon": -89.4505,
+   "area_km2": 980.0,
+   "score": 0.906,
+   "sst_c": 22.15,
+   "chl_mg_m3": 1.856,
+   "confidence": "high",
+   "text": "Z11: 81 km (44 nautical miles) S of Venice, bearing 186°, near 28°33.2'N 89°27.0'W. Sea temperature 22.1°C, chlorophyll 1.86 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 35.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 22.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Biloxi",
+   "state": "Mississippi, USA",
+   "rank": 1,
+   "zone_id": "Z15",
+   "distance_km": 72.6,
+   "distance_nm": 39.2,
+   "bearing_deg": 122.0,
+   "compass": "ESE",
+   "position": "30°03.4'N 88°14.8'W",
+   "lat": 30.0571,
+   "lon": -88.2473,
+   "area_km2": 965.0,
+   "score": 0.882,
+   "sst_c": 17.9,
+   "chl_mg_m3": 1.218,
+   "confidence": "high",
+   "text": "Z15: 73 km (39 nautical miles) ESE of Biloxi, bearing 122°, near 30°03.4'N 88°14.8'W. Sea temperature 17.9°C, chlorophyll 1.22 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Biloxi",
+   "state": "Mississippi, USA",
+   "rank": 2,
+   "zone_id": "Z08",
+   "distance_km": 103.1,
+   "distance_nm": 55.7,
+   "bearing_deg": 107.0,
+   "compass": "ESE",
+   "position": "30°07.3'N 87°51.9'W",
+   "lat": 30.1222,
+   "lon": -87.8654,
+   "area_km2": 750.0,
+   "score": 0.933,
+   "sst_c": 17.82,
+   "chl_mg_m3": 0.995,
+   "confidence": "high",
+   "text": "Z08: 103 km (56 nautical miles) ESE of Biloxi, bearing 107°, near 30°07.3'N 87°51.9'W. Sea temperature 17.8°C, chlorophyll 0.99 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 23.0,
+     "gust_kmh": 23.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Biloxi",
+   "state": "Mississippi, USA",
+   "rank": 3,
+   "zone_id": "Z10",
+   "distance_km": 116.6,
+   "distance_nm": 62.9,
+   "bearing_deg": 178.0,
+   "compass": "S",
+   "position": "29°21.1'N 88°51.5'W",
+   "lat": 29.352,
+   "lon": -88.8577,
+   "area_km2": 972.0,
+   "score": 0.906,
+   "sst_c": 19.77,
+   "chl_mg_m3": 2.618,
+   "confidence": "high",
+   "text": "Z10: 117 km (63 nautical miles) S of Biloxi, bearing 178°, near 29°21.1'N 88°51.5'W. Sea temperature 19.8°C, chlorophyll 2.62 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 0.9,
+     "wind_kmh": 35.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 23.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   25.5,
+   -98.0
+  ],
+  [
+   30.5,
+   -84.0
+  ]
+ ]
+}

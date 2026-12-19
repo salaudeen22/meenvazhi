@@ -1,0 +1,1185 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Chile: central",
+ "region_id": "chile-central",
+ "region_group": "Americas",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-15",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.789,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "3122 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-15 is 4 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "79% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:26:24+00:00",
+ "harbours": [
+  {
+   "name": "Valparaiso",
+   "state": "Chile",
+   "lat": -33.03,
+   "lon": -71.63,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 24.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.5,
+     "wind_kmh": 25.0,
+     "gust_kmh": 57.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:33",
+   "sunset": "2026-12-19T20:53"
+  },
+  {
+   "name": "San Antonio",
+   "state": "Chile",
+   "lat": -33.59,
+   "lon": -71.62,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.5 m"
+     ],
+     "wave_m": 1.5,
+     "wind_kmh": 23.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.4,
+     "wind_kmh": 18.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:32",
+   "sunset": "2026-12-19T20:55"
+  },
+  {
+   "name": "Talcahuano",
+   "state": "Biobio, Chile",
+   "lat": -36.72,
+   "lon": -73.11,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 22.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 1.3,
+     "wind_kmh": 15.0,
+     "gust_kmh": 36.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:29",
+   "sunset": "2026-12-19T21:10"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Maritime emergency (Armada)",
+   "number": "137"
+  }
+ ],
+ "authority": {
+  "name": "SHOA",
+  "url": "https://www.shoa.cl"
+ },
+ "build": "202612191526",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": -34.449999999999996,
+   "lon": -72.2,
+   "area_km2": 613.1280024506874,
+   "score": 1.0,
+   "sst_c": 18.942077138888894,
+   "chl_mg_m3": 0.781928675,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.48
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 37.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 35 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 35.0,
+     "gust_kmh": 45.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": -34.04999999999999,
+   "lon": -72.1,
+   "area_km2": 616.0494061372842,
+   "score": 1.0,
+   "sst_c": 18.661382805555558,
+   "chl_mg_m3": 0.6914901475,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.54
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 25.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 20.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": -32.04999999999999,
+   "lon": -71.7,
+   "area_km2": 630.203247546844,
+   "score": 1.0,
+   "sst_c": 19.20888273611111,
+   "chl_mg_m3": null,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": null,
+    "temp_change_c_per_10km": 0.36
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 37.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": -30.43,
+   "lon": -71.80999999999999,
+   "area_km2": 534.2549113751347,
+   "score": 1.0,
+   "sst_c": 19.322827366666665,
+   "chl_mg_m3": 0.5427475900000001,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": null,
+    "plankton_level": 0.984,
+    "temp_change_c_per_10km": 0.36
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.1 m",
+      "wind up to 49 km/h",
+      "gusts up to 64 km/h"
+     ],
+     "wave_m": 2.1,
+     "wind_kmh": 49.0,
+     "gust_kmh": 64.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 50 km/h",
+      "gusts up to 66 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 50.0,
+     "gust_kmh": 66.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": -34.84865883351382,
+   "lon": -72.30067058324309,
+   "area_km2": 610.1767157702456,
+   "score": 0.9867658274254462,
+   "sst_c": 18.790966041666668,
+   "chl_mg_m3": 0.8371805625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.971,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.35
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.6 m",
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.6,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": -35.3311234275393,
+   "lon": -72.61084257065447,
+   "area_km2": 505.4966895308091,
+   "score": 0.9861516263133818,
+   "sst_c": 18.291160400000003,
+   "chl_mg_m3": 0.77018076,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.945,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.49
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 41 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 41.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 33.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": -36.035720574344005,
+   "lon": -72.97492872005536,
+   "area_km2": 701.463067403009,
+   "score": 0.9514766696564819,
+   "sst_c": 18.381303464285715,
+   "chl_mg_m3": 0.35109321,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.978,
+    "plankton_front": 0.902,
+    "plankton_level": 0.953,
+    "temp_change_c_per_10km": 0.39
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": -30.861508184330418,
+   "lon": -71.8838882494828,
+   "area_km2": 744.6051198917088,
+   "score": 0.9467796832574236,
+   "sst_c": 19.091541666666664,
+   "chl_mg_m3": 0.22325804,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.947,
+    "plankton_front": null,
+    "plankton_level": 0.731,
+    "temp_change_c_per_10km": 0.28
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m",
+      "wind up to 42 km/h"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 42.0,
+     "gust_kmh": 55.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "danger",
+     "reasons": [
+      "waves up to 2.2 m",
+      "wind up to 46 km/h",
+      "gusts up to 60 km/h"
+     ],
+     "wave_m": 2.2,
+     "wind_kmh": 46.0,
+     "gust_kmh": 60.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": -33.25529702506661,
+   "lon": -71.80067682279383,
+   "area_km2": 621.8019964519616,
+   "score": 0.9354733272724823,
+   "sst_c": 19.112077305555555,
+   "chl_mg_m3": 0.39253135,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.954,
+    "plankton_front": 0.752,
+    "plankton_level": 0.959,
+    "temp_change_c_per_10km": 0.31
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 22.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 20.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": -36.749103675365966,
+   "lon": -73.7474326987416,
+   "area_km2": 893.6317137003023,
+   "score": 0.9092256742475485,
+   "sst_c": 18.22841982407407,
+   "chl_mg_m3": 0.36413409,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.909,
+    "plankton_front": null,
+    "plankton_level": 0.982,
+    "temp_change_c_per_10km": 0.26
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 24.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": -35.65529100036636,
+   "lon": -72.94255039531487,
+   "area_km2": 906.2776053652026,
+   "score": 0.8966538829725498,
+   "sst_c": 18.596753157407406,
+   "chl_mg_m3": 0.28362042,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.981,
+    "plankton_front": 0.685,
+    "plankton_level": 0.947,
+    "temp_change_c_per_10km": 0.3
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": -36.054451109166116,
+   "lon": -74.04422745417492,
+   "area_km2": 901.7175051322243,
+   "score": 0.8805640000655862,
+   "sst_c": 18.531012472222226,
+   "chl_mg_m3": 0.252496195,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.931,
+    "plankton_front": 0.095,
+    "plankton_level": 0.865,
+    "temp_change_c_per_10km": 0.29
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 21.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": -33.63288551869369,
+   "lon": -71.8669233514257,
+   "area_km2": 722.3373799288947,
+   "score": 0.8617738364230133,
+   "sst_c": 19.305231964285714,
+   "chl_mg_m3": 0.39124602,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.833,
+    "plankton_front": 0.856,
+    "plankton_level": 0.989,
+    "temp_change_c_per_10km": 0.29
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 39.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": -36.849466303117055,
+   "lon": -74.14853905546737,
+   "area_km2": 892.4656837439056,
+   "score": 0.8602697133734346,
+   "sst_c": 18.110827342592593,
+   "chl_mg_m3": 0.319725,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.998,
+    "plankton_front": 0.469,
+    "plankton_level": 0.979,
+    "temp_change_c_per_10km": 0.32
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": -35.545859628354584,
+   "lon": -73.96393312203516,
+   "area_km2": 907.4107373873665,
+   "score": 0.8427593767082491,
+   "sst_c": 18.755827250000003,
+   "chl_mg_m3": 0.18699555,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 0.984,
+    "plankton_front": 0.119,
+    "plankton_level": 0.592,
+    "temp_change_c_per_10km": 0.33
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 24.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Valparaiso",
+   "state": "Chile",
+   "rank": 1,
+   "zone_id": "Z09",
+   "distance_km": 29.7,
+   "distance_nm": 16.0,
+   "bearing_deg": 212.0,
+   "compass": "SSW",
+   "position": "33°15.3'S 71°48.0'W",
+   "lat": -33.2553,
+   "lon": -71.8007,
+   "area_km2": 622.0,
+   "score": 0.935,
+   "sst_c": 19.11,
+   "chl_mg_m3": 0.393,
+   "confidence": "medium",
+   "text": "Z09: 30 km (16 nautical miles) SSW of Valparaiso, bearing 212°, near 33°15.3'S 71°48.0'W. Sea temperature 19.1°C, chlorophyll 0.39 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 22.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 20.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Valparaiso",
+   "state": "Chile",
+   "rank": 2,
+   "zone_id": "Z13",
+   "distance_km": 70.6,
+   "distance_nm": 38.1,
+   "bearing_deg": 198.0,
+   "compass": "SSW",
+   "position": "33°38.0'S 71°52.0'W",
+   "lat": -33.6329,
+   "lon": -71.8669,
+   "area_km2": 722.0,
+   "score": 0.862,
+   "sst_c": 19.31,
+   "chl_mg_m3": 0.391,
+   "confidence": "high",
+   "text": "Z13: 71 km (38 nautical miles) SSW of Valparaiso, bearing 198°, near 33°38.0'S 71°52.0'W. Sea temperature 19.3°C, chlorophyll 0.39 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 39.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Valparaiso",
+   "state": "Chile",
+   "rank": 3,
+   "zone_id": "Z03",
+   "distance_km": 109.2,
+   "distance_nm": 58.9,
+   "bearing_deg": 357.0,
+   "compass": "N",
+   "position": "32°03.0'S 71°42.0'W",
+   "lat": -32.05,
+   "lon": -71.7,
+   "area_km2": 630.0,
+   "score": 1.0,
+   "sst_c": 19.21,
+   "chl_mg_m3": null,
+   "confidence": "medium",
+   "text": "Z03: 109 km (59 nautical miles) N of Valparaiso, bearing 357°, near 32°03.0'S 71°42.0'W. Sea temperature 19.2°C. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m",
+      "wind up to 37 km/h"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 37.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "San Antonio",
+   "state": "Chile",
+   "rank": 1,
+   "zone_id": "Z09",
+   "distance_km": 40.8,
+   "distance_nm": 22.0,
+   "bearing_deg": 336.0,
+   "compass": "NNW",
+   "position": "33°15.3'S 71°48.0'W",
+   "lat": -33.2553,
+   "lon": -71.8007,
+   "area_km2": 622.0,
+   "score": 0.935,
+   "sst_c": 19.11,
+   "chl_mg_m3": 0.393,
+   "confidence": "medium",
+   "text": "Z09: 41 km (22 nautical miles) NNW of San Antonio, bearing 336°, near 33°15.3'S 71°48.0'W. Sea temperature 19.1°C, chlorophyll 0.39 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 22.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 20.0,
+     "gust_kmh": 40.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "San Antonio",
+   "state": "Chile",
+   "rank": 2,
+   "zone_id": "Z13",
+   "distance_km": 23.4,
+   "distance_nm": 12.6,
+   "bearing_deg": 258.0,
+   "compass": "WSW",
+   "position": "33°38.0'S 71°52.0'W",
+   "lat": -33.6329,
+   "lon": -71.8669,
+   "area_km2": 722.0,
+   "score": 0.862,
+   "sst_c": 19.31,
+   "chl_mg_m3": 0.391,
+   "confidence": "high",
+   "text": "Z13: 23 km (13 nautical miles) WSW of San Antonio, bearing 258°, near 33°38.0'S 71°52.0'W. Sea temperature 19.3°C, chlorophyll 0.39 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 39.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 39 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 39.0,
+     "gust_kmh": 50.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "San Antonio",
+   "state": "Chile",
+   "rank": 3,
+   "zone_id": "Z02",
+   "distance_km": 67.7,
+   "distance_nm": 36.6,
+   "bearing_deg": 221.0,
+   "compass": "SW",
+   "position": "34°03.0'S 72°06.0'W",
+   "lat": -34.05,
+   "lon": -72.1,
+   "area_km2": 616.0,
+   "score": 1.0,
+   "sst_c": 18.66,
+   "chl_mg_m3": 0.691,
+   "confidence": "high",
+   "text": "Z02: 68 km (37 nautical miles) SW of San Antonio, bearing 221°, near 34°03.0'S 72°06.0'W. Sea temperature 18.7°C, chlorophyll 0.69 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 25.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 20.0,
+     "gust_kmh": 42.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Talcahuano",
+   "state": "Biobio, Chile",
+   "rank": 1,
+   "zone_id": "Z10",
+   "distance_km": 56.9,
+   "distance_nm": 30.7,
+   "bearing_deg": 267.0,
+   "compass": "W",
+   "position": "36°44.9'S 73°44.8'W",
+   "lat": -36.7491,
+   "lon": -73.7474,
+   "area_km2": 894.0,
+   "score": 0.909,
+   "sst_c": 18.23,
+   "chl_mg_m3": 0.364,
+   "confidence": "medium",
+   "text": "Z10: 57 km (31 nautical miles) W of Talcahuano, bearing 267°, near 36°44.9'S 73°44.8'W. Sea temperature 18.2°C, chlorophyll 0.36 mg/m³. Confidence: medium.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.9 m"
+     ],
+     "wave_m": 1.9,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 24.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Talcahuano",
+   "state": "Biobio, Chile",
+   "rank": 2,
+   "zone_id": "Z07",
+   "distance_km": 77.0,
+   "distance_nm": 41.6,
+   "bearing_deg": 9.0,
+   "compass": "N",
+   "position": "36°02.1'S 72°58.5'W",
+   "lat": -36.0357,
+   "lon": -72.9749,
+   "area_km2": 701.0,
+   "score": 0.951,
+   "sst_c": 18.38,
+   "chl_mg_m3": 0.351,
+   "confidence": "high",
+   "text": "Z07: 77 km (42 nautical miles) N of Talcahuano, bearing 9°, near 36°02.1'S 72°58.5'W. Sea temperature 18.4°C, chlorophyll 0.35 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.7 m",
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 1.7,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 1.8 m"
+     ],
+     "wave_m": 1.8,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Talcahuano",
+   "state": "Biobio, Chile",
+   "rank": 3,
+   "zone_id": "Z14",
+   "distance_km": 93.6,
+   "distance_nm": 50.5,
+   "bearing_deg": 261.0,
+   "compass": "W",
+   "position": "36°51.0'S 74°08.9'W",
+   "lat": -36.8495,
+   "lon": -74.1485,
+   "area_km2": 892.0,
+   "score": 0.86,
+   "sst_c": 18.11,
+   "chl_mg_m3": 0.32,
+   "confidence": "high",
+   "text": "Z14: 94 km (50 nautical miles) W of Talcahuano, bearing 261°, near 36°51.0'S 74°08.9'W. Sea temperature 18.1°C, chlorophyll 0.32 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 20.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "waves up to 2.0 m"
+     ],
+     "wave_m": 2.0,
+     "wind_kmh": 29.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   -38.0,
+   -76.0
+  ],
+  [
+   -30.0,
+   -71.0
+  ]
+ ]
+}

@@ -1,0 +1,959 @@
+{
+ "run_date": "2026-12-19",
+ "region": "Philippines",
+ "region_id": "philippines",
+ "region_group": "Southeast Asia",
+ "sst_date": "2026-12-17",
+ "chl_last_date": "2026-12-16",
+ "chl_composite_days": 8,
+ "chl_coverage": 0.964,
+ "zones_count": 15,
+ "publishable": true,
+ "quality": [
+  {
+   "name": "sst_present",
+   "passed": true,
+   "severity": "error",
+   "detail": "7777 sea cells with SST"
+  },
+  {
+   "name": "sst_fresh",
+   "passed": true,
+   "severity": "error",
+   "detail": "latest SST 2026-12-17 is 2 day(s) old (limit 4)"
+  },
+  {
+   "name": "chl_fresh",
+   "passed": true,
+   "severity": "warn",
+   "detail": "latest chlorophyll 2026-12-16 is 3 day(s) old (limit 5)"
+  },
+  {
+   "name": "chl_coverage",
+   "passed": true,
+   "severity": "warn",
+   "detail": "96% of sea cells have chlorophyll after compositing (cloud gaps; need >= 25%)"
+  },
+  {
+   "name": "sst_range",
+   "passed": true,
+   "severity": "error",
+   "detail": "0 SST cells outside -2.5-36.0 degC"
+  },
+  {
+   "name": "chl_range",
+   "passed": true,
+   "severity": "warn",
+   "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
+  }
+ ],
+ "created_at": "2026-12-19T15:20:36+00:00",
+ "harbours": [
+  {
+   "name": "Navotas (Manila)",
+   "state": "Metro Manila, Philippines",
+   "lat": 14.66,
+   "lon": 120.94,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.0,
+     "wind_kmh": 14.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.0,
+     "wind_kmh": 14.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 0.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:15",
+   "sunset": "2026-12-19T17:30"
+  },
+  {
+   "name": "Iloilo",
+   "state": "Western Visayas, Philippines",
+   "lat": 10.69,
+   "lon": 122.57,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 24.0,
+     "gust_kmh": 52.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 25.0,
+     "gust_kmh": 53.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T06:01",
+   "sunset": "2026-12-19T17:31"
+  },
+  {
+   "name": "Zamboanga",
+   "state": "Mindanao, Philippines",
+   "lat": 6.91,
+   "lon": 122.07,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 14.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 11.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 1.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:56",
+   "sunset": "2026-12-19T17:40"
+  },
+  {
+   "name": "General Santos",
+   "state": "Mindanao, Philippines",
+   "lat": 6.11,
+   "lon": 125.17,
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": null,
+     "wind_kmh": 19.0,
+     "gust_kmh": 47.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": null,
+     "wind_kmh": 17.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 2.0
+    }
+   ],
+   "sunrise": "2026-12-19T05:43",
+   "sunset": "2026-12-19T17:29"
+  }
+ ],
+ "fishing_ban": null,
+ "emergency": [
+  {
+   "label": "Emergency",
+   "number": "911"
+  }
+ ],
+ "authority": {
+  "name": "PAGASA",
+  "url": "https://www.pagasa.dost.gov.ph"
+ },
+ "build": "202612191520",
+ "zones": [
+  {
+   "zone_id": "Z01",
+   "lat": 8.609904841321617,
+   "lon": 123.23002237936821,
+   "area_km2": 612.6240893403643,
+   "score": 0.9976266790924946,
+   "sst_c": 27.0244939,
+   "chl_mg_m3": 1.1329888,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.976,
+    "plankton_level": 0.981,
+    "temp_change_c_per_10km": 0.4
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 1.0,
+     "wind_kmh": 34.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z02",
+   "lat": 10.20814573695935,
+   "lon": 124.46813786483443,
+   "area_km2": 609.7952237025186,
+   "score": 0.9398135543974524,
+   "sst_c": 28.727827183333336,
+   "chl_mg_m3": 0.9699337349999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.899,
+    "plankton_front": 0.942,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.18
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 24.0,
+     "gust_kmh": 37.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z03",
+   "lat": 5.156357757066586,
+   "lon": 120.1503167747053,
+   "area_km2": 1110.789375089052,
+   "score": 0.936686043793451,
+   "sst_c": 29.465765567901233,
+   "chl_mg_m3": 1.3358507625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.878,
+    "plankton_front": 0.972,
+    "plankton_level": 0.894,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 14.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 3.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 11.0,
+     "gust_kmh": 27.0,
+     "rain_mm": 7.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z04",
+   "lat": 12.192758939736095,
+   "lon": 121.03082518930697,
+   "area_km2": 605.6364697502743,
+   "score": 0.9354768908414783,
+   "sst_c": 28.859160483333334,
+   "chl_mg_m3": 0.33084687375,
+   "confidence": "medium",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.806,
+    "plankton_level": 0.691,
+    "temp_change_c_per_10km": 0.31
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 20.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 27.0,
+     "gust_kmh": 56.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z05",
+   "lat": 6.149272347323237,
+   "lon": 118.10028528443618,
+   "area_km2": 739.2486621599114,
+   "score": 0.9174515592360795,
+   "sst_c": 29.82763279166667,
+   "chl_mg_m3": 1.12390091,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.856,
+    "plankton_front": 0.928,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.8,
+     "wind_kmh": 26.0,
+     "gust_kmh": 34.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 21.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 5.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z06",
+   "lat": 12.939984527819052,
+   "lon": 123.23611529464367,
+   "area_km2": 966.2044021679246,
+   "score": 0.915644223945719,
+   "sst_c": 27.68957721875,
+   "chl_mg_m3": 0.68639578,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.55,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.29
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 20.0,
+     "gust_kmh": 48.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.2,
+     "wind_kmh": 20.0,
+     "gust_kmh": 44.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z07",
+   "lat": 13.482729302551023,
+   "lon": 121.14803739002947,
+   "area_km2": 361.51750313396076,
+   "score": 0.913141816999031,
+   "sst_c": 27.968882833333335,
+   "chl_mg_m3": 0.9428236499999999,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.849,
+    "plankton_front": 1.0,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.16
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 13.0,
+     "gust_kmh": 24.0,
+     "rain_mm": 13.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.4,
+     "wind_kmh": 10.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 4.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z08",
+   "lat": 14.301905401107634,
+   "lon": 120.45070179774692,
+   "area_km2": 720.4905815434803,
+   "score": 0.9075684838586914,
+   "sst_c": 28.24402173611111,
+   "chl_mg_m3": 0.35055869749999996,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.933,
+    "plankton_front": 0.791,
+    "plankton_level": 0.967,
+    "temp_change_c_per_10km": 0.2
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 29.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z09",
+   "lat": 5.103897333845316,
+   "lon": 120.54818503540261,
+   "area_km2": 740.5846811352453,
+   "score": 0.8979823640792951,
+   "sst_c": 29.37957719444444,
+   "chl_mg_m3": 0.262430925625,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.911,
+    "plankton_level": 0.734,
+    "temp_change_c_per_10km": 0.36
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 22.0,
+     "gust_kmh": 30.0,
+     "rain_mm": 4.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 19.0,
+     "gust_kmh": 26.0,
+     "rain_mm": 2.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z10",
+   "lat": 6.302506686046925,
+   "lon": 121.95125753514805,
+   "area_km2": 739.0380605975155,
+   "score": 0.8944607842427931,
+   "sst_c": 29.03318840277778,
+   "chl_mg_m3": 0.5575013375,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.998,
+    "plankton_front": 0.467,
+    "plankton_level": 0.947,
+    "temp_change_c_per_10km": 0.27
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 9.0,
+     "gust_kmh": 14.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z11",
+   "lat": 9.672746947350372,
+   "lon": 118.79009292170582,
+   "area_km2": 610.8029452046853,
+   "score": 0.9678899409454612,
+   "sst_c": 28.94082721666667,
+   "chl_mg_m3": 0.31314622000000003,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.977,
+    "plankton_front": 0.988,
+    "plankton_level": 0.733,
+    "temp_change_c_per_10km": 0.24
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 15.0,
+     "gust_kmh": 35.0,
+     "rain_mm": 1.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 16.0,
+     "gust_kmh": 38.0,
+     "rain_mm": 1.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z12",
+   "lat": 10.191290099636381,
+   "lon": 119.46250718320151,
+   "area_km2": 609.8335242380733,
+   "score": 0.8861039269925097,
+   "sst_c": 28.839160616666664,
+   "chl_mg_m3": 0.37122807,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.938,
+    "plankton_front": 0.656,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.19
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 32 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 32.0,
+     "gust_kmh": 41.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 30 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 30.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 5.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z13",
+   "lat": 10.344399365330846,
+   "lon": 122.69697866153571,
+   "area_km2": 731.4295724861018,
+   "score": 0.8828876380846533,
+   "sst_c": 28.27013285185185,
+   "chl_mg_m3": 2.664511075,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.939,
+    "plankton_front": 0.651,
+    "plankton_level": 0.906,
+    "temp_change_c_per_10km": 0.21
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.5,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 38.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z14",
+   "lat": 6.799102107255799,
+   "lon": 122.14951253055297,
+   "area_km2": 738.2979173615762,
+   "score": 0.8658342124252618,
+   "sst_c": 29.285549458333332,
+   "chl_mg_m3": 1.254592405,
+   "confidence": "high",
+   "why": {
+    "temp_front": 1.0,
+    "plankton_front": 0.356,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.29
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 13.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 11.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "zone_id": "Z15",
+   "lat": 13.650818920311314,
+   "lon": 120.64513775887042,
+   "area_km2": 1083.7907498556365,
+   "score": 0.8602092550662299,
+   "sst_c": 27.858234537037035,
+   "chl_mg_m3": 0.44843073250000004,
+   "confidence": "high",
+   "why": {
+    "temp_front": 0.887,
+    "plankton_front": 0.623,
+    "plankton_level": 1.0,
+    "temp_change_c_per_10km": 0.19
+   },
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "advisories": [
+  {
+   "harbour": "Navotas (Manila)",
+   "state": "Metro Manila, Philippines",
+   "rank": 1,
+   "zone_id": "Z08",
+   "distance_km": 66.0,
+   "distance_nm": 35.7,
+   "bearing_deg": 233.0,
+   "compass": "SW",
+   "position": "14°18.1'N 120°27.0'E",
+   "lat": 14.3019,
+   "lon": 120.4507,
+   "area_km2": 720.0,
+   "score": 0.908,
+   "sst_c": 28.24,
+   "chl_mg_m3": 0.351,
+   "confidence": "high",
+   "text": "Z08: 66 km (36 nautical miles) SW of Navotas (Manila), bearing 233°, near 14°18.1'N 120°27.0'E. Sea temperature 28.2°C, chlorophyll 0.35 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.6,
+     "wind_kmh": 29.0,
+     "gust_kmh": 39.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Navotas (Manila)",
+   "state": "Metro Manila, Philippines",
+   "rank": 2,
+   "zone_id": "Z15",
+   "distance_km": 116.6,
+   "distance_nm": 63.0,
+   "bearing_deg": 196.0,
+   "compass": "SSW",
+   "position": "13°39.0'N 120°38.7'E",
+   "lat": 13.6508,
+   "lon": 120.6451,
+   "area_km2": 1084.0,
+   "score": 0.86,
+   "sst_c": 27.86,
+   "chl_mg_m3": 0.448,
+   "confidence": "high",
+   "text": "Z15: 117 km (63 nautical miles) SSW of Navotas (Manila), bearing 196°, near 13°39.0'N 120°38.7'E. Sea temperature 27.9°C, chlorophyll 0.45 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 34 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 34.0,
+     "gust_kmh": 46.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 36 km/h"
+     ],
+     "wave_m": 0.8,
+     "wind_kmh": 36.0,
+     "gust_kmh": 49.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Iloilo",
+   "state": "Western Visayas, Philippines",
+   "rank": 1,
+   "zone_id": "Z13",
+   "distance_km": 40.9,
+   "distance_nm": 22.1,
+   "bearing_deg": 160.0,
+   "compass": "SSE",
+   "position": "10°20.7'N 122°41.8'E",
+   "lat": 10.3444,
+   "lon": 122.697,
+   "area_km2": 731.0,
+   "score": 0.883,
+   "sst_c": 28.27,
+   "chl_mg_m3": 2.665,
+   "confidence": "high",
+   "text": "Z13: 41 km (22 nautical miles) SSE of Iloilo, bearing 160°, near 10°20.7'N 122°41.8'E. Sea temperature 28.3°C, chlorophyll 2.67 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "caution",
+     "reasons": [
+      "wind up to 33 km/h"
+     ],
+     "wave_m": 0.5,
+     "wind_kmh": 33.0,
+     "gust_kmh": 43.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "caution",
+     "reasons": [
+      "wind up to 38 km/h"
+     ],
+     "wave_m": 0.7,
+     "wind_kmh": 38.0,
+     "gust_kmh": 51.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Zamboanga",
+   "state": "Mindanao, Philippines",
+   "rank": 1,
+   "zone_id": "Z14",
+   "distance_km": 15.1,
+   "distance_nm": 8.2,
+   "bearing_deg": 145.0,
+   "compass": "SE",
+   "position": "6°47.9'N 122°09.0'E",
+   "lat": 6.7991,
+   "lon": 122.1495,
+   "area_km2": 738.0,
+   "score": 0.866,
+   "sst_c": 29.29,
+   "chl_mg_m3": 1.255,
+   "confidence": "high",
+   "text": "Z14: 15 km (8 nautical miles) SE of Zamboanga, bearing 145°, near 6°47.9'N 122°09.0'E. Sea temperature 29.3°C, chlorophyll 1.25 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 13.0,
+     "gust_kmh": 29.0,
+     "rain_mm": 2.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.3,
+     "wind_kmh": 11.0,
+     "gust_kmh": 28.0,
+     "rain_mm": 0.0
+    }
+   ]
+  },
+  {
+   "harbour": "Zamboanga",
+   "state": "Mindanao, Philippines",
+   "rank": 2,
+   "zone_id": "Z10",
+   "distance_km": 68.8,
+   "distance_nm": 37.2,
+   "bearing_deg": 191.0,
+   "compass": "S",
+   "position": "6°18.2'N 121°57.1'E",
+   "lat": 6.3025,
+   "lon": 121.9513,
+   "area_km2": 739.0,
+   "score": 0.894,
+   "sst_c": 29.03,
+   "chl_mg_m3": 0.558,
+   "confidence": "high",
+   "text": "Z10: 69 km (37 nautical miles) S of Zamboanga, bearing 191°, near 6°18.2'N 121°57.1'E. Sea temperature 29.0°C, chlorophyll 0.56 mg/m³. Confidence: high.",
+   "sea": [
+    {
+     "date": "2026-12-19",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.7,
+     "wind_kmh": 23.0,
+     "gust_kmh": 31.0,
+     "rain_mm": 0.0
+    },
+    {
+     "date": "2026-12-20",
+     "level": "safe",
+     "reasons": [],
+     "wave_m": 0.5,
+     "wind_kmh": 9.0,
+     "gust_kmh": 14.0,
+     "rain_mm": 0.0
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "sst": "NOAA CoastWatch noaacwBLENDEDsstDNDaily (analysed_sst)",
+  "chlorophyll": "NOAA CoastWatch noaacwN20VIIRSchlaDaily (chlor_a), 8-scene median",
+  "sea_state": "Open-Meteo marine and weather forecast"
+ },
+ "bounds": [
+  [
+   5.0,
+   118.0
+  ],
+  [
+   15.0,
+   127.0
+  ]
+ ]
+}
