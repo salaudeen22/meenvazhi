@@ -169,3 +169,27 @@ select, input { font: inherit; color: var(--ink); }
 .sos { background: linear-gradient(120deg, #7f1d1d, #b91c1c); }
 .sos svg { color: #fecaca; }
 #tel a { color: #fff; }
+
+/* Night mode: dim, low-glare palette for pre-dawn use on deck */
+.theme-btn { width: 38px; height: 38px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.14); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.theme-btn[aria-pressed="true"] { background: #fbbf24; color: #0a2540; border-color: #fbbf24; }
+.theme-btn svg { width: 18px; height: 18px; }
+[data-theme="night"] {
+  color-scheme: dark;
+  --ink: #e2e8f0; --ink-2: #cbd5e1; --muted: #94a3b8; --line: #1e293b; --bg: #020617; --card: #0b1220; --teal: #2dd4bf; --teal-50: #0b2a30;
+  --safe: #4ade80; --safe-bg: #052e16; --caution: #fbbf24; --caution-bg: #3a2905; --danger: #f87171; --danger-bg: #3b0a0a;
+  --unknown: #94a3b8; --unknown-bg: #1e293b; --shadow: 0 1px 2px rgba(0,0,0,.4);
+}
+[data-theme="night"] .brand { background: linear-gradient(120deg, #020617, #0b2a3a); }
+[data-theme="night"] .field select, [data-theme="night"] .icon-btn, [data-theme="night"] .fuel-grid input, [data-theme="night"] .btn-ghost { border-color: #334155; background: var(--card); color: var(--ink); }
+[data-theme="night"] .chip-btn, [data-theme="night"] .legend, [data-theme="night"] .map-hint { background: rgba(11,18,32,.94); color: var(--ink-2); border-color: #334155; }
+[data-theme="night"] .chip-btn[aria-pressed="true"] { background: var(--teal); color: #042f2e; border-color: var(--teal); }
+[data-theme="night"] .zone.lvl-danger .zone-btn { background: #1a0d10; }
+[data-theme="night"] .tag { background: #1e1b4b; color: #c7d2fe; }
+[data-theme="night"] .alert-info { color: #99f6e4; }
+[data-theme="night"] .status.safe { border-color: #166534; } [data-theme="night"] .status.caution { border-color: #854d0e; } [data-theme="night"] .status.danger { border-color: #991b1b; }
+[data-theme="night"] .leaflet-tile-pane { filter: brightness(.55) saturate(.8); }
+[data-theme="night"] #map { background: #0b1220; }
+[data-theme="night"] .leaflet-bar a, [data-theme="night"] .leaflet-popup-content-wrapper, [data-theme="night"] .leaflet-popup-tip { background: var(--card); color: var(--ink); }
+[data-theme="night"] .leaflet-control-attribution { background: rgba(11,18,32,.8); color: var(--muted); }
+[data-theme="night"] .km, [data-theme="night"] .block-head h2 { color: #f1f5f9; }

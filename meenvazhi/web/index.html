@@ -26,6 +26,7 @@
   <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
 
@@ -39,6 +40,7 @@
         <h1>MeenVazhi</h1>
         <p data-i18n="tagline">Satellite fishing-zone advisory</p>
       </div>
+      <button type="button" id="theme" class="theme-btn" aria-pressed="false" data-i18n-aria="night" aria-label="Night mode"><svg><use href="#i-moon"/></svg></button>
       <label class="lang">
         <span class="sr-only">Language</span>
         <select id="lang" aria-label="Language">
@@ -97,8 +99,9 @@
       <div class="about">
         <p data-i18n="about">Zones are where satellites see warm and cool water meeting and plankton (chlorophyll) is rich. Fish often gather there. It is a likelihood, not a guarantee.</p>
         <p class="muted small" id="meta"></p>
-        <p class="muted small">Independent open-source project, not an official government service. Official advisories in India: <a href="https://incois.gov.in" rel="noopener">INCOIS</a>.
-          Sea state comes from a weather model and is not an official warning. Data: NOAA CoastWatch, Open-Meteo · Basemap © Esri (GEBCO, NOAA).</p>
+        <p class="muted small" data-i18n="indep">Independent open-source project, not an official government service. Sea state comes from a weather model, not an official warning.</p>
+        <p class="muted small" data-i18n="privacy">Your location stays on your phone. No sign-up, no tracking.</p>
+        <p class="muted small">Data: NOAA CoastWatch, Open-Meteo · Basemap © Esri (GEBCO, NOAA)</p>
         <p class="small"><a id="mapjson" href="#">Data (JSON)</a> · <a id="mapgeo" href="#">Zones (GeoJSON)</a> · <a id="mappng" href="#">Static map</a> ·
           <a href="https://github.com/salaudeen22/meenvazhi" rel="noopener">Source code</a></p>
       </div>

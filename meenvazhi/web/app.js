@@ -10,6 +10,7 @@
       fuel_h: "Your boat (for fuel estimate)", speed: "Speed (km/h)", lph: "Fuel (L/hour)", price: "Fuel price / L",
       about_h: "About this advisory",
       about: "Zones are where satellites see warm and cool water meeting and plankton (chlorophyll) is rich. Fish often gather there. It is a likelihood, not a guarantee.",
+      privacy: "Your location stays on your phone. No sign-up, no tracking.", indep: "Independent open-source project, not an official government service. Sea state comes from a weather model, not an official warning.", night: "Night mode",
       emergency: "Emergency at sea", layer_score: "Fish likelihood", layer_sst: "Sea temperature", low: "Low", high_l: "High",
       tap: "Tap the map to measure from any point",
       from_you: "From your location", picked: "From selected point", back: "Back to harbour", measure: "Measure from here",
@@ -32,6 +33,7 @@
       fuel_h: "നിങ്ങളുടെ ബോട്ട് (ഇന്ധന കണക്ക്)", speed: "വേഗം (കി.മീ/മ)", lph: "ഇന്ധനം (ലി/മ)", price: "ഇന്ധന വില / ലി",
       about_h: "ഈ വിവരത്തെക്കുറിച്ച്",
       about: "ചൂടുള്ളതും തണുത്തതുമായ വെള്ളം ചേരുന്നതും പ്ലവകങ്ങൾ (ക്ലോറോഫിൽ) കൂടുതലുള്ളതുമായ സ്ഥലങ്ങളാണ് മേഖലകൾ. മത്സ്യം അവിടെ കൂടാൻ സാധ്യതയുണ്ട്; ഉറപ്പല്ല.",
+      privacy: "നിങ്ങളുടെ സ്ഥാനം ഫോണിൽ തന്നെ നിൽക്കും. രജിസ്ട്രേഷനോ ട്രാക്കിങ്ങോ ഇല്ല.", indep: "ഇത് ഒരു സ്വതന്ത്ര ഓപ്പൺ സോഴ്സ് പദ്ധതിയാണ്, ഔദ്യോഗിക സർക്കാർ സേവനമല്ല. കടൽ നില കാലാവസ്ഥാ മാതൃകയിൽ നിന്നുള്ളതാണ്, ഔദ്യോഗിക മുന്നറിയിപ്പല്ല.", night: "രാത്രി മോഡ്",
       emergency: "കടലിൽ അടിയന്തരാവസ്ഥ", layer_score: "മത്സ്യ സാധ്യത", layer_sst: "കടൽ താപനില", low: "കുറവ്", high_l: "കൂടുതൽ",
       tap: "മാപ്പിൽ തൊട്ട് ഏത് സ്ഥലത്തുനിന്നും അളക്കാം",
       from_you: "നിങ്ങളുടെ സ്ഥാനത്തു നിന്ന്", picked: "തിരഞ്ഞെടുത്ത സ്ഥലത്തു നിന്ന്", back: "തുറമുഖത്തേക്ക് മടങ്ങുക", measure: "ഇവിടെ നിന്ന് അളക്കുക",
@@ -54,6 +56,7 @@
       fuel_h: "ನಿಮ್ಮ ದೋಣಿ (ಇಂಧನ ಅಂದಾಜು)", speed: "ವೇಗ (ಕಿ.ಮೀ/ಗಂ)", lph: "ಇಂಧನ (ಲೀ/ಗಂ)", price: "ಇಂಧನ ಬೆಲೆ / ಲೀ",
       about_h: "ಈ ಸಲಹೆಯ ಬಗ್ಗೆ",
       about: "ಬೆಚ್ಚಗಿನ ಮತ್ತು ತಂಪಾದ ನೀರು ಸೇರುವ ಹಾಗೂ ಪ್ಲವಕ (ಕ್ಲೋರೋಫಿಲ್) ಹೆಚ್ಚಿರುವ ಸ್ಥಳಗಳು ವಲಯಗಳು. ಮೀನು ಅಲ್ಲಿ ಸೇರುವ ಸಾಧ್ಯತೆ ಇದೆ; ಖಚಿತವಲ್ಲ.",
+      privacy: "ನಿಮ್ಮ ಸ್ಥಳ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲೇ ಇರುತ್ತದೆ. ನೋಂದಣಿ ಇಲ್ಲ, ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ.", indep: "ಇದು ಸ್ವತಂತ್ರ ಮುಕ್ತ-ಮೂಲ ಯೋಜನೆ, ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಸೇವೆಯಲ್ಲ. ಸಮುದ್ರ ಸ್ಥಿತಿ ಹವಾಮಾನ ಮಾದರಿಯಿಂದ ಬಂದದ್ದು, ಅಧಿಕೃತ ಎಚ್ಚರಿಕೆಯಲ್ಲ.", night: "ರಾತ್ರಿ ಮೋಡ್",
       emergency: "ಸಮುದ್ರದಲ್ಲಿ ತುರ್ತು", layer_score: "ಮೀನು ಸಾಧ್ಯತೆ", layer_sst: "ಸಮುದ್ರ ತಾಪಮಾನ", low: "ಕಡಿಮೆ", high_l: "ಹೆಚ್ಚು",
       tap: "ನಕ್ಷೆಯಲ್ಲಿ ಸ್ಪರ್ಶಿಸಿ ಯಾವುದೇ ಸ್ಥಳದಿಂದ ಅಳೆಯಿರಿ",
       from_you: "ನಿಮ್ಮ ಸ್ಥಳದಿಂದ", picked: "ಆಯ್ಕೆ ಮಾಡಿದ ಸ್ಥಳದಿಂದ", back: "ಬಂದರಿಗೆ ಹಿಂತಿರುಗಿ", measure: "ಇಲ್ಲಿಂದ ಅಳೆಯಿರಿ",
@@ -384,6 +387,9 @@
   }
 
   async function main() {
+    const setTheme = (th) => { document.documentElement.dataset.theme = th; $("#theme").setAttribute("aria-pressed", th === "night"); };
+    setTheme(store.get("theme", matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day"));
+    $("#theme").addEventListener("click", () => { const th = document.documentElement.dataset.theme === "night" ? "day" : "night"; store.set("theme", th); setTheme(th); });
     $("#lang").addEventListener("change", (e) => { S.lang = e.target.value; store.set("lang", S.lang); renderStatic(); if (S.data) renderZones(); });
     for (const [id, def] of [["speed", 15], ["lph", 8], ["price", ""]]) {
       const inp = $("#" + id); inp.value = store.get(id, def);
