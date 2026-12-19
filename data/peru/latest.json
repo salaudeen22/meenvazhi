@@ -46,7 +46,7 @@
    "detail": "0 chlorophyll cells outside 0.01-100.0 mg/m3"
   }
  ],
- "created_at": "2026-12-19T10:17:15+00:00",
+ "created_at": "2026-12-19T11:36:23+00:00",
  "harbours": [
   {
    "name": "Paita",
@@ -142,7 +142,7 @@
   "name": "IMARPE",
   "url": "https://www.gob.pe/imarpe"
  },
- "build": "202612191017",
+ "build": "202612191136",
  "zones": [
   {
    "zone_id": "Z01",

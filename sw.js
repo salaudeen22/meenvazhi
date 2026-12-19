@@ -1,15 +1,15 @@
 // Offline support: fishers lose network a few km out to sea.
 // App shell = cache-first (new cache per build); data = network-first with last copy as fallback; small tile cache.
-const BUILD = "202612191701";
+const BUILD = "202612191137";
 const SHELL_CACHE = "meenvazhi-shell-" + BUILD;
 const DATA_CACHE = "meenvazhi-data";
 const TILE_CACHE = "meenvazhi-tiles";
 const MAX_TILES = 300;
-const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon.svg",
+const SHELL = ["./", "index.html", "style.css?v=" + BUILD, "app.js?v=" + BUILD, "manifest.webmanifest", "icon.svg",
   "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
