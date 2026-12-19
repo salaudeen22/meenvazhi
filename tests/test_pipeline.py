@@ -47,6 +47,8 @@ def test_end_to_end(tmp_path):
     for f in ("index.html", "app.js", "style.css", "data/regions.json",
               "data/test/latest.json", "data/test/zones.geojson", "data/test/score.png", "data/test/sst.png", "data/test/map.png"):
         assert (site / f).exists(), f
+    for f in ("index.html", "sw.js"):  # build id stamped for cache-busting
+        assert "__BUILD__" not in (site / f).read_text(), f
     geo = json.loads((site / "data/test/zones.geojson").read_text())
     assert geo["type"] == "FeatureCollection" and len(geo["features"]) == payload["zones_count"]
     z = geo["features"][0]["properties"]

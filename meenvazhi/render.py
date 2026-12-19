@@ -102,5 +102,8 @@ def write_site(out: Path, payload: dict, geojson: dict, grid: Grid, sst: np.ndar
     for f in WEB_DIR.iterdir():
         if f.is_file():
             shutil.copy(f, out / f.name)
-    sw = out / "sw.js"  # new cache name on every build so phones pick up new app code
-    sw.write_text(sw.read_text().replace("__BUILD__", payload.get("build", "dev")))
+    # Stamp the build id into the service worker (new cache name) and the asset URLs (cache-busting),
+    # so phones and browsers pick up new app code immediately after each publish.
+    for name in ("sw.js", "index.html"):
+        f = out / name
+        f.write_text(f.read_text().replace("__BUILD__", payload.get("build", "dev")))
