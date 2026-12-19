@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: meenvazhi
+      POSTGRES_PASSWORD: meenvazhi
+      POSTGRES_DB: meenvazhi
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U meenvazhi"]
+      interval: 5s
+      retries: 10
+  pipeline:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      MEENVAZHI_DB_URL: postgresql://meenvazhi:meenvazhi@db:5432/meenvazhi
+    volumes: [./site:/app/site]
+  web:
+    image: nginx:alpine
+    ports: ["8080:80"]
+    volumes: [./site:/usr/share/nginx/html:ro]
+volumes:
+  pgdata:
