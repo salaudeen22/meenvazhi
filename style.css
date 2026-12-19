@@ -192,3 +192,4 @@ select, input { font: inherit; color: var(--ink); }
 [data-theme="night"] #map { background: #0b1220; }
 [data-theme="night"] .leaflet-bar a, [data-theme="night"] .leaflet-popup-content-wrapper, [data-theme="night"] .leaflet-popup-tip { background: var(--card); color: var(--ink); }
 [data-theme="night"] .leaflet-control-attribution { background: rgba(11,18,32,.8); color: var(--muted); }
+[data-theme="night"] .km, [data-theme="night"] .block-head h2 { color: #f1f5f9; }

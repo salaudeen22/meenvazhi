@@ -1,6 +1,6 @@
 // Offline support: fishers lose network a few km out to sea.
 // App shell = cache-first (new cache per build); data = network-first with last copy as fallback; small tile cache.
-const BUILD = "202612191656";
+const BUILD = "202612191701";
 const SHELL_CACHE = "meenvazhi-shell-" + BUILD;
 const DATA_CACHE = "meenvazhi-data";
 const TILE_CACHE = "meenvazhi-tiles";
